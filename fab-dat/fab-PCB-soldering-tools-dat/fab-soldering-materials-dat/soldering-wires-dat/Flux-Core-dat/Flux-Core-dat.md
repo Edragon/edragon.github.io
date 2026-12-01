@@ -3,6 +3,7 @@
 
 # Flux-Core-dat
 
+- [[soldering-wires-dat]]
 
 - [[Flux-Core-dat]] - [[fab-soldering-materials-dat]]
 

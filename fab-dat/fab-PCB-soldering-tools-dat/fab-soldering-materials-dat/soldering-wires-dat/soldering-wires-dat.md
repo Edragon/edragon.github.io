@@ -3,7 +3,15 @@
 
 # soldering-wires-dat
 
-- [[soldering-wires]] - [[fab-pcb-soldering-tools]] - [[fab-soldering-materials]]
+
+
+## board 
+
+- [[PSO1030-dat]]
+
+## info 
+
+- [[soldering-wires]] - [[fab-pcb-soldering-tools]] - [[fab-soldering-materials-dat]]
 
 - [[solder-paste-dat]] - [[soldering-flux-dat]] - [[soldering-wires-dat]] - [[fab-soldering-materials-dat]]
 

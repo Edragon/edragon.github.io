@@ -6,7 +6,7 @@
 
 for Copper-Aluminum
 
-铜铝药芯焊丝 - [[Flux-Core-dat]]
+铜铝药芯焊丝 - [[Flux-Core-dat]] - [[soldering-wires-dat]] - [[fab-soldering-materials-dat]]
 
 
 for PCB 
