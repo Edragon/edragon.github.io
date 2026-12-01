@@ -1,5 +1,25 @@
 
 
+
+# holtek-MCU-dat
+
+- [[holtek-MCU-dat]] - [[MCU-dat]] - [[holtek-dat]]
+
+The `HT66F0185` is an 8-bit RISC A/D Flash microcontroller with integrated EEPROM manufactured by Holtek Semiconductor. Unlike the HT66F0175, it adds an onboard comparator and a full-duplex UART interface.
+
+Key Specifications
+
+- • Core & Speed: 8-bit RISC architecture (63 instructions, 1–2 cycles per instruction, up to 20 MHz at 4.5V–5.5V)
+- • Operating Voltage: 2.2V–5.5V (up to 8 MHz), 2.7V–5.5V (up to 12 MHz), 4.5V–5.5V (up to 20 MHz)
+- • Operating Temperature: -40°C to +85°C
+- • Memory: 4K × 16 Flash program memory (10,000 write/erase cycles), 256 × 8 RAM, and 128 × 8 True EEPROM (100,000 cycles)
+- • Analog & Peripherals: 8-channel 12-bit ADC, 1 comparator, UART, SPI/I²C serial interface module (SIM), LCD driver (6-SCOM/SSEG and 18-SSEG with 1/3 bias), timers/PWM, watchdog timer, and up to 26 bidirectional I/O lines
+- • Power Modes: NORMAL, SLOW, IDLE, and SLEEP modes with internal 8/12/16 MHz and 32 kHz (LIRC) oscillators
+- • Packages: Commonly available in SSOP-24 (150 mil) and 24/28-pin packages (note that Holtek has issued product termination/restricted notices for certain 24/28SKDIP variants)
+
+
+
+
 # holtek-MCU-dat
 
 
@@ -33,3 +53,5 @@ The above features ensure that the devices are suitable for use in a wide range 
 ## ref 
 
 - [[holtek-dat]] - [[holtek-MCU-dat]]
+
+## ref 
