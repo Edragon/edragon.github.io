@@ -19,6 +19,17 @@
 
 legacy wiki page == https://www.electrodragon.com/w/index.php?title=Category:Memory
 
+https://www.electrodragon.com/w/Memory
+
+
+## board 
+
+- [[memory-dat]] - [[MOT1024-dat]] - [[MSP1037-dat]]
+
+
+
+
+
 ## USB
 
 - [[USB-dat]] - [[USB-OTG-dat]]
@@ -61,6 +72,9 @@ legacy wiki page == https://www.electrodragon.com/w/index.php?title=Category:Mem
 - [[microsd-dat]] - [[flash-dat]]  W25Q128JVSIQ
 
 ![](2026-10-02-02-58-56.webp)
+
+
+
 
 
 

@@ -7,7 +7,13 @@
 
 - [[ti-logic-dat]] - [[logic-level-shifter-dat]] - [[sn74lvc1t45-dat]]
 
+
+
+
 - [[74HC125-dat]] - [[buffer-dat]] - [[74HC14-dat]]
+
+- [[logic-level-shifter-dat]] - [[74HC125-dat]] - [[MOT1024-dat]] - [[memory-dat]]
+
 
 
 
@@ -16,6 +22,7 @@
 - [[logic-level-shifter-dat]] - [[io-expander-dat]]
 
 
+- [[Logic-level-shifter-dat]] - [[BSS138-dat]] - [[mosfet-dat]] - [[memory-dat]] - [[MOT1024-dat]] - [[MSP1037-dat]]
 
 
 

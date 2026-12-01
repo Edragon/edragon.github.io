@@ -332,7 +332,7 @@ MPC cable
 
 - [[MSP1046-dat]] - [[MSP1061-DAT]] - [[MSP1076-dat]] - [[MSP1063-dat]]
 
-- [[MSP1025-dat]] - [[MSP1032-dat]]
+- [[MSP1025-dat]] - [[MSP1032-dat]] - [[MSP1037-dat]]
 
 
 ### NAN
@@ -627,7 +627,7 @@ Motion sensor - [[sensor-motion-dat]]
 
 - [[STH1024-dat]]
 
-- [[sensor-dat]] - [[STH1082-dat]]
+- [[sensor-dat]] - [[STH1082-dat]] - [[STH1033-dat]]
 
 ### STM
 - [[STM1004-DAT]]
