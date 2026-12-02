@@ -3,6 +3,8 @@
 
 
 
+- [[microchip-interface-dat]] - [[microchip-dat]] - [[interface-dat]]
+
 - [[PHY-dat]] - [[networking-dat]] - [[interface-dat]]
 
 - [[video-dat]] - [[video-decoder-dat]]

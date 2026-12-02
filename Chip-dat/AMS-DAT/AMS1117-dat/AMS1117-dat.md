@@ -6,6 +6,12 @@
 == LM1117 == LD1117
 
 
+- [[NCP1117-dat]] - [[AMS1117-dat]] - [[LDO-dat]] - [[power-dat]]
+
+- [[onsemi-LDO-dat]] - [[onsemi-dat]]
+
+
+
 ## SCH 
 
 ![](2026-06-11-17-49-00.webp)

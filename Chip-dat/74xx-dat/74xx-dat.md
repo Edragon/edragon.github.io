@@ -5,6 +5,12 @@
 
 
 
+
+
+- [[74xx-dat]] - [[NXP-dat]] - [[74hct245-dat]]
+
+
+
 ## Multiplexer
 
 

@@ -3,6 +3,14 @@
 # NXP-MCU-dat
 
 
+
+
+
+
+- [[MCU-dat]]
+
+
+
 - [[NXP-dat]] - [[NXP-MCU-dat]]
 
 
@@ -13,6 +21,14 @@
 - [[DPR1116-dat]]
 
 ## chip 
+
+
+LPC1768 - [[LPC1700-dat]] - [[NXP-MCU-dat]]
+
+LPC1768FBD100 -  LPC1700 Arm Cortex-M3 - 512kB flash, 64kB SRAM, Ethernet, USB, LQFP100 package
+
+
+
 
 - [[i.MX6ULL-dat]] - [[LPC1756-dat]]
 

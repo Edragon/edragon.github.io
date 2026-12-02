@@ -133,6 +133,10 @@ The designation 4320 SOT23-3 commonly refers to low \(V_{CEsat}\) (low saturatio
 
 - S8050 SOT-23 footprint = BC817
 
+BC817 (45 V, 500 mA NPN general-purpose transistors)
+
+
+
 | pin | name      | common   |
 | --- | --------- | -------- |
 | 1   | base      | io input |

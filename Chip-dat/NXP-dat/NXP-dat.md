@@ -20,7 +20,6 @@
 [[NXP-CAN-dat]] - [[TJA1050-dat]] - [[CAN-dat]]
 
 
-LPC1768FBD100 -  LPC1700 Arm Cortex-M3 - 512kB flash, 64kB SRAM, Ethernet, USB, LQFP100 package
 
 
 - [[PCA9685-dat]]

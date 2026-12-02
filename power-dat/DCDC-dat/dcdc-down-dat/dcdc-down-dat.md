@@ -40,6 +40,9 @@
 
 - [[HXC-dat]] - [[H4012-dat]] - [[dcdc-down-dat]] == 40Vin 
 
+- [[HX3608-dat]] - [[hx-semi-dat]] - [[dcdc-down-dat]]
+
+
 - [[diodes-dat]] - [[AP62200-dat]] - [[LDO-dat]] - [[dcdc-down-dat]]
 
 

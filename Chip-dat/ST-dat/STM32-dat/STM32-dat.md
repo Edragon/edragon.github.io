@@ -16,6 +16,12 @@
 ## chips 
 
 
+STM32F030C8T6
+
+STM32F407VGT6
+
+STM32F103RCT6TR
+
 - [[STM32F051K6-dat]] - [[STM32-F0-dat]] - [[MCU-dat]] - [[flight-controller-dat]] - [[STM32-dat]]
 
 

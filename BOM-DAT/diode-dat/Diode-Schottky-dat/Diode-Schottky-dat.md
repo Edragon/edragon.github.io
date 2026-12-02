@@ -6,6 +6,12 @@
 
 
 
+B550C-13-F - DIODE SCHOTTKY 50V 5A SMC
+
+Diode 50 V 5A Surface Mount SMC
+
+
+
 
 ## chip 
 

@@ -3,6 +3,8 @@
 
 
 
+- [[can-dat]] - [[microchip-interface-dat]] - [[microchip-dat]] - [[interface-dat]] 
+
 - [[protection-ESD-dat]] - [[protection-power-dat]] - [[CAN-dat]] - [[LDO-dat]]
 
 - [[CAN-Cangaroo-dat]] - [[CAN-FD-dat]]
@@ -36,7 +38,7 @@ CAN Transceiver - [[NXP-CAN-dat]]
 - ADM3052 
 
 
-SPI to CAN - [[MCP2551-dat]]
+SPI to CAN - [[MCP2551-dat]] - [[microchip-dat]]
 
 
 
