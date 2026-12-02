@@ -3,6 +3,13 @@
 # bolt-dat
 
 
+- [[bolt-dat]] - [[screw-dat]] - [[glue-thread-dat]] - [[glue-dat]]
+
+- [[bolt-dat]] - [[screw-dat]] - [[glue-thread-dat]] - [[glue-dat]] - [[loctite-dat]] - [[loctite-243-dat]]
+
+
+
+
 - [[bolt-eye-dat]] - [[bolt-dat]]
 
 
