@@ -15,6 +15,24 @@
 - [[lamp-dat]] - [[S4220-dat]] - [[rectifier-dat]] - [[led-driver-dat]]
 
 
+
+- [[vishay-dat]] - [[VS-SD600N16PC-dat]]
+
+The VS-SD600N16PC is a high-power, stud-mount standard recovery rectifier diode manufactured by Vishay Semiconductors, rated for 1600 V reverse voltage and 600 A average forward current. Note that major distributors list this part as obsolete (following an end-of-life notice in December 2024, with last-time-buy/delivery dates in 2025).
+
+Key Specifications
+
+- • Manufacturer: Vishay Semiconductors (Vishay General Semiconductor)
+- • Diode Type: Standard recovery rectifier, single element
+- • Max Reverse Voltage (\(V_{R}\) / \(V_{RRM}\)): 1600 V (1.6 kV)
+- • Average Forward Current (\(I_{F}\) / \(I_{O}\)): 600 A
+- • Max Forward Voltage (\(V_{F}\)): 1.31 V
+- • Max Surge Current (\(I_{FSM}\)): 13.6 kA (listed as 11.45 kA on Newark)
+- • Max Reverse Leakage Current (\(I_{R}\)): 35 mA at 1600 V
+- • Package / Mounting: B-8 chassis stud mount
+- • Operating Junction Temperature: -40°C to +180°C
+
+
 ![](2026-11-14-17-15-08.webp)
 
 MicrosemiCatalog Number

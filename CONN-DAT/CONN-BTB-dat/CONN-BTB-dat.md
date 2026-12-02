@@ -30,6 +30,14 @@
 
 - [[RPI-dat]]
 
+LS2-110-01-F-D-RA2
+
+Board to Board & Mezzanine Connectors 2.00 mm Locking Hermaphroditic Terminal/Socket Strip
+
+![](2026-12-02-17-13-44.png)
+
+(2.00 mm) .0787" PITCH • LS2 SERIES
+
 
 
 
