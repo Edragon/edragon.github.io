@@ -3,6 +3,10 @@
 
 
 
+- [[nut-dat]] - [[washer-dat]]
+
+- [[nut-nylon-dat]]
+
 - [[nut-dat]] - [[profile-connector-dat]] - [[profile-nut-dat]]
 
 
