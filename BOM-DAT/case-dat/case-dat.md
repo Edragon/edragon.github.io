@@ -59,10 +59,26 @@ https://www.electrodragon.com/product-category/prototype/proto-case/
 
 - [[RPI-dat]] - [[MPCS039-dat]] - [[case-layered-dat]] 
 
+
+
+
 ## case by size and color 
 
 - [[case-gadget-dat]] - 50x50 - transparent 
 
+塑料壳体 塑胶外壳 仪表盒.电源过线盒 125*80*32 (配螺丝)
+
+塑料模块外壳 电路板接线盒 电子仪表塑胶安装壳体90*70*28
+
+塑胶小机壳接线盒 塑料壳体 通用小外壳线路板安装壳55*35*20
+
+塑料壳 两头出线模块电源小外壳免螺丝自扣式机壳80*38*22带耳
+
+塑料锂电池外壳 仪器仪表盒防水电源分线端子机箱123*68*50
+
+塑料模块盒 塑料接线盒 仪表壳外壳 控制器外壳 按钮壳61*36*25
+
+外壳 传感器电子外壳 壁挂式机壳 塑料散热电源盒仪器箱75*55*30
 
 
 ## ref 

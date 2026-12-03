@@ -221,6 +221,18 @@ These can handle high baud rates and may be able to parse CRSF messages.
 You’d need to write or port a CRSF parser for Arduino/Teensy/ESP32.
 
 
+
+## packet rate 
+
+① 🔴 Failsafe 超时：默认 1 秒 → 改成 2 秒
+   50Hz 下每包 20ms，1 秒只容 50 个连续丢包，边缘信号下会真断
+② Telemetry Ratio 跟着调
+   2–10km：1:4 或 1:2（要电压/位置）
+   10km+：1:32（省预算给控制）
+③ ⚠️ 发射机与接收机必须【同步切换】同一包率，否则直接连不上
+
+⭐️ 船的特殊性：船速慢，20ms 延迟无感；但贴水面视线易被浪挡 → 低包率正是价值所在。天线尽量架高。
+
 ## ref 
 
 - [[FPV-dat]] 
