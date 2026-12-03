@@ -1,6 +1,22 @@
 # Imperial-dat
 
-- [[wheel-dat]]
+- [[wheel-dat]] - [[imperial-dat]]
+
+
+## 1英尺（Foot）
+
+1 ft = 12 in = 30.48 cm
+
+## 1英寸（Inch）
+
+1 in = 2.54 cm = 25.4mm 
+
+2 in = 5.08 cm = 50.8 mm
+
+
+
+
+## info 
 
 Eight inches (8 cun) in diameter ≈ about 24 cm
 
@@ -18,6 +34,9 @@ But in daily products (such as cakes, speakers, fans), the commonly used "cun" i
 
 
 125 mm == 英寸（inch）	约 4.9 寸（≈ 5 寸）
+
+
+
 
 
 

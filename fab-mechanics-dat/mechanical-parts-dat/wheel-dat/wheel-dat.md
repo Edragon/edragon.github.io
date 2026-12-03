@@ -1,6 +1,10 @@
 
 # wheel-dat
 
+
+- [[wheel-dat]] - [[imperial-dat]]
+
+
 - [[Mecanum-wheel-dat]]
 
 - [[tank-wheels-supporting-dat]]
@@ -14,6 +18,19 @@
 - [[wheel-dat]] - [[chain-dat]] - [[sprocket-dat]]
 
 
+
+
+## indoor
+
+
+2 in 
+
+![](2026-12-04-01-28-37.png)
+
+
+## outdoor 
+
+
 97 dia mm 
 
 ![](2025-06-15-19-29-11.webp)
@@ -21,7 +38,7 @@
 125 dia mm 
 
 
-## 12"
+### 12"
 
 ![](2025-06-15-19-44-50.webp)
 

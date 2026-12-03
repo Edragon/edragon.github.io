@@ -37,6 +37,10 @@
 ## 2020+ only 
 
 
+### hand rail 
+
+![](2026-12-04-01-23-39.png)
+
 ### rod holder 
 
 铝型材光轴固定底座
@@ -63,7 +67,9 @@
 
 ![](2026-11-24-16-41-01.webp)
 
+version 2 
 
+![](2026-12-04-01-22-26.png)
 
 ### hinge 
 
@@ -127,6 +133,16 @@ for 3030
 
 
 
+## large 4040
+
+### cross connector 
+
+![](2026-12-04-01-33-02.png)
+
+
 ## ref 
 
 - [[alu-profile-connector]] - [[alu-extrusion]] - [[frame-profile]] - [[mechanical-structure]]
+
+
+

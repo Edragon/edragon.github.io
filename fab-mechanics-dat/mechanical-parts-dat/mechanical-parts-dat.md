@@ -2,6 +2,8 @@
 
 
 
+- [[post-dat]] - [[mechanical-parts-dat]]
+
 - [[mechanical-structure-dat]] - [[mechanical-parts-dat]] - [[thread-dat]] - [[nut-dat]] - [[washer-dat]] - [[washer-toothed-dat]]
 
 
