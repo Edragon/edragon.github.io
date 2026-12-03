@@ -109,7 +109,7 @@
 
 - [[Apocalypse-dat]] - [[surveillance-dat]]
 
-- [[E-Bike-dat]] - [[gun-dat]]
+- [[E-Bike-dat]] - [[gun-dat]] - [[bike-dat]]
 
 - [[OBD-dat]] - [[car-dat]] - [[battery-Lead-acid-dat]] - [[OPM1181-dat]]
 
