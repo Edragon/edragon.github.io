@@ -5,7 +5,6 @@
 
 - [[TB67H450-dat]] - [[motor-driver-dat]]
 
-https://toshiba.semicon-storage.com/ap-en/semiconductor/product/motor-driver-ics/brushed-dc-motor-driver-ics/detail.TB67H450FNG.html
 
 
 ![](2024-01-13-11-14-53.png)

@@ -1,6 +1,14 @@
 
 # TB67H450-dat
 
+
+
+
+https://toshiba.semicon-storage.com/ap-en/semiconductor/product/motor-driver-ics/brushed-dc-motor-driver-ics/detail.TB67H450FNG.html
+
+
+
+
 - [[PWM-chopper-type-motor-driver]]
 
 PWM Chopper Type DC Brushed Motor Driver

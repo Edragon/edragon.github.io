@@ -15,7 +15,7 @@
 | 2.4''       |        | 15Pin | ST7789V | IPS 240*320 |
 | 2.8''       | Pick   | 12Pin | ST7789  | IPS 240*320 | FPC          | LEDK LEDA GND VCC IOVCC TE CS RESET DC SCK SDA GND       |
 
-- [[ILC1075-dat]] - [[ilc1078-dat]]
+- [[ILC1075-dat]] - [[ilc1078-dat]] - [[FPC-IPS-LCD-dat]]
 
 ## SCH 
 

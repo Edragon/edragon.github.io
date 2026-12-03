@@ -27,6 +27,10 @@ GT5DL24F2W是一款含16点阵以及24点阵的字库芯片，支持JIS0208 日�
 
 ## LCD 
 
+
+- [[ILC1075-dat]] - [[ilc1078-dat]] - [[FPC-IPS-LCD-dat]]
+
+
 - [[LCD-dat]] - [[led-driver-dat]]
 
 - [[FPC-IPS-LCD-dat]] - [[LCD1602-dat]] - [[LCD2004-dat]] - [[LCD12864-dat]]

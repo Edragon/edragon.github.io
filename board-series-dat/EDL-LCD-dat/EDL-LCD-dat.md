@@ -142,6 +142,9 @@ This series include size:
 | [[ILC1031-dat]] | 5.0”               |                 | SSD1963 | 800\*480   | SD_card + touchscreen |
 | [[ILC1032-dat]] | 7.0”               |                 | SSD1963 | 800\*480   | SD_card + touchscreen |
 
+
+- [[ILC1027-dat]] - [[ILC1028-dat]] - [[ILC1030-dat]] - [[ILC1031-dat]] - [[ILC1032-dat]] - [[EDL-LCD-dat]]
+
 ## Code
 
 - [[code-LCD-dat]]

@@ -169,7 +169,6 @@ RPI LCD
 
 [[EDL-LCD-dat]] - [[ILC1031-dat]] - [[ILC1030-dat]]
 
-[[ILC1007-dat]] [[ILC1008-dat]]
 
 - [[LCD-char-dat]] - [[ILC1040-dat]] - [[LCD2004-dat]] - [[ILC1022-dat]] - [[LCD1602-dat]] - [[LCD-12864-dat]] - [[ILC1016-dat]] - [[ILC1038-dat]]
 
@@ -181,6 +180,19 @@ LED control - [[ILC1063-dat]]
 - [[ILC1073-dat]]
 
 [[segment-LCD-dat]] - [[ILC1066-dat]] - [[ILC1067-dat]] - [[HT1621-dat]]
+
+
+- [[ILC1057-dat]] - [[ILC1058-dat]] - [[ILC1059-dat]] - [[EDGPU-dat]]
+
+- [[ILC1007-dat]] - [[ILC1008-dat]] - [[LCD12864-dat]]
+
+- [[ILC1075-dat]] - [[ilc1078-dat]] - [[FPC-IPS-LCD-dat]]
+
+- [[ILC1027-dat]] - [[ILC1028-dat]] - [[ILC1030-dat]] - [[ILC1031-dat]] - [[ILC1032-dat]] - [[EDL-LCD-dat]]
+
+
+
+
 
 ### ILE
 
@@ -580,7 +592,7 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 
 ### SDR
 
-- [[SDR1120-dat]]
+- [[SDR1120-dat]] - [[SDR1109-dat]]
 
 - [[SDR1040-DAT]] - [[SDR1041-DAT]] - [[SDR1096-DAT]] - [[SDR1106-dat]] - [[SDR1113-DAT]] - [[sdr1070-dat]]
 
