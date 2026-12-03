@@ -3,6 +3,14 @@
 
 
 
+- [[bolt-dat]] - [[nut-dat]] - [[bolt-rounded-off-dat]]
+
+
+- [[nut-rounded-off-dat]] == XX
+
+- [[nut-dat]] - [[nut-stripped-dat]] - [[thread-dat]] - [[stripped-thread-dat]]
+
+
 - [[nut-dat]] - [[washer-dat]]
 
 - [[nut-nylon-dat]]

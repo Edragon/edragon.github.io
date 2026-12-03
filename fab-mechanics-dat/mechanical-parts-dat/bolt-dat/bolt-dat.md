@@ -3,6 +3,14 @@
 # bolt-dat
 
 
+
+- [[bolt-dat]] - [[nut-dat]]
+
+
+- [[bolt-dat]] - [[nut-dat]] - [[bolt-rounded-off-dat]] == [[socket-bolt-extractor-dat]]
+
+
+
 - [[bolt-dat]] - [[screw-dat]] - [[glue-thread-dat]] - [[glue-dat]]
 
 - [[bolt-dat]] - [[screw-dat]] - [[glue-thread-dat]] - [[glue-dat]] - [[loctite-dat]] - [[loctite-243-dat]]

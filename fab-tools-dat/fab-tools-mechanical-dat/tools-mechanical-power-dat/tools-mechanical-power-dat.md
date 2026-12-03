@@ -1,6 +1,12 @@
 
 # tools-mechanical-power-dat
 
+
+
+- [[fab-tools-mechanical-dat]] - [[tools-hand-dat]] - [[tools-mechanical-power-dat]] - [[battery-tools-dat]]
+
+
+
 - [[tools-mechanical-power-dat]] - [[battery-5s-dat]] - [[CONN-power-dat]] - [[CONN-tools-mechanical-power-dat]]
 
 
