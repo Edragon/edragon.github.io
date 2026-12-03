@@ -81,6 +81,16 @@ https://www.electrodragon.com/product-category/prototype/proto-case/
 外壳 传感器电子外壳 壁挂式机壳 塑料散热电源盒仪器箱75*55*30
 
 
+
+
+
+## build 
+
+- [[case-dat]] - [[BK7252-dat]]
+
+
+
+
 ## ref 
 
 - [[BOM-dat]] - [[case]]

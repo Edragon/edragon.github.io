@@ -21,25 +21,7 @@
 ## chip 
 
 
-
-- [[AR0130-dat]] - [[AR0237-dat]] - [[onsemi-dat]] - [[HI3518-dat]] - [[hisilicon-dat]] - [[camera-IP-dat]]
-- [[IMX122-dat]] - [[sony-dat]] - [[HI3518-dat]] - [[hisilicon-dat]] - [[camera-IP-dat]]
-- [[OV9712-dat]] - [[OmniVision-dat]] - [[hisilicon-dat]] - [[camera-IP-dat]]
-
-- [[hi3516-dat]]
-
-
-- [[Fullhan-dat]] - [[HiSilicon-dat]] - [[Rockchip-dat]] - [[SigmaStar-dat]] - [[sensor-camera-dat]] - [[camera-IP-dat]]
-
-
-- [[Goke-dat]] - [[chip-cn-dat]]
-- [[GrainMedia-dat]]
-- [[Ingenic-dat]]
-- [[Novatek-dat]]
-
-- [[IVG-G2S-dat]] - [[xiongmai-dat]] - [[camera-IP-dat]] - [[IVG-G4H-dat]]
-
-- [[SigmaStar-dat]] - [[SSC338-dat]] - [[camera-IP-dat]]
+check at [[sensor-camera-soc-dat]]
 
 
 
@@ -97,6 +79,7 @@ rtsp://192.168.1.10:554
 
 - [[openIPC-dat]] - [[HiSilicon-dat]] - [[SigmaStar-dat]] - [[Goke-dat]] - [[Ingenic-dat]]
 
+- [[camera-ip-dat]] - [[camera-wifi-dat]] - [[sensor-camera-dat]] - [[camera-surveillance-dat]]
 
 
 ## use guide 

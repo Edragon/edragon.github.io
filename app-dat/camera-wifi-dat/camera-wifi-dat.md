@@ -1,6 +1,14 @@
 
 # camera-wifi-dat.md
 
+
+
+
+- [[camera-ip-dat]] - [[camera-wifi-dat]] - [[sensor-camera-dat]] - [[camera-surveillance-dat]]
+
+- [[sensor-camera-dat]] - [[sensor-camera-SOC-dat]] - [[sensor-camera-sensor-dat]]
+
+
 - [[sensor-camera-dat]] - [[camera-wifi-dat]] - [[camera-IP-dat]] - [[camera-surveillance-dat]] 
 
 - [[camera-wifi-dat]] - [[camera-surveillance-dat]] - [[camera-thermal-dat]]

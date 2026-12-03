@@ -6,6 +6,11 @@
 
 ## apps 
 
+
+
+- [[beken-dat]] - [[BK7252-dat]] - [[camera-ip-dat]] - [[camera-wifi-dat]] - [[sensor-camera-dat]] - [[camera-surveillance-dat]]
+
+
 - [[beken-dat]] - [[BK2433-dat]] - [[cam-dash-dat]] - [[DDpai-dat]] - [[sensor-camera-dat]] - [[USB-2.0-dat]] - [[2.4ghz-dat]] - [[BK51-dat]] - [[MCU-dat]]
 
 
@@ -41,6 +46,14 @@ BK3437,上海博通ble5.2
 ## camera chip 
 
 BK7252U - [[BK7252U-dat]] - [[beken-dat]]
+
+- [[beken-dat]] - [[BK7252-dat]] - [[camera-ip-dat]] - [[camera-wifi-dat]] - [[sensor-camera-dat]] - [[camera-surveillance-dat]]
+
+
+
+## SDK
+
+- open beken 
 
 
 

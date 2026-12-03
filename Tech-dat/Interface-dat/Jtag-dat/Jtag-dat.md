@@ -7,6 +7,33 @@
 
 
 
+
+## use 
+
+- [[BK7252-dat]] - [[ARM-dat]] - [[jtag-dat]]
+
+
+## pins 
+
+These pins form a standard **JTAG** (Joint Test Action Group, IEEE 1149.1) debug and programming interface.
+
+In embedded development (such as debugging or flashing firmware on MCUs/SoCs) and boundary-scan testing, each pin has a specific role:
+
+* **TCK (Test Clock):** Clock signal driven by the debug probe (e.g., J-Link, ST-Link, CMSIS-DAP) to synchronize shifting data and state transitions.
+* **TMS (Test Mode Select):** Mode control signal sampled on the rising edge of `TCK` to navigate the target's TAP (Test Access Port) state machine.
+* **TDI (Test Data In):** Serial data input from the debug probe into the target chip's shift registers.
+* **TDO (Test Data Out):** Serial data output from the target chip back to the debug probe.
+* **VIO (also labeled VTref or VCC_TARGET):** Target reference voltage sensed by the probe to match the target's I/O logic level (such as 3.3V or 1.8V) for level shifting. It typically acts as a voltage sense line rather than a power supply for the target board (unless a specific probe feature is configured to supply power).
+
+### Notes
+
+* **Required Ground & Reset:** A working connection also requires a common **GND** reference, and may optionally include **nTRST** (TAP reset) or **nSRST / NRST** (system reset).
+* **JTAG vs. SWD:** Many ARM Cortex-M microcontrollers condense JTAG into two-wire **SWD** (Serial Wire Debug), where `TCK` maps to `SWCLK`, `TMS` maps to `SWDIO`, and `TDO` is often multiplexed with `SWO` (Serial Wire Output) for trace/log output.
+
+
+
+## info 
+
 - [[ESP-Prog-dat]]
 
 - [[openOCD-dat]]

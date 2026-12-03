@@ -69,6 +69,19 @@ Both **Category 5e (Cat5e)** and **Category 6 (Cat6)** Ethernet cables can relia
 
 ![](2026-11-25-20-44-10.webp)
 
+
+## build 
+
+4P 
+
+![](2026-12-03-17-29-30.png)
+
+![](2026-12-03-17-29-49.png)
+
+![](2026-12-03-17-30-00.png)
+
+
+
 ### T568B 
 
 **T568B** is the most widely used international **wiring standard for Ethernet (twisted-pair) RJ45 connectors**. It defines the exact pinout order in which the 8 color-coded copper wires inside an Ethernet cable are arranged when crimped into an RJ45 plug or punched down into a keystone jack.

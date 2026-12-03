@@ -44,18 +44,22 @@
 - [[cable-ethernet-expander-dat]] - [[cable-ethernet-dat]] - [[ethernet-dat]] - [[cable-dat]] 
 
 
+
+
+
+
 ## info 
 
 **By Performance Category**
 
-| Category | Max Speed | Bandwidth | Best For / Key Features |
-|---|---|---|---|
-| **Cat5** | 100 Mbps | 100 MHz | Obsolete. Legacy Fast Ethernet cable. |
-| **Cat5e** | 1 Gbps | 100 MHz | Budget-friendly, thin, suitable for older homes or low-cost Gigabit setups. |
-| **Cat6** | 1 Gbps – 10 Gbps | 250 MHz | **Current home standard.** Features a central spine to reduce crosstalk; supports 10G up to 55 meters. |
-| **Cat6A** | 10 Gbps | 500 MHz | Shielded design. Delivers full 10G speeds over the entire 100-meter limit; ideal for future-proofing. |
-| **Cat7** | 10 Gbps | 600 MHz | Non-TIA/EIA standard. Stiff, heavily shielded, and rarely recommended for residential use. |
-| **Cat8** | 25 Gbps / 40 Gbps | 2000 MHz | Ultra-high-speed for short distances, primarily used for data center server stacking. |
+| Category  | Max Speed         | Bandwidth | Best For / Key Features                                                                                |
+| --------- | ----------------- | --------- | ------------------------------------------------------------------------------------------------------ |
+| **Cat5**  | 100 Mbps          | 100 MHz   | Obsolete. Legacy Fast Ethernet cable.                                                                  |
+| **Cat5e** | 1 Gbps            | 100 MHz   | Budget-friendly, thin, suitable for older homes or low-cost Gigabit setups.                            |
+| **Cat6**  | 1 Gbps – 10 Gbps  | 250 MHz   | **Current home standard.** Features a central spine to reduce crosstalk; supports 10G up to 55 meters. |
+| **Cat6A** | 10 Gbps           | 500 MHz   | Shielded design. Delivers full 10G speeds over the entire 100-meter limit; ideal for future-proofing.  |
+| **Cat7**  | 10 Gbps           | 600 MHz   | Non-TIA/EIA standard. Stiff, heavily shielded, and rarely recommended for residential use.             |
+| **Cat8**  | 25 Gbps / 40 Gbps | 2000 MHz  | Ultra-high-speed for short distances, primarily used for data center server stacking.                  |
 
 ---
 
