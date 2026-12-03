@@ -175,6 +175,13 @@ PTH types
 ![](2026-10-02-02-52-38.webp)
 
 
+
+## build 
+
+- [[sensor-microphone-dat]] - [[microsd-dat]] - [[memory-dat]]
+
+
+
 ## ref 
 
 - [[LM393-dat]] - [[I2S-dat]]

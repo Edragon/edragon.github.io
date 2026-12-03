@@ -51,6 +51,9 @@ https://esp32.com/viewtopic.php?t=2604&start=10
 ## build SCH 
 
 
+- [[sensor-microphone-dat]] - [[microsd-dat]] - [[memory-dat]]
+
+
 build 4 with [[mosfet-dat]] control power en 
 
 ![](2026-10-02-01-53-59.webp)

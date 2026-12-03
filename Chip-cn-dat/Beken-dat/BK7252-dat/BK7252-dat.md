@@ -45,6 +45,8 @@ Developer Resources
 
 - [[BK7252-dat]] - [[ARM-dat]] - [[jtag-dat]]
 
+- [[sensor-microphone-dat]] - [[microsd-dat]] - [[memory-dat]]
+
 - VUSB 
 - GND RX TX 
 - TDO TCK TDI TMS VIO 
