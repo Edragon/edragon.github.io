@@ -78,6 +78,8 @@ AVR
 
 ### DOD
 
+- [[RPI-MCU-dat]] - [[RP2350-dat]] - [[DOD1123-dat]]
+
 [[avr-sdk-dat]] - [[AVR-dat]]
 - [[DOD1046-dat]] - [[DOD1071-DAT]] - [[DOD1074-DAT]] - [[DOD1060-dat]] - [[DOD1100-dat]]
 
@@ -550,6 +552,8 @@ other
 
 - [[PPB1061-dat]] - [[PPB1062-dat]]
 
+- [[PPB0032-dat]] - [[PPB0031-dat]]
+
 - [[PPB1077-dat]]
 
 
@@ -587,6 +591,8 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 [[MCU-relay-dat]] - [[SCU1044-dat]] - [[SCU1047-dat]] - [[SCU1048-dat]] - [[SCU1050-dat]]
 
 [[TEC12706-dat]] - [[SCU1033-DAT]] - [[SCU1034-dat]]
+
+- [[SCU1063-dat]]
 
 
 

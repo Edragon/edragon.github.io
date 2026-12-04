@@ -63,7 +63,7 @@
 
 - [[battery-BMS-dat]] - [[BMS-active-dat]] - [[BMS-passive-dat]] - [[battery-protector-dat]]
 
-- [[battery-pack-dat]] - [[battery-pack-kit]] - [[battery-pack-materials-dat]] 
+- [[battery-pack-li-dat]] - [[battery-pack-lfp-dat]] - [[battery-pack-kit]] - [[battery-pack-materials-dat]] 
 
 - [[battery-3s-dat]] - [[battery-2s-dat]] - [[battery-1s-dat]] - [[battery-3s-build-dat]]
 

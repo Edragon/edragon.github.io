@@ -8,7 +8,7 @@
 
 
 
-- [[NE555-dat]] - [[pulse-generator-dat]]
+- [[NE555-dat]] - [[pulse-generator-dat]] - [[PWM-dat]]
 
 - [[mosfet-dat]] - [[D4184-dat]]
 

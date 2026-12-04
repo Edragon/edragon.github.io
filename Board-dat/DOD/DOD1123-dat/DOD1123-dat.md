@@ -2,7 +2,11 @@
 
 # DOD1123-dat
 
-- [[RP2350-dat]]
+
+
+- [[RPI-MCU-dat]] - [[RP2350-dat]] - [[DOD1123-dat]]
+
+
 
 - [[RP2040-dat]]
 
@@ -79,8 +83,13 @@ core chip
 
 - [[voltage-reference-dat]]
 
+
+
+
 ## ref 
 
 - [[MCU-dat]]
 
 - [[peripherals-dat]]
+
+- [[DOD1123]]

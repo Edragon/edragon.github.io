@@ -1,7 +1,14 @@
 
+
+
 # CIC1067-dat
 
+
+
 https://www.electrodragon.com/product/2pcs-esp-psram64h-chip-64-mbit-serial-pseudo-sram/
+
+
+
 
 ## Specs 
 
@@ -19,6 +26,12 @@ https://www.electrodragon.com/product/2pcs-esp-psram64h-chip-64-mbit-serial-pseu
 | Technology              | PSRAM (Pseudo SRAM)           |
 | Voltage – Supply        | 2.7V ~ 3.6V                   |
 
+
+
+
+## versions 
+
+颜色分类：APS6404L-3SQR-SN 颜色分类：ESP-PSRAM64H 颜色分类：LY68L6400SLIT
 
 
 ## ref 
