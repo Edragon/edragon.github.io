@@ -16,6 +16,10 @@
 
 - [[xiongmai-dat]] - [[cable-ethernet-dat]] - [[IVG-G4H-dat]] - [[camera-IP-dat]]
 
+- [[video-streaming-dat]] - [[RTSP-dat]] - [[onVIF-dat]] - [[camera-IP-dat]]
+
+
+- [[IP-dat]]
 
 
 ## chip 
@@ -26,9 +30,27 @@ check at [[sensor-camera-soc-dat]]
 
 
 
+## connection 
+
+- [[video-streaming-dat]] - [[RTSP-dat]] - [[onvif-dat]]
+
+- [[xiongmai-netip-dat]] - [[vendor-protocols-dat]] - [[interface-dat]]
+
+![](2026-12-04-21-15-01.png)
+
+![](2026-12-04-21-15-49.png)
+
+
+- [[network-dat]] - [[WAN-dat]] - [[LAN-dat]] - [[IP-dat]]
+
+
+
+
 
 
 ## tech 
+
+
 
 - [[wifi-dat]] - [[ethernet-dat]]
 
