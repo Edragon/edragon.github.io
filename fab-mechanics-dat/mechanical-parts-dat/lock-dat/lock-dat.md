@@ -12,3 +12,7 @@
 
 
 ## ref 
+
+
+
+- [[mechanical-parts]] - [[lock]] - [[clamp]] - [[clip]]
