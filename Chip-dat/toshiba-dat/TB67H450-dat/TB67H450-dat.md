@@ -1,7 +1,7 @@
 
 # TB67H450-dat
 
-
+- [[toshiba-dat]] - [[TB67H450-dat]] - [[TB67H451-dat]] 
 
 
 https://toshiba.semicon-storage.com/ap-en/semiconductor/product/motor-driver-ics/brushed-dc-motor-driver-ics/detail.TB67H450FNG.html
@@ -47,6 +47,11 @@ IN1 and IN2 are TTL/CMOS compatible.
 A 3.3 V logic HIGH is safely above the 2.0 V threshold → so 3.3 V works fine.
 
 A 5 V logic HIGH is also allowed (since VIN max is 6 V) → so 5 V is also fine.
+
+
+
+
+- [[capacitor-dat]] - [[capacitor-Electrolytic-dat]]
 
 
 ## ref 

@@ -23,6 +23,10 @@
 
 - if Vref = 1V, I_LIMIT = 1 / (3 * 0.15) = 2.22A
 
+
+
+
+
 ## ref 
 
 - [[motor-driver-dat]] 

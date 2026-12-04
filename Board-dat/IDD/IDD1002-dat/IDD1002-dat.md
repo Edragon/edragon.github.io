@@ -12,7 +12,7 @@
 | ------------ | ---- | ---- | ----- | --- | -------------- |
 | 0.142241 ohm | 0.5R | 0.5R | 0.33R | nc  | 700 mA         |
 
-- [[circuit-resistor-dat]]
+- [[resistor-dat]]
 
 
 ## Breakout board support up to
@@ -35,6 +35,6 @@
 
 ## ref 
 
-- [[led-driver-dat]]
+- [[led-driver-dat]] - [[PT4115-dat]]
 
 - [[IDD1002]]

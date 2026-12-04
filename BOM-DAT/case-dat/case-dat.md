@@ -2,6 +2,9 @@
 # case-dat.md
 
 
+
+- [[screw-dat]] - [[bolt-dat]]
+
 - [[plastic-dat]] - [[plastic-structure-dat]] - [[case-plastic-dat]] - [[case-dat]] - [[fab-3d-print-dat]] - [[injection-molding-dat]] - [[fab-molding-dat]]
 
 - [[case-dat]] - [[servo-driver-dat]] - [[fab-3d-print-dat]]

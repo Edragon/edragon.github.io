@@ -1,6 +1,10 @@
 
 # PT4115-dat 
 
+
+- [[IDD1002-dat]]
+
+
 [[PT4115E-datasheet.pdf]]
 
 The PT4115 is a continuous conduction mode inductive step-down converter, designed for driving single or multiple series connected LED efficiently from a voltage source higher than the total LED chain voltage. 
@@ -26,6 +30,10 @@ Iout = 0.1/0.142241 = 0.7030 A
 ## SCH 3 
 
 ![](2026-03-05-14-38-58.webp)
+
+
+
+
 
 ## ref 
 

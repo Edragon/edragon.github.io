@@ -5,6 +5,16 @@
 - [[PCB-design-dat]] - [[ref-design-dat]] - [[peripherals-dat]] - [[HDK-dat]] - [[M2M-HDK-dat]]
 
 
+
+
+
+## accessories 
+
+- [[case-dat]] 
+
+
+
+
 ## difficulties
 
 - [[PCB-design-complex-dat]]

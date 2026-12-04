@@ -1,10 +1,18 @@
 
 # capacitor-Electrolytic-dat
 
+
+
+
 - [[capacitor-Electrolytic-dat]] - [[capacitor-dat]]
 
 
 ## electrolyte 
+
+
+
+
+
 
 - [[capacitor-Tantalum-dat]]
 
@@ -16,6 +24,8 @@
 - 16V 470UF 体积 8*10.5MM SMD贴片电解
 
 
+- 优质 贴片铝电解电容 50V 47UF 体积 6.3*7.7MM SMD贴片电解 - [[TB67H450-dat]]
+
 
 ## build 
 
@@ -26,5 +36,6 @@
 
 ## ref 
 
-- [[capacitor-dat]]
+- [[capacitor-dat]] - [[capacitor-Electrolytic-dat]]
 
+- [[capacitor]] - [[capacitor-Electrolytic]]
