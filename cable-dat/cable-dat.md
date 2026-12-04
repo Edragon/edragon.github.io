@@ -39,6 +39,9 @@
 
 
 
+wire - [[wire-lashing-dat]] - [[MSW-dat]] - [[cable-dat]]
+
+
 ## data cable 
 
 

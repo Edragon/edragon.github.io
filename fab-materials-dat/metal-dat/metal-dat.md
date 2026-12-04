@@ -1,6 +1,13 @@
 # metal-dat
 
 
+
+
+- [[metal-dat]] - [[wire-steel-dat]] - [[wire-lashing-dat]] 
+
+
+
+
 - [[fab-materials-dat]] - [[metal-dat]]
 
 
