@@ -26,6 +26,13 @@
 ![](2026-11-26-14-14-20.webp)
 
 
+for [[camera-IP-dat]] == 4P cable works OK 
+
+
+## tech 
+
+- [[CONN-RJ45-dat]]
+
 ## short header 
 
 ![](2026-11-28-18-18-23.png)

@@ -21,6 +21,9 @@
 
 - [[IP-dat]]
 
+- [[cable-ethernet-dat]] - [[CONN-RJ45-dat]] - [[camera-IP-dat]] 
+
+
 
 ## chip 
 
