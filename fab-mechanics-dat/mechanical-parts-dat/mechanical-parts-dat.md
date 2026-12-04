@@ -1,6 +1,11 @@
+
+
+
 # mechanical-parts-dat
 
 
+
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
 
 - [[post-dat]] - [[mechanical-parts-dat]]
 

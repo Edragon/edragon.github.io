@@ -323,7 +323,9 @@
 
 - [[mechanical-structure-dat]] - [[tube-dat]] - [[tube-bend-dat]] - [[structure-dat]] - [[structure-t-dat]] - [[frame-profile-dat]]
 
-- [[mechanical-parts-dat]]
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
+
+
 
 - [[alu-extrusion-dat]] - [[ALU-extrusion-1515-sys-dat]] - [[alu-profile-connector-dat]]
 
