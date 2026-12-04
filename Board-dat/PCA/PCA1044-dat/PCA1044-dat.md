@@ -4,6 +4,10 @@
 https://www.electrodragon.com/product/jst-connector-set-female-male-with-14cm-wires/
 
 
+22AWG 
+
+
+
 ## Specs - JST-2P female/male
 
 | specs               | data                                             |

@@ -1,5 +1,9 @@
 
-# AWG-wires-dat
+
+
+
+
+# cable-AWG-dat
 
 20 AWG for 11A Power, Cross-Sect == 0.52 mm
 22 AWG for 7A Power , Cross-Sect == 0.33 mm
@@ -7,6 +11,13 @@
 - [[lab-power-dat]]
 
 # AWG Wire Specifications
+
+
+- [[current-dat]] - [[cable-AWG-dat]]
+
+- 22 AWG for 7A Power, Cross-Sect == 0.33 mm
+- 24 AWG for 3.5A Power, Cross-Sect == 0.20 mm
+- 26 AWG for 2.2A Power, Cross-Sect == 0.13 mm
 
 | **AWG Size** | **Dia (mm)** | **Cross-Sect (mm²)** | **Res (Ohms/km)** | **Max A** (Chassis Wiring) | **Max A** (Power Transmission) |
 | ------------ | ------------ | -------------------- | ----------------- | -------------------------- | ------------------------------ |

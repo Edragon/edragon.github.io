@@ -1,6 +1,13 @@
 
 # PCA1032-dat
 
+- [[cable-SM-dat]]
+
+
+22 AWG 
+
+
+
 ## Info
 
 [product url - 5 Pairs JST SM-2P Wire-to-Wire Cables, Random Color](https://www.electrodragon.com/product/5-pairs-sm-2p-connector-with-cables-20cm-22awg-2-54pitch/)
@@ -11,6 +18,9 @@
 
 
 - [[cable-JST-dat]] - [[wire-to-wire-dat]] - [[PCA1032-dat]] - [[PCA1044-dat]]
+
+
+
 
 ## Applications, category, tags, etc. 
 

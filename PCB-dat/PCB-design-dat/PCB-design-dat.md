@@ -12,7 +12,7 @@
 
 - [[case-dat]] 
 
-
+- [[conn-dat]] - [[cable-dat]] - [[cable-to-cable-dat]]
 
 
 ## difficulties

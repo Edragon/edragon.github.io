@@ -2,7 +2,7 @@
 
 # cable-JST-dat
 
-- [[CONN-JST-dat]]
+- [[CONN-JST-dat]] - [[PCA1044-dat]]
 
 ![](2026-05-07-13-47-29.webp)
 
@@ -19,6 +19,10 @@
 - [[cable-JST-2P-dat]] 
 
 ![](2026-05-23-16-14-27.webp)
+
+
+
+
 
 ## ref 
 

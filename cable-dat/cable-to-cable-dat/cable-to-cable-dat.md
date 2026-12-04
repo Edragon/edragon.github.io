@@ -11,14 +11,25 @@
 
 
 
-## board 
-
-- [[PCA1032-dat]] - [[PCA1044-dat]]
+- [[current-dat]]
 
 
 
+## cable current 
 
-## new type 
+- [[current-dat]] - [[cable-AWG-dat]] - [[cable-JST-dat]]
+
+- 22 AWG for 7A Power, Cross-Sect == 0.33 mm
+- 24 AWG for 3.5A Power, Cross-Sect == 0.20 mm
+- 26 AWG for 2.2A Power, Cross-Sect == 0.13 mm
+
+
+## cable board 
+
+
+
+- [[PCA1032-dat]] - [[PCA1044-dat]] == 22 AWG 
+
 
 - [[cable-XT-dat]]
 
