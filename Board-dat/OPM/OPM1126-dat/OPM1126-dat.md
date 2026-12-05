@@ -6,6 +6,10 @@
 - [[HLW-dat]] - [[HLW8032-dat]]
 
 
+- [[acdc-dat]] - [[meter-energy-dat]] - [[power-meter-dat]]
+
+
+
 ## tech 
 
 - [[serial-dat]] - [[logic-level-shifter-dat]]

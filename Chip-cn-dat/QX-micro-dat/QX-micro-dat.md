@@ -4,17 +4,14 @@
 - [[charge-pump-dat]] - [[QX-micro-dat]] - [[QX2304-dat]]
 
 
-特点
-
-- 最高效率：95%
-- 最高工作频率：300KHz
-- 低静态电流：15uA
-- 可选输出电压：2.5V～3.6V
-- 输出精度：土2.5%
-- 宽输入电压范围：0.9V～3.6V
-- 低纹波，低噪声
+- [[qxs521-dat]] - [[qx5252-dat]] 
+  
+- [[solar-dat]] - [[led-driver-dat]] - [[qx-micro-dat]] - [[IDD1020-dat]]
 
 
-## QX2304 
 
-![](2026-04-21-21-40-00.webp)
+http://www.qxmd.com.cn/en/?about.html
+
+
+
+## ref 

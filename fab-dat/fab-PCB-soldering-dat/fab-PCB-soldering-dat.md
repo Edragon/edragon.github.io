@@ -1,4 +1,15 @@
+
+
+
 # fab-PCB-soldering-dat
+
+
+
+- [[fab-PCB-soldering-dat]] - [[PCB-soldering-baking-dat]] - [[PCB-soldering-dross-dat]] - [[PCB-soldering-skills-dat]] - [[PCB-solder-joint-code-dat]]
+
+
+
+
 
 - [[fab-PCB-soldering-dat]] - [[fab-workspace-dat]]
 

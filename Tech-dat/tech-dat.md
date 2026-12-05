@@ -308,6 +308,8 @@
 
 ## fab Tools and Soldering 
 
+- [[PCB-solder-joint-code-dat]]
+
 - [[fab-dat]] 
 
 - [[fab-PCBA-dat]] - [[fab-PCB-soldering-dat]] - [[fab-PCB-desoldering-dat]] - [[fab-pnp-dat]]

@@ -7,6 +7,14 @@ https://www.electrodragon.com/product/lm75-temperature-sensor-breakout/
 
 
 
+## tech 
+
+- [[JST-SH1.0-dat]]
+
+
+
+
+
 ## ref 
 
 - https://github.com/Edragon/Arduino-main/tree/master/libraries/Temperature_LM75_Derived
