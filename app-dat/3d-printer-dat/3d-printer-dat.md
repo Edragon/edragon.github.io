@@ -1,9 +1,12 @@
 
 # 3d-printer-dat
 
+
+
+
 - [[marlin-dat]]
 
-- [[fab-3d-print-dat]]
+- [[fab-3d-print-dat]] - [[3d-printer-dat]] - [[3d-dat]]
 
 
 
@@ -23,6 +26,10 @@
 [Ramps 2004 LCD Smart Controller (RepRap)](https://www.electrodragon.com/product/ramps-2004-lcd-smart-controller-reprap/)
 
 - [[DRV8825-dat]] - [[SDR1040-dat]] - [[SDR1042-dat]] - [[motor-stepper-dat]] - [[motor-stepper-driver-dat]]
+
+- [[power-supply-dat]] 
+
+
 
 
 
