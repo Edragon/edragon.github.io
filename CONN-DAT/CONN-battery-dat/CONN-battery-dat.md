@@ -2,6 +2,11 @@
 
 # CONN-battery-dat
 
+
+- [[conn-battery-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]]
+
+
+
 - [[CONN-power-dat]] - [[conn-battery-dat]] - [[conn-rc-dat]] - [[CONN-dat]] - [[pitch-dat]]
   
 - [[CONN-deans-dat]] - [[CONN-tamiya-dat]]

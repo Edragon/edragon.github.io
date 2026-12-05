@@ -15,7 +15,7 @@
 
 - [[EDA-simulation-dat]] - [[EDA-dat]]
 
-- [[BOM-dat]] - [[cable-dat]] - [[resistor-dat]] - [[transistor-dat]] - [[ESD-dat]] - [[TVS-dat]] - [[capacitor-dat]] - [[encoder-dat]] - [[bead-dat]] - [[diode-dat]] - [[rectifier-dat]] - [[diode-rectifier-dat]] 
+- [[BOM-dat]] - [[resistor-dat]] - [[transistor-dat]] - [[ESD-dat]] - [[TVS-dat]] - [[capacitor-dat]] - [[encoder-dat]] - [[bead-dat]] - [[diode-dat]] - [[rectifier-dat]] - [[diode-rectifier-dat]] 
 
 - [[mosfet-dat]] [[mos-n-dat]] - [[pump-dat]] - [[triac-dat]] - [[mosfet-array-dat]] - [[mos-p-dat]] - [[mosfet-drive-dat]]
 
@@ -30,9 +30,11 @@
 
 - [[conn-dat]] - [[conn-power-dat]] - [[conn-data-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
 
-- [[conn-dat]] - [[conn-jst-dat]] - [[conn-pin-header-dat]] - [[pitch-dat]] - [[cable-dat]] - [[conn-power-dat]] - [[conn-battery-dat]] - [[conn-cable-terminal-dat]] - [[conn-data-dat]] - [[conn-BTB-dat]] - [[conn-waterproof-dat]]
+- [[conn-dat]] - [[conn-jst-dat]] - [[conn-pin-header-dat]] - [[pitch-dat]] - [[conn-power-dat]] - [[conn-battery-dat]] - [[conn-cable-terminal-dat]] - [[conn-data-dat]] - [[conn-BTB-dat]] - [[conn-waterproof-dat]]
 
 - [[conn-fpc-dat]] - [[conn-fpc-vertical-dat]]
+
+- [[cable-dat]] - [[cable-to-cable-dat]]
 
 ## chips 
 

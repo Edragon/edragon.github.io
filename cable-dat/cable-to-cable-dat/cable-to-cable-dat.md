@@ -17,6 +17,8 @@
 
 ## cable current 
 
+- [[conn-battery-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]] - [[cable-to-cable-dat]]
+
 - [[current-dat]] - [[cable-AWG-dat]] - [[cable-JST-dat]]
 
 - 22 AWG for 7A Power, Cross-Sect == 0.33 mm

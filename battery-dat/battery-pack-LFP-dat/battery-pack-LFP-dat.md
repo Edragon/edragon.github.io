@@ -86,6 +86,6 @@ Due to the characteristic flat discharge curve of $LiFePO_4$ chemistry, open-cir
 
 
 ## Ref
-- [[battery-LFP-pack]] - [[battery-li-lfp]]
+- [[battery-pack-LFP]] - [[batttery-pack-li]] - [[battery-pack]] - [[battery-li-lfp]]
 
 
