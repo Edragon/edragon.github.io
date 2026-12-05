@@ -154,6 +154,8 @@ see more ESP32 apps at NWI section
 
 - [[IDO1007-dat]]
 
+- [[IDD1020-dat]]
+
 
 ### IMS 
 
@@ -641,6 +643,7 @@ Motion sensor - [[sensor-motion-dat]]
 [[sensor-ultrasonic-dat]]
 
 
+- [[SMO1103-dat]] 
 
 
 ### STH

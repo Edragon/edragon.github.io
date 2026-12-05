@@ -120,6 +120,12 @@ SOT23-3
 - [[2N7002-dat]] - [[BSS138-dat]]
 - [[SI2301-dat]]
 
+- [[BSS138-dat]] == J1 / J1Y / SS == [[mosfet-dat]] == [[mos-n-drive-dat]]
+
+- [[mosfet-dat]] - [[CJ-dat]] - [[BSS138-dat]]
+
+
+
 SOP-8
 - [[AO4407-dat]] - [[AOSMD-mosfet-dat]]
 
