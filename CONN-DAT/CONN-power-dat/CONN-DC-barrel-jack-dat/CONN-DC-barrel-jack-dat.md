@@ -1,6 +1,13 @@
 
 # CONN-DC-barrel-jack-dat
 
+
+
+
+- [[conn-battery-dat]] - [[conn-power-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]] - [[conn-dc-barrel-jack-dat]] - [[cable-to-cable-dat]]
+
+
+
 1. Barrel Jack Size (Diameter/Length)
 
 - 5.5mm x 2.1mm: The most common size used for many consumer electronics, including CCTV cameras, routers, and small gadgets.

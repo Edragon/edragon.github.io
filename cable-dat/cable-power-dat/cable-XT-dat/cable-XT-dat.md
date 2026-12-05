@@ -2,6 +2,10 @@
 # cable-XT-dat
 
 
+
+- [[conn-battery-dat]] - [[conn-power-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]] - [[conn-dc-barrel-jack-dat]] - [[cable-to-cable-dat]]
+
+
 - [[conn-rc-dat]] - [[CONN-power-dat]]
 
 - [[cable-XT-dat]] - [[CONN-XT-dat]]

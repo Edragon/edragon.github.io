@@ -17,7 +17,8 @@
 
 ## cable current 
 
-- [[conn-battery-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]] - [[cable-to-cable-dat]]
+- [[conn-battery-dat]] - [[conn-power-dat]] - [[conn-tamiya-dat]] - [[cable-XT-dat]] - [[conn-dc-barrel-jack-dat]] - [[cable-to-cable-dat]]
+
 
 - [[current-dat]] - [[cable-AWG-dat]] - [[cable-JST-dat]]
 
