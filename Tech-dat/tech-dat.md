@@ -327,7 +327,7 @@
 
 - [[mechanical-structure-dat]] - [[tube-dat]] - [[tube-bend-dat]] - [[structure-dat]] - [[structure-t-dat]] - [[frame-profile-dat]]
 
-- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]]
 
 
 
