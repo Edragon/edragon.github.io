@@ -22,6 +22,11 @@ Iout = 0.1/0.142241 = 0.7030 A
 
 
 
+Recommended inductor values for the PT4115 are in the range 27uH to 100uH.
+
+
+
+
 ## SCH2 
 
 ![](2025-12-30-02-24-07.webp)
