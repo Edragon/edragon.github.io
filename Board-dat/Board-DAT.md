@@ -37,7 +37,10 @@
 
 - [[CCO3647-dat]]
 
+
+
 ### CKI
+
 - [[CKI1047-dat]] - [[CKI1028-dat]]
   
 ### CIC 
@@ -61,6 +64,10 @@
 [[DAS1022-dat]] 
 
 [[DAS1016-dat]]
+
+- [[CNC-arduino-shield-dat]] - [[arduino-boards-dat]] - [[DAS1045-dat]] - [[DAS1048-dat]]
+
+
 
 
 ### DAR
@@ -702,3 +709,11 @@ DC current voltage - [[sensor-voltage-dat]]
 
 
 - [[SUO1007-dat]]
+
+
+
+
+## ref 
+
+
+- [[source]]

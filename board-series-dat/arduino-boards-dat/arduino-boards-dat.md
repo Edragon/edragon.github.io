@@ -9,6 +9,12 @@ legacy wiki page - https://www.electrodragon.com/w/Category:Arduino
 
 ## boards 
 
+
+- [[arduino-shield-CNC-dat]] - [[arduino-boards-dat]] 
+
+
+
+
 - [[arduino-nano33-dat]]
 
 - [[arduino-uno-dat]] - [[arduino-pro-mini-dat]] - [[arduino-nano-dat]] - [[arduino-leonardo-dat]]
