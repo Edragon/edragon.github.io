@@ -77,6 +77,8 @@ CY1 CY2 == 常用的典型值是 1 nF ~ 4.7 nF，即 102 ~ 472）
 - [[acdc-gallium-dat]]
 
 
+- [[RC-Snubber-dat]] - [[RCD-snubber-dat]] - [[acdc-dat]]
+
 
 ## Modules 
 
@@ -591,6 +593,13 @@ The operating boundary between CCM and DCM is known as **BCM (Boundary Conductio
 - [[acdc-adapter-dat]] - [[acdc-dat]] - [[acdc-power-supply-dat]]
 
 - [[protection-power-dat]] - [[protection-dat]] - [[protection-acdc-dat]]
+
+
+- [[acdc-dat]] - [[acdc-battery-charger-dat]]
+
+- [[acdc-led-driver-dat]]
+
+
 
 
 
