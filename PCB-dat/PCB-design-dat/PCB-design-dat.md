@@ -15,6 +15,12 @@
 - [[conn-dat]] - [[cable-dat]] - [[cable-to-cable-dat]]
 
 
+
+- [[button-dat]] - [[PCB-button-dat]] - [[PCB-design-dat]]
+
+
+
+
 ## difficulties
 
 - [[PCB-design-complex-dat]]

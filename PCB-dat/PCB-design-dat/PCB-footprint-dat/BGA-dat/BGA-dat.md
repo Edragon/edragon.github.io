@@ -5,6 +5,9 @@
 
 
 
+
+
+
 - [[PCB-footprint-dat]] - [[BGA-dat]] - [[QFN-dat]]
 
 
@@ -18,6 +21,11 @@
 
 
 ## chip 
+
+
+- [[BGA-dat]] - [[M36L0R705-dat]] == TFBGA88 (ZAQ) 8 x 10mm
+
+
 
 - [[IMX307-dat]] - [[IMX415-dat]] - [[BGA-dat]] - [[sony-dat]]
 

@@ -24,6 +24,10 @@
 ## chip and boards 
 
 
+
+- [[LM4890-dat]] - [[console-handheld-dat]] - [[amplifier-audio-dat]] - [[TI-amp-dat]]
+
+
 - [[TDA7498-dat]] - [[ST-audio-dat]] - [[ST-dat]] - [[amplifier-audio-dat]] - [[audio-dat]] == 100W + 100W 
 
 

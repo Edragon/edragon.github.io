@@ -8,6 +8,9 @@
 
 - [[TI-AMP-dat]] - [[TI-audio-dat]] - [[TI-dat]] - [[LM358-dat]]
 
+- [[LM4890-dat]] - [[console-handheld-dat]] - [[amplifier-audio-dat]] - [[TI-amp-dat]]
+
+
 
 
 

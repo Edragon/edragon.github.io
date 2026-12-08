@@ -10,18 +10,22 @@
 
 ## info 
 
+- [[BL-5C-dat]]
+
+
+
 - [[battery-BMS-dat]] - [[battery-charger-dat]]
 
 - [[battery-soldering-dat]]
 
 - high current wires == [[AWG-wires-dat]]
 
-- [[li-battery-app-dat]]
+- [[battery-li-app-dat]]
 
 
 - [[battery-li-dat]] - [[battery-1s-dat]]
 
-- [[battery-pack-dat]]
+- [[battery-pack-li-dat]]
 
 
 - [[battery-li-pouch-dat]] - [[battery-li-dat]] - [[battery-li-ternary-dat]]
