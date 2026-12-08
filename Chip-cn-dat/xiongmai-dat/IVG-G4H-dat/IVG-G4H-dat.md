@@ -179,9 +179,14 @@ pin V1
 
 ![](2026-11-25-20-38-37.webp)
 
+
+- [[cable-ethernet-dat]]
+
 J1 main conn : 
+
 - 1 ETH_LINK_ACT_LED Indicator light
 - 2 ETH_LINK_STA_LED Indicator light
+
 - 3 ETHTX+ ETHTX+
 - 4 ETHTX- ETHTX-
 - 5 ETHRX+ ETHRX+

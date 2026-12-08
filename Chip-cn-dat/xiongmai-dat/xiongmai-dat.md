@@ -31,6 +31,11 @@ SDK开发包https://docs.jftech.com/docs?menusld=ab0ed73834f54368be3e375075e27fb
 电脑远程地址https://www.xmeye.net/index
 
 
+## HDK 
+
+雄迈（Xiongmai）IPC 模组（常见 38×38mm 单板机，如搭载 SSC338 / GK7205V210 等方案的模组）板载接插件的标准 Pitch（引脚中心距）绝大部分为 1.25mm（即常说的 Molex PicoBlade / GH1.25 兼容规格的 1.25mm 间距端子座，俗称“1.25端子”）。
+
+
 
 
 

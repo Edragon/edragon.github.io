@@ -34,7 +34,9 @@
 
 - [[conn-fpc-dat]] - [[conn-fpc-vertical-dat]]
 
-- [[cable-dat]] - [[cable-to-cable-dat]]
+- [[cable-dat]] - [[cable-to-cable-dat]] - [[cable-power-dat]] - [[cable-battery-dat]] - [[cable-data-dat]]
+
+
 
 ## chips 
 

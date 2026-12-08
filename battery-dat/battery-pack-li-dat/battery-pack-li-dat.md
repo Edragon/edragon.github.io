@@ -38,6 +38,8 @@
 - [[battery-pack-design-dat]] 
 
 
+- [[battery-1s-dat]] - [[battery-2s-dat]] - [[battery-3s-dat]] - [[battery-4s-dat]] - [[battery-5s-dat]]
+
 ## accessories
 
 - [[sensor-dc-voltage-dat]]
@@ -243,6 +245,10 @@ How it ruins other paralleled batteries:
 
 **Example:**
 - Upgrade from 2200mAh to 5000mAh for more endurance
+
+
+
+
 
 
 ## reference images 

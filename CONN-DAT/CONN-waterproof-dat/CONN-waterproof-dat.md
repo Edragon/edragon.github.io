@@ -11,7 +11,25 @@
 - [[conn-RJ45-dat]] - [[ethernet-dat]] - [[cable-ethernet-dat]]
 
 
+
+
+
+
+
 ## how to let cable pass through waterproof connector
+
+
+- choose the smallest available connector and cable - [[conn-jst-dat]] < 6 mm 
+
+- [[conn-data-dat]] - [[JST-1.25-dat]] < 6 mm
+
+== choose M12 / hole M6 waterproof connector 
+
+![](2026-12-09-04-35-58.png)
+
+![](2026-12-09-04-43-38.png)
+
+
 
 ## ⭐️⭐️⭐️ 方案 A：先穿线，后压头（孔位完全不用改）
 ① 剪掉网线原有的水晶头（一端即可）
