@@ -627,7 +627,7 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 
 - [[SDR1050-dat]]
 
-- [[SDR1125-dat]]
+- [[SDR1125-dat]] - [[SDR1129-dat]]
 
 - [[SDR1042-dat]] - 
 

@@ -5,7 +5,7 @@
 
 - [[SDR1129-code-dat]]
 
-
+- [[SDR1129-dat]] main control board - [[SDR1136-dat]] drive board - [[SDR1132-dat]] addon board 
 
 ## pins 
 
@@ -32,6 +32,14 @@
 | 16b   | 13        |        | 23b   | 15   |              |
 
 
+
+
+
+## build 
+
+![](2026-12-09-08-19-27.png)
+
+![](2026-12-09-08-20-01.png)
 
 
 

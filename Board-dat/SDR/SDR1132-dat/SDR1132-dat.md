@@ -3,6 +3,13 @@
 # SDR1132-dat
 
 
+
+
+- [[SDR1129-dat]] main control board - [[SDR1136-dat]] drive board - [[SDR1132-dat]] addon board 
+
+
+
+
 - [[CONN-BtB-dat]] - [[code-dat]] - [[SDR1132-dat]]
 
 - [[buzzer-dat]] - [[SSL1019-dat]]
