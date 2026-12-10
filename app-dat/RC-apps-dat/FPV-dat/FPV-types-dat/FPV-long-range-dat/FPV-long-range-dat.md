@@ -8,6 +8,30 @@
 - [[FPV-fleet-dat]]
 
 
+
+
+
+
+## radio link setup 
+
+transmitter setup 
+
+- [[radiomaster-pocket-dat]] == SYS - ExpressLS 
+
+- packet ratio == `50hz (-115db)`
+- telem ratio == `1:4(416bps)`
+
+
+50Hz（-115dB）是 2.4G 里最灵敏的档位。对比一下：100Hz Full 和 150Hz 都是 -112，250Hz 是 -108。高 7dB 大约等于 2.24 倍距离。
+
+1:4 是 2–10km 的常规档。实际含义是：每 4 个上行包回 1 个遥测包，遥测更新率 50÷4 = 12.5Hz，带宽 416bps 约每秒 52 字节，传 RSSI、LQ、电压够用。
+
+如果以后要在船上回传 GPS 坐标这类多字段数据，1:4 会偏紧，那时再考虑 1:2。
+
+
+
+
+
 ## build 
 
 

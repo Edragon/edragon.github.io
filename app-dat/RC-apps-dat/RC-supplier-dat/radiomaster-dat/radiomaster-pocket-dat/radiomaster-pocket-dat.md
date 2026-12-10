@@ -27,6 +27,43 @@
 - [[betaflight-dat]]
 
 
+- [[FPV-dat]]
+
+
+## setup 
+
+### SYS == TOOLS
+
+
+- [[rc-protocols-dat]]
+
+- [[FPV-long-range-dat]]
+
+- [[ELRS-RX-dat]]
+
+in SYS - ExpressLS scan == 
+
+    ELRS  0/50  C
+    └─┬─┘ └─┬─┘ │
+      │     │    └── C = 已连接 / - = 未连接
+      │     └─────── Packet Counter（Bad / Good）
+      └───────────── 模块名
+
+
+packet telem ratio 
+
+| 看到                  | 含义                   | 判断                                       |
+| --------------------- | ---------------------- | ------------------------------------------ |
+| 0/50 + C              | Bad=0、Good=50、已连接 | 全部正确                                   |
+| 0/50 + -              | 模块正常但接收机没连上 | 查接收机是否上电、是否重启过、绑定有没有丢 |
+| Bad 数往上走          | 遥控器到模块串口不稳   | 查波特率（应 5.25M）、模块是否过热         |
+| 第二个数是 25 不是 50 | 撞上包率减半的已知 bug | 重启遥控器                                 |
+| 一直 0/0 或数字不动   | 模块没正常收包         | 查内置模块是否设为 CRSF                    |
+
+
+
+
+### MDL == modelsel 
 
 
 
@@ -257,28 +294,44 @@ In the context of the RadioMaster Pocket, T1 and T4 refer to the horizontal trim
 
 RC template 
 
-| Input   | Type            | default  | modify |
-| ------- | --------------- | -------- | ------ |
-| CH4     | Stick           | Roll     |        |
-| CH2     | Stick           | Pitch    |        |
-| CH3     | Stick           | Yaw      |        |
-| CH1     | Stick           | Throttle |        |
-| CH5 SA  | 2-pos Self-lock | Arm/Aux  |        |
-| CH6 SB  | 3-pos           | Mode/Aux |        |
-| CH7 SC  | 3-pos           | Mode/Aux |        |
-| CH8 SD  | 2-pos Self-lock | Aux      |        |
-| CH9 SE  | Momentary       | Beep/Aux |        |
-| CH10 S1 | Knob            | Trim/Aux |        |
+| Index | Input              | Type            | FPV TAER | modify |
+| ----- | ------------------ | --------------- | -------- | ------ |
+| CH1   | T Throttle         | Stick           | Throttle |        |
+| CH2   | A Roll (Aileron)   | Stick           | Roll     |        |
+| CH3   | E Pitch (Elevator) | Stick           | Pitch    |        |
+| CH4   | R Yaw (Rudder)     | Stick           | Yaw      |        |
+| CH5   | SA                 | 2-pos Self-lock | Arm/Aux  |        |
+| CH6   | SB                 | 3-pos           | Mode/Aux |        |
+| CH7   | SC                 | 3-pos           | Mode/Aux |        |
+| CH8   | SD                 | 2-pos Self-lock | Aux      |        |
+| CH9   | SE                 | Momentary       | Beep/Aux |        |
+| CH10  | S1                 | Knob            | Trim/Aux |        |
+
+**AETR** == main 
+
+| Index | Input              | Type             | FPV TAER | modify |
+| ----- | ------------------ | ---------------- | -------- | ------ |
+| CH1   | A Roll (Aileron)   | right-up/down    | Aileron  |        |
+| CH2   | E Pitch (Elevator) | right-left/right | Elevator |        |
+| CH3   | T Throttle         | left-up/down     | Throttle |        |
+| CH4   | R Yaw (Rudder)     | left-left/right  | Yaw      |        |
+| CH5   | SA                 | 2-pos Self-lock  | Arm/Aux  |        |
+| CH6   | SB                 | 3-pos            | Mode/Aux |        |
+| CH7   | SC                 | 3-pos            | Mode/Aux |        |
+| CH8   | SD                 | 2-pos Self-lock  | Aux      |        |
+| CH9   | SE                 | Momentary        | Beep/Aux |        |
+| CH10  | S1                 | Knob             | Trim/Aux |        |
 
 
+TAER
 
+| Channel | TAER             | AETR     |
+| ------- | ---------------- | -------- |
+| CH1     | Throttle         | Aileron  |
+| CH2     | Roll (Aileron)   | Elevator |
+| CH3     | Pitch (Elevator) | Throttle |
+| CH4     | Yaw (Rudder)     | Rudder   |
 
-| Channel | Function         |
-| ------- | ---------------- |
-| CH4     | Roll (Aileron)   |
-| CH2     | Pitch (Elevator) |
-| CH3     | Yaw (Rudder)     |
-| CH1     | Throttle         |
 
 
 

@@ -23,6 +23,10 @@
 - [[radiomaster-dat]] - [[radiomaster-pocket-dat]] - [[radiomaster-pocket-CC2500-dat]] - [[frsky-dat]]
 
 
+
+
+## info 
+
 睿斯凯协议（FrSky）
 
 公司：FrSky（睿斯凯，深圳，1998 年成立）
@@ -44,6 +48,10 @@
 
 
 ## frsky D8 to D16 
+
+
+
+
 
 D8 的遥测表现差是由协议本身和回传功率共同造成的，并非可以修好的故障
 
@@ -78,6 +86,37 @@ D8 的遥测只支持有限的几项：A0 / A1 / RSSI / TX_RSSI / TX_LQI
 二、⭐ 优化手段（按收益排序，全部只用软件）
 
 ① ⭐⭐ 切到 D16 —— 单项收益最大
+
+
+on receiver 
+
+
+   Betaflight Configurator 连接
+   → Configuration 标签页
+   → Receiver Mode 选【SPI RX Support】
+   → Provider 选【Frsky_X】(= D16)
+   → Save and Reboot
+
+CLI 验证：
+
+   set rx_spi_protocol = FRSKY_X
+   save
+
+transmitter side 
+
+
+   ① 插上 IRX4 Nano 到 Nano 仓
+   ② 按【MDL】→ 模型设置 → Internal RF 设为【OFF】
+      （必须关掉内置 ELRS，否则冲突）
+   ③ External RF → Mode 选【MULTI】
+      → Type/Protocol 选【FrSky】
+      → 子协议选【FrSkyX】(D16)
+      ⚠️ 是 FrSkyX，不是 X2
+   ④ 子选项 8ch 或 16ch —— 建议 8ch，延迟低
+   ⑤ 在 External RF 里执行 Bind
+
+
+
 
 set rx_spi_protocol = FRSKY_X
 save
