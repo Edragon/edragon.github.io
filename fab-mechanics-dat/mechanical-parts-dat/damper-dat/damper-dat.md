@@ -6,6 +6,14 @@
 damper is a mechanical device that resists motion via viscous friction. It is used to reduce vibrations, shocks, and oscillations in mechanical systems.
 
 
+
+
+
+## damper adjustment
+
+![](2026-12-10-15-53-27.png)
+
+
 ## Friction / Viscous Damper
 
 ### damper linear

@@ -325,13 +325,15 @@
 - [[heatbed-dat]]
 
 
-## Mechnicals 
+## Mechnicals and fab
 
 - [[mechanical-structure-dat]] - [[tube-dat]] - [[tube-bend-dat]] - [[structure-dat]] - [[structure-t-dat]] - [[frame-profile-dat]]
 
-- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]]
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]] - [[damper-dat]] - [[screw-dat]] - [[bolt-dat]] - [[pin-dat]]
 
+- [[fab-mechanics-dat]] - [[fab-materials-dat]] - [[alu-extrusion-dat]]
 
+- [[fab-mechanics-dat]] - [[fab-tools-mechanical-dat]] - [[CAD-dat]] - [[CNC-dat]] 
 
 - [[alu-extrusion-dat]] - [[ALU-extrusion-1515-sys-dat]] - [[alu-profile-connector-dat]]
 
@@ -350,11 +352,6 @@
 ## fab 
 
 - [[fab-product-dat]] - [[fab-3d-print-dat]]
-
-- [[fab-mechanics-dat]] - [[fab-materials-dat]] - [[alu-extrusion-dat]]
-
-- [[fab-mechanics-dat]] - [[fab-tools-mechanical-dat]] - [[CAD-dat]] - [[CNC-dat]] - [[screw-dat]] - [[bolt-dat]]
-
 
 - [[fab-mechanics-dat]] - [[fab-materials-dat]] 
 

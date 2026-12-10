@@ -5,7 +5,7 @@
 
 
 
-- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]]
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]] - [[pin-dat]] - [[damper-dat]]
 
 - [[post-dat]] - [[mechanical-parts-dat]]
 

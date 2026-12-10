@@ -14,6 +14,15 @@
 
 
 
+## types 
+
+
+- M16x1.5 
+- M16x1.25
+
+![](2026-12-10-15-53-58.png)
+
+
 
 
 ## how to let cable pass through waterproof connector
