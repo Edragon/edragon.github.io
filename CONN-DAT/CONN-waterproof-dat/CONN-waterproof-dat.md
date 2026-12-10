@@ -2,7 +2,9 @@
 # CONN-waterproof-dat
 
 
-- [[case-waterproof-dat]] - [[CONN-waterproof-dat]]
+- [[case-waterproof-dat]] - [[waterproof-container-dat]] - [[CONN-waterproof-dat]] - [[cable-waterproof-dat]] - [[waterproof-dat]]
+
+
 
 
 
@@ -11,6 +13,12 @@
 - [[conn-RJ45-dat]] - [[ethernet-dat]] - [[cable-ethernet-dat]]
 
 
+
+## best match connector 
+
+- [[cable-ethernet-dat]] - [[cable-data-dat]] 
+
+- [[cable-power-dat]] - [[conn-jst-dat]] === - [[CONN-waterproof-dat]] M10 
 
 
 

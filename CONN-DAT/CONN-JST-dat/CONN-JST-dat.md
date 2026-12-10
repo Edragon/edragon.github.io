@@ -18,6 +18,11 @@
 
 
 
+## installation 
+
+- [[cable-power-dat]] - [[conn-jst-dat]] === - [[CONN-waterproof-dat]] M10 
+
+
 ## data 
 
 ![](2026-11-21-16-30-00.webp)
