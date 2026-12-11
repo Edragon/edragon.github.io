@@ -3,6 +3,34 @@
 
 - [[rectifier-dat]] - [[diode-rectifier-dat]] 
 
+
+
+
+
+## BYW29-200
+
+- [[onsemi-dat]] - [[BYW29-200-dat]] - [[diode-rectifier-dat]]
+
+
+Diode 200 V 8A Through Hole TO-220AC
+
+The BYW29-200 is a 200 V, 8 A ultrafast recovery rectifier diode in a through-hole TO-220AC package. It is used in switching power supplies, inverters, and freewheeling applications, though several versions are discontinued or obsolete.
+
+Key Specs
+
+• Repetitive Peak Reverse Voltage (\(V_{RRM}\)): 200 V
+• Average Forward Current (\(I_{F(AV)}\)): 8 A
+• Peak Non-Repetitive Surge Current (\(I_{FSM}\)): 100 A
+• Reverse Recovery Time (\(t_{rr}\)): ~25–35 ns (ultrafast recovery)
+• Forward Voltage Drop (\(V_{F}\)): Typically ~0.8 V–1.3 V depending on current and manufacturer test conditions
+• Package: TO-220AC (through-hole, 2-pin; note that the mounting tab/heatsink is connected to the cathode in standard TO-220AC pinouts)
+
+
+
+
+
+
+
 ## MBR20200FCT 
 
 The MBR20200FCT is a 20A, 200V high-voltage power Schottky barrier rectifier diode featuring an insulated ITO-220AB package, low power loss, and high efficiency. 

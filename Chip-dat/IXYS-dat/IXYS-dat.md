@@ -3,7 +3,7 @@
 
 
 
-- [[I2C-repeater-dat]]
+- [[I2C-repeater-dat]] - [[relay-SSR-dat]] - [[LCA710-dat]] - [[IXYS-dat]]
 
 ## CPC5902G-I2C
 

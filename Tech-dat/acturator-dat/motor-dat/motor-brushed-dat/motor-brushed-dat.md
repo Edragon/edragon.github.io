@@ -75,7 +75,9 @@ If you are using a microcontroller to drive them, keep the CCW-running motor (or
 
 
 
-- [[motor-130-dat]] - [[motor-380-dat]]
+- [[motor-130-dat]] 
+  
+- [[motor-380-dat]] == 9V == - [[rc-boat-dat]]
 
 
 | Motor Series | Size (approx.)  | Voltage Range | Typical Power | Common Use                                |
@@ -94,6 +96,9 @@ If you are using a microcontroller to drive them, keep the CCW-running motor (or
 | **550**      | ~60 mm length   | 6V – 24V      | ~75–200 W     | Power tools, gearboxes                    |
 | **775**      | ~70 mm length   | 12V – 24V     | ~150–350 W    | High-power drills, CNC, mobility projects |
 | **895**      | ~80 mm length   | 12V – 36V     | ~200–500 W    | High torque, heavy loads                  |
+
+
+
 
 365 type motor : 12V - 11600rpm
 

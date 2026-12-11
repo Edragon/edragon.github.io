@@ -5,6 +5,17 @@
 
 
 
+
+
+
+
+## chips 
+
+
+
+
+- [[relay-SSR-dat]] - [[LCA710-dat]] - [[IXYS-dat]]
+
 ELM440A(TA)(BMS)-VG SOP-4 固态继电器光耦
 
 ELM406A(TA)-G SOP-4 固态继电器光耦 60V

@@ -11,13 +11,28 @@
 
 - [[e-bike-dat]] - [[ATV-dat]] - [[motorcycle-dat]] - [[scooter-dat]] - [[AGV-dat]]
 
-- [[electric-dirt-bike-dat]]
 
-- [[electric-kart-dat]]
+
+- [[bike-dat]] - [[e-bike-dat]]
+
+
+- [[electric-dirt-bike-dat]] - [[electric-kart-dat]] - [[electric-scooter-dat]]
+
+
 
 - [[parachute-dat]]
 
 
+
+
+## accessories 
+
+- [[bike-dat]] - [[hook-tow-dat]]
+
+- [[selfie-stick-dat]] - [[camera-mount-dat]]
+
+
+## info 
 
 
 ### Core Terminology Breakdown
