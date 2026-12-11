@@ -3,6 +3,18 @@
 # choke-dat
 
 
+
+
+
+
+## chips 
+
+- [[SCHAFFNER-EMC-dat]] - [[choke-dat]]
+
+18 - 2LN CM CHOKE 3.3mH 4A 46mOhm TH - RN122-4-02-3M3 - 360 - SCHAFFNER EMC INC
+
+
+
 ## common mode choke
 
 - [[CR6842-dat]] - [[chip-rail-dat]] - [[AC-mains-dat]]

@@ -2,6 +2,9 @@
 # current-sensor-dat.md
 
 
+
+- [[sensor-dat]] - [[sensor-current-dat]] - [[AD-sensor-dat]] - [[MAX4080-dat]]
+
 - [[sensor-current-dat]] - [[motor-driver-dat]] - [[ACS722-dat]] - [[DRV84x2-dat]]
 
 

@@ -1,6 +1,12 @@
 
 # AD-sensor-dat
 
+
+
+- [[sensor-dat]] - [[sensor-current-dat]] - [[AD-sensor-dat]]
+
+
+
 - [[AD8232-dat]] 
 
 

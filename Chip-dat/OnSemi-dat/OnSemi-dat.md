@@ -75,6 +75,10 @@ MOC3061M, MOC3062M, MOC3063M, MOC3162M, MOC3163M
 
 ### diode power rectifier 
 
+
+MBRS260T3G - DIODE SCHHOTTKY RECTIFIER 2A 60V
+ 
+
 - [[onsemi-dat]] - [[BYW29-200-dat]] - [[diode-rectifier-dat]]
 
 

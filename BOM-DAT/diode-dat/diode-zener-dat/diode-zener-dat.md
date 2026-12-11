@@ -6,9 +6,25 @@
 
 
 ## info 
+
+
 A Zener diode is a special type of diode designed to reliably allow current to flow "backwards" (in the reverse-biased direction) when a specific set reverse voltage, known as the Zener voltage, is reached.
 
 Its primary application is to provide a stable reference voltage. When reverse-biased at or above its Zener voltage, it maintains a nearly constant voltage across its terminals, even if the current through it varies. This makes it useful for voltage regulation and protection circuits.
+
+
+
+
+## BZX 
+
+BZX84J-B10 - DIODE ZENER 10V±2% 550mW SOD323F
+
+BZX84J-B5V1 - DIODE ZENER 5.1V±2% 550mW SOD323F
+
+- [[NXP-dat]] - [[diode-zener-dat]]
+
+
+
 
 ## BZT52
 

@@ -1,5 +1,14 @@
 
+
+
 # power-switch-dat
+
+
+- [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[power-switch-dat]] - [[BTS723GW-dat]]
+
+![](2026-12-11-17-30-48.png)
+
+
 
 power switch and distribution 
 

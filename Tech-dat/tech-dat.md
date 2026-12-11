@@ -15,7 +15,7 @@
 
 - [[EDA-simulation-dat]] - [[EDA-dat]]
 
-- [[BOM-dat]] - [[resistor-dat]] - [[transistor-dat]] - [[ESD-dat]] - [[TVS-dat]] - [[capacitor-dat]] - [[encoder-dat]] - [[bead-dat]] - [[diode-dat]] - [[rectifier-dat]] - [[diode-rectifier-dat]] 
+- [[BOM-dat]] - [[resistor-dat]] - [[transistor-dat]] - [[ESD-dat]] - [[TVS-dat]] - [[capacitor-dat]] - [[encoder-dat]] - [[bead-dat]] - [[diode-dat]] - [[rectifier-dat]] - [[diode-rectifier-dat]] - [[fuse-dat]] - [[choke-dat]]
 
 - [[mosfet-dat]] [[mos-n-dat]] - [[pump-dat]] - [[triac-dat]] - [[mosfet-array-dat]] - [[mos-p-dat]] - [[mosfet-drive-dat]]
 
@@ -254,7 +254,9 @@
 
 - [[I2S-dat]] - [[speaker-I2S-dat]] - [[sensor-microphone-I2S-dat]] - [[sensor-microphone-dat]] - [[I2S-speaker-microphone-dat]] - [[PDM-dat]] - [[speaker-dat]]
 
-- [[filter-dat]]
+- [[filter-dat]] - [[filter-EMI-dat]]
+
+
 
 - [[transmitter-current-dat]]
 

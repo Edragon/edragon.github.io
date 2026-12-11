@@ -7,6 +7,23 @@
 - [[PCB-dat]] - [[PCB-design-dat]]
 
 
+- [[murata-dat]] - [[bead-dat]]
+
+
+
+
+
+
+## chips 
+
+- [[FAIR-RITE-dat]] - [[MURATA-dat]] - [[bead-dat]]
+
+FERRITE BEAD 26 Ohm 6A 0603 - BLM18SG260TN1
+	
+FERRITE CHIP BEAD 120 Ohm 0603 - 2506031217Y0 - 4300 - FAIR-RITE PRODUCTS CORP
+
+
+
 ## 1. Decision Breakdown
 
 | Scenario                                                                               | Ferrite Bead Needed?                                                                                                                                                     |

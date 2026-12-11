@@ -8,6 +8,9 @@
 
 
 
+
+
+
 PTVSHC3N12VU
 
 
@@ -24,9 +27,18 @@ PTVSHC3N12VU (Marking: T12 003)
 - • Typical use: Protecting mobile devices, notebooks, and data/power lines from electrostatic discharge (ESD) and voltage transients.
 
 
+## ESD9L
+
+ESD9L5.0ST5G - DIODE TVS 5VWM 9.8VC SOD923
 
 
-## SMBJ5.0A
+## SMBJ
+
+SMBJ51CA - DIODE TVS BIDIR  51V 600W
+
+
+
+### SMBJ5.0A
 
 Recommended SMBJ Model:
 For 5V systems, the SMBJ5.0A (or SMBJ5.0CA for bidirectional protection) is a suitable choice.

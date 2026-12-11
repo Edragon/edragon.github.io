@@ -9,6 +9,16 @@
 
 - [[filter-EMI-dat]] - [[murata-dat]] - [[filter-dat]] - [[EMI-dat]]
 
+
+
+- [[murata-dat]] - [[filter-EMI-dat]] 
+
+- [[murata-dat]] - [[bead-dat]]
+
+
+
+
+
 ## BNX022-01L
 
 

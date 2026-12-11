@@ -5,6 +5,14 @@
 
 
 
+
+
+- 10 - ATTENUATOR 3dB 0805 - PAT1220-C3dB-T - 1010 - SUSUMU 
+- 11 - ATTENUATOR 9dB 0805 - PAT1220-C9dB-T - 1010 - SUSUMU
+
+- [[susumu-dat]] - [[attenuator-dat]]
+
+
 ZSAT-31R5+
 
 
