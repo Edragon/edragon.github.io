@@ -1,9 +1,9 @@
 
 
 
-# clip-c-dat
+# clamp-c-dat
 
-- [[clip-c-dat]] - [[clip-dat]] 
+- [[clamp-c-dat]] - [[clamp-dat]] - [[clip-dat]] 
 
 
 ## U-type version 1 

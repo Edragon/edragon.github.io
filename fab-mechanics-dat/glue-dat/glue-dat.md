@@ -260,6 +260,42 @@ Some filaments (like PETG or nylon) may feel **greasy** or attract **oil/dust**,
 
 
 
+## home decor glue  
+
+1. 免钉胶 Construction adhesive
+
+也叫 heavy-duty adhesive、panel adhesive、mounting adhesive，零售端常直接叫 Liquid Nails（品牌名被通用化，类似“邦迪”代指创可贴）。
+
+"A thick, high-strength adhesive applied with a caulking gun to bond panels, trim and fixtures to walls without nails or screws. It bridges gaps up to 3/8 inch and grabs almost instantly, replacing mechanical fasteners for light decorative elements."
+
+2. 玻璃胶 Silicone sealant
+
+也叫 silicone rubber sealant、RTV silicone（room-temperature vulcanizing，室温硫化）。英国和澳洲更常叫 silicone mastic。
+
+"A moisture-curing elastomeric sealant based on polysiloxane. It cures into a flexible, weather-resistant rubber that accommodates movement between substrates. Supplied as acetic-cure (acidic, strong vinegar smell, corrosive to metal and stone) or neutral-cure (alcohol or oxime type, non-corrosive)."
+
+![](2026-12-11-23-34-05.png)
+
+3. 白乳胶 PVA adhesive
+
+全称 polyvinyl acetate adhesive，也叫 white glue、wood glue、carpenter's glue。
+
+"A water-based polyvinyl acetate emulsion that cures as water evaporates and diffuses into the wood. It forms a strong, slightly flexible bond on porous materials such as wood, paper and fabric, but has poor water resistance and limited heat resistance."
+
+4. 瓷砖胶 Tile adhesive / thin-set mortar
+
+技术名是 cementitious adhesive，标准代号 C。
+
+"A pre-blended dry mortar of cement, graded sand and polymer additives, mixed with water on site and applied in a thin bed of 3–5 mm with a notched trowel. Classified under EN 12004 and ISO 13007 as C1 (≥0.5 MPa) or C2 (≥1.0 MPa) tensile adhesion strength."
+
+5. 发泡胶 Polyurethane expanding foam
+
+也叫 PU foam、spray foam、foam sealant。技术名 OCF（one-component foam）。
+
+"A one-component, moisture-curing polyurethane foam that expands on dispensing to fill, insulate and seal irregular gaps and penetrations. It skins over in about 10 minutes, can be trimmed at around 25 minutes, and cures into a closed-cell foam with low thermal conductivity."
+
+
+
 
 ## ref 
 
