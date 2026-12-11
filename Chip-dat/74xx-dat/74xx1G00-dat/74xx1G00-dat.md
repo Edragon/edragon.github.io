@@ -1,5 +1,32 @@
 
-# 74xx1G07-dat
+
+
+
+# 74xx1G00-dat.md
+
+
+
+- [[74xx1G00-dat]] - [[74xx1G07-dat]] - [[74xx1G08-dat]] - [[74xx1G14-dat]]
+
+- [[logic-NAND-dat]] - [[logic-AND-dat]] - [[logic-XOR-dat]] - [[logic-inverter-dat]] - [[logic-gate-dat]]
+
+
+
+
+SN74LVC2G00 Dual 2-Input Positive-NAND Gate
+
+![](2026-09-03-16-40-07.webp)
+
+
+
+
+## 74xx1G00-dat
+
+![](2024-11-22-17-28-16.webp)
+
+
+
+
 
 The 74LVC1G00 is a single 2-input NAND gate from the 74LVC family of high-speed CMOS logic devices. It is widely used in digital systems for its compact design, low power consumption, and versatile operation.
 
@@ -12,6 +39,10 @@ Performs the NAND (NOT AND) logic operation:
     Output = NOT (A AND B)
 
 ![](2024-11-22-17-26-44.webp)
+
+
+
+
 
 The output is LOW only when both inputs are HIGH.
 
@@ -60,3 +91,8 @@ Can act as a simple level shifter for low-to-high voltage interfacing, depending
 Clock and Control Logic:
 
 Used in control circuits, clock generation, and synchronization.
+
+
+
+
+## ref 

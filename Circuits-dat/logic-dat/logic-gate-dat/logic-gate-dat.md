@@ -6,7 +6,9 @@
 
 - [[buffer-dat]] - [[74xx-dat]]
 
-- [[logic-XOR-dat]] - [[logic-NAND-dat]] - [[logic-inverter-dat]] - [[logic-gate-dat]]
+
+- [[logic-NAND-dat]] - [[logic-AND-dat]] - [[logic-XOR-dat]] - [[logic-inverter-dat]] - [[logic-gate-dat]]
+
 
 
 
@@ -62,38 +64,10 @@ The NC7SZ00 is a single two−input NAND gate from onsemi’s Ultra−High Speed
 
 SN74HC11N ==  'AND' GATE TRIPLE, 3-INPUT
 
-### SN74AHC1G08
 
-SN74AHC1G08 Single 2-Input Positive-AND Gate
-
-The SN74AHC1G08 device is a single 2-input positive-AND gate. The device performs the Boolean function 
-
-    Y = A ● B 
-    or Y = A + B 
-
-in positive logic.
-
-| A   | B   | Y   |
-| --- | --- | --- |
-| H   | H   | H   |
-| L   | X   | L   |
-| X   | L   | L   |
+- [[74xx1G08-dat]] - [[logic-gate-AND-dat]]
 
 
-| Input A | Input B | Output |
-| ------- | ------- | ------ |
-| 0       | 0       | 0      |
-| 0       | 1       | 0      |
-| 1       | 0       | 0      |
-| 1       | 1       | 1      |
-
-
-
-| Term              | Meaning                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| AND gate          | Basic logic gate: output is 1 only if both inputs are 1              |
-| Positive-AND gate | Same thing — "positive" means using standard logic levels (high = 1) |
-| Negative logic    | Less common, where high voltage = logic 0                            |
 
 ## OR gate
 

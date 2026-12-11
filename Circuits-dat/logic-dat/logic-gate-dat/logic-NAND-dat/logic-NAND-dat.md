@@ -13,9 +13,10 @@
 - [[logic-NAND-dat]] - [[AD-logic-dat]] - [[logic-dat]]
 
 
-SN74LV`C2G00 Dual 2-Input Positive-NAND Gate
 
-![](2026-09-03-16-40-07.webp)
+- [[74xx1G00-dat]] - [[logic-NAND-dat]] 
+
+
 
 
 

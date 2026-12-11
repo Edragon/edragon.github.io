@@ -1,5 +1,15 @@
 
+
+
+
+
 # 74xx1G07-dat
+
+
+- [[buffer-dat]]
+
+
+
 
 The 74HC1G07 is a single buffer with an open-drain output, part of the 74HC family of high-speed CMOS logic devices. It is used in various digital applications requiring buffering and interfacing.
 
