@@ -119,52 +119,6 @@ he ran **2S** → 40+ A in reality.
 
 
 
-## installation 
-
-- [[quadcopter-dat]] - [[FPV-dat]] - [[motor-FPV-dat]]
-
-
-### option normal - prop in 
-
-see [[mobula8-dat]] 
-
-- motor 1 RR == 2023R CCW 
-- motor 2 FR == 2023 CW
-- motor 3 RL == 2023 CW
-- motor 4 FL == 2023R CCW
-
-![](2026-09-19-16-25-45.webp)
-
-
-### option reversed - prop out 
-
-Props-Out 的主要好处（其实只有一条）：
-- 撞机时桨叶更容易被"推离"障碍物 → 少断桨（桨叶存活率略高）
-
-代价：
-- 要改电机转向 + 换桨 + 改设置（3 处）
-
-
-- motor 1 RR == 2023 CW 
-- motor 2 FR == 2023R CCW
-- motor 3 RL == 2023R CCW
-- motor 4 FL == 2023 CW
-
-visual setup 
-
-          机头（前）
-    motor4            motor2
-    CW ↻            CCW ↺
-
-    motor3            motor1
-    CCW ↺           CW ↻
-          机尾（后）
-
-![](2026-09-19-16-00-49.webp)
-
-![](2026-09-19-16-03-50.webp)
-
-
 
 ## type by size 
 

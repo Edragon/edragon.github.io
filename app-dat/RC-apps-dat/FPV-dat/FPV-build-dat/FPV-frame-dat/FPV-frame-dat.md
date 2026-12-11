@@ -10,6 +10,8 @@
 - [[FPV-frame-pusher-dat]] - [[FPV-frame-dat]] 
 
 
+- [[FPV-frame-dat]] - [[propeller-FPV-dat]] - [[FPV-build-dat]] - [[motor-FPV-dat]]
+
 ## up-side-down frame 
 
 ![](2026-10-28-03-35-12.webp)
