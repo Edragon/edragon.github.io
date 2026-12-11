@@ -22,6 +22,11 @@
 EC5-F EC5-M 航模插头连接线 大电流100 动力电池 香蕉 插头
 
 
+## 8-in-1 battery connectors 
+
+![](2026-12-11-21-01-23.png)
+
+
 ## common battery output 
 
 - [[conn-dc-barrel-jack-dat]] == female + male 

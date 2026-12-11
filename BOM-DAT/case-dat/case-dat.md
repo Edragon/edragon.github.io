@@ -86,6 +86,20 @@ https://www.electrodragon.com/product-category/prototype/proto-case/
 
 
 
+## design 
+
+### slider 
+
+![](2026-12-11-21-18-53.png)
+
+![](2026-12-11-21-19-10.png)
+
+
+### battery lid 
+
+![](2026-12-11-21-19-25.png)
+
+
 
 ## build 
 

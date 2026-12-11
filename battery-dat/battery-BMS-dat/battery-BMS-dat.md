@@ -17,6 +17,17 @@
 - [[battery-protector-dat]]
 
 
+
+
+
+## chip 
+
+- [[jikong-dat]] - [[battery-BMS-dat]] - [[bluetooth-dat]]
+
+
+
+
+
 ## charge and supply 2in1 
 
 - CD42

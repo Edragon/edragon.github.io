@@ -28,6 +28,103 @@
 
 
 
+## setup 
+
+2/13
+
+- Model name FR
+- Timer 1 OFF
+- Timer 2 OFF
+- Timer 3 OFF
+- E.Limits
+- [Reset.]
+- E.Trims ✔
+- Show Trims No
+- Trim Step Fine
+- Throttle 
+- Pre-start. Checks
+- Ctr Beer RETA1 
+- ADC filter Global
+- Reg ID *
+- Internal RF 
+  - Mode OFF
+- External RF
+  - Mode MULTI
+  - Type Frsky x
+  - Subtype CH_16
+  - Status No telemetry
+  - Ch. Range CH1-16
+  - Receiver 00 [Brd] [Rng]
+  - Low Power 口 
+  - Freq tune 0 RSSI(0) 
+  - Bind Ch. 口
+  - Failsafe Not set
+- Trainer
+  - Mode Slave/Jack
+  - Ch. Range CH1-8
+  - PPM frame 22.5ms 300u - 
+- Enabled Features
+
+
+### setup explanations 
+
+These options come from the **Model Setup** page in **EdgeTX** (on your **RadioMaster Pocket**), configured to use an external multi-protocol module (such as a Nano 4-in-1 module) to control an FrSky receiver (like your Happymodel Mobula6).
+
+Here is a breakdown of what each setting does:
+
+---
+
+#### 1. General Model & Timer Settings
+
+* **Model name `FR**`: The display name of the currently active model profile (short for FrSky).
+* **Timer 1 / 2 / 3 `OFF**`: Programmable flight timers (countdown or stopwatch) that can be triggered by switches or throttle position to track battery flight time.
+* **E.Limits (Extended Limits)**: Unchecked (`OFF`). When enabled, it allows servo/channel output throws to exceed the standard $\pm 100\%$ range up to $\pm 125\%$ or $\pm 150\%$ (useful for mechanical linkages on fixed-wings or RC boats, usually kept off for Betaflight quads).
+* **`[Reset.]`**: A shortcut menu to reset flight data, timers, or telemetry values for the current session.
+
+---
+
+#### 2. Trims & Pre-Flight Checks
+
+* **E.Trims `✔` (Extended Trims)**: Enabled. Allows the trim buttons to shift the center point across the entire travel range instead of just a small percentage. *(Tip: For Betaflight quads like the Mobula6, trims are normally kept centered at 0, so avoid accidentally bumping them).*
+* **Show Trims `No**`: Hides the numerical trim offset values on the main home screen.
+* **Trim Step `Fine**`: Sets how much each click of a trim button adjusts the center point (`Fine` gives small, precise increments).
+* **Throttle**: Sub-menu for throttle source, trim-idle-only (`T-Trim`), and throttle reverse.
+* **Pre-start. Checks**: Configures warnings when powering on the radio or switching models (e.g., warning if the throttle isn't at zero or if arm switches are active).
+* **Ctr Beep `RETA1**`: Plays an audible beep when the main gimbals (**R**udder, **E**levator, **T**hrottle, **A**ileron) or pot/slider **1** pass through their exact center point.
+* **ADC filter `Global**`: Uses the radio's global analog-to-digital converter smoothing filter on gimbal inputs to reduce jitter (you typically want this OFF in global settings for low-latency FPV drones, or let Betaflight's RC smoothing handle it).
+* **Reg ID `***`: The Registration ID used by certain protocols (like FrSky ACCESS) for receiver registration.
+
+---
+
+#### 3. Internal & External RF (Radio Frequency)
+
+* **Internal RF -> Mode `OFF**`: Turns off the RadioMaster Pocket’s built-in CC2500 RF chip to save battery and prevent interference, since you are using an external module.
+* **External RF -> Mode `MULTI**`: Enables the external Nano module bay on the back of the Pocket and sets it to communicate with a **Multi-Protocol Module (MPM)**.
+* **Type `Frsky X**`: Selects the FrSky D16 protocol family (compatible with FrSky X-series receivers and Betaflight `FRSKY_X` SPI receivers like the Crazybee F4FR Lite).
+* **Subtype `CH_16**`: Sets the sub-protocol variant—specifically standard 16-channel FCC mode (as opposed to `CH_8` or EU-LBT `LBT_16`).
+* **Status `No telemetry**`: Indicates the radio is not currently receiving telemetry data back from the quad (either the quad is unplugged, or the SPI receiver/module isn't sending telemetry).
+* **Ch. Range `CH1-16**`: Defines which EdgeTX mixer channels are transmitted over the RF link.
+* **Receiver `00` `[Bnd]` `[Rng]**`:
+* **`00`**: The Receiver Match number (unique ID assigned to the quad during binding so you don't accidentally fly the wrong model).
+* **`[Bnd]` (Bind)**: Puts the external module into binding mode to pair with a receiver.
+* **`[Rng]` (Range)**: Drops RF transmit power significantly so you can perform a walk-away range check on the ground before flying.
+
+
+* **Low Power `口**`: Unchecked. When checked, locks the external module to low RF output power (for indoor flying or bench testing).
+* **Freq tune `0` `RSSI(0)**`: Fine-tunes the RF carrier frequency offset (`-128` to `+127`) to compensate for crystal tolerances between the module and CC2500/FrSky receivers. `RSSI(0)` shows the live signal strength during tuning.
+* **Bind Ch. `口**`: Allows binding only specific channels (used on certain receivers to map PWM pins to higher channels like CH9–16).
+* **Failsafe `Not set**`: Defines what the receiver outputs if the radio signal is lost. *(Note: On Betaflight quads, setting this to **No Pulses** is standard so Betaflight immediately detects signal loss and triggers its own failsafe).*
+
+---
+
+#### 4. Trainer & System Features
+
+* **Trainer -> Mode `Slave/Jack**`: Configures the DSC trainer port (or USB/Bluetooth trainer) to output your stick movements as a student/slave radio—commonly used when plugging the Pocket into a PC via USB for FPV simulators (though USB Joystick mode handles this automatically).
+* **Ch. Range `CH1-8**`: Sends channels 1 through 8 over the trainer connection.
+* **PPM frame `22.5ms 300u -**`: Sets the Pulse Position Modulation signal timing (22.5 ms frame length, 300 µs separator pulse, negative polarity) when outputting an analog trainer signal.
+* **Enabled Features**: Sub-menu allowing you to hide or show specific model setup tabs (such as Heli, Flight Modes, Curves, Logical Switches, or Special Functions) to keep the UI clean.
+
+
 
 ## new advanced compare 
 
@@ -286,13 +383,40 @@ RTL-SDR dongle (most only go up to ~1.7 GHz → Not enough for 2.4GHz)
 
 
 
+## opensource 
+
+
+- [[rc-protocols-dat]] - [[rc-transmitter-toy-dat]] - [[multiple-protocol-dat]] == RF2520A 
+
+https://github.com/pascallanger/DIY-Multiprotocol-TX-Module/discussions/700
+
+
+
+## chip 
+
+RF2520A 
+
+![](2026-12-11-21-23-09.png)
+
+https://www.scribd.com/document/817788048/Mixic-RF2520A-zh-CN-en
+
+The RF2520A (often made by Mixic) is a low-cost 2.4 GHz wireless transceiver chip in an SOP-16 surface-mount package. It uses GFSK modulation and integrates an RF transceiver, data link layer, and low-power microcontroller functions.
+
+Key Specs & Common Uses
+
+• Frequency & Modulation: 2.4 GHz ISM band using GFSK modulation.
+• Package: SOP-16 (16-pin small outline surface-mount IC).
+• Built-in Features: Automatic packet handling, multiple I/O pins, and low-power operation.
+• Typical Applications: Toy remote-control cars, RC aircraft/helicopters, wireless remotes, and basic smart-home or IoT links.
+
+
+
+
+
 
 ## ref 
 
 - [[RC-dat]]
 
-
-
-## ref 
 
 - [[RC-dat]] - [[logic-analyzer-dat]]

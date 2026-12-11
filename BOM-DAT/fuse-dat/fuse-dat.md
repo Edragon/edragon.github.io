@@ -24,6 +24,15 @@
 ## Fast Acting vs Slow Blow
 
 
+| Feature | Fast-Acting (Type F) | Slow-Blow (Type T) |
+| :--- | :--- | :--- |
+| **Response Speed** | Opens in milliseconds | Built-in time delay |
+| **Internal Element** | Thin straight wire | Coiled wire or spring-solder |
+| **Handles Startup Surges** | No (will blow) | Yes (absorbs brief spikes) |
+| **Typical Uses** | Sensitive chips, meters, steady loads | Motors, transformers, SMPS power supplies |
+
+
+
 A fuse protects a circuit by melting and cutting power when electrical current gets too high. The main difference between **fast-acting** and **slow-blow** fuses is how quickly they react to a spike.
 
 ### 1. Fast-Acting Fuse (Fast-Blow)
