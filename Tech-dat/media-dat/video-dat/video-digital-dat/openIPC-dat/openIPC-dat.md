@@ -23,11 +23,11 @@ https://github.com/OpenIPC/firmware
 
 
 
-## VRX 
+## VRX == ground // ground station 
 
 - [[openIPC-dat]] - [[VRX-openIPC-dat]] - [[openIPC-config-dat]]
 
-
+## VTX == drone 
 
 
 ## best support 
