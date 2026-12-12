@@ -6,6 +6,15 @@
 
 - [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[switch-power-dat]] - [[BTS723GW-dat]]
 
+
+
+
+
+## diagram 
+
+- [[BTS740-dat]] - [[BTS723-dat]] - [[Infineon-switch-power-dat]] - [[switch-power-dat]]
+
+
 ![](2026-12-11-17-30-48.png)
 
 
