@@ -2,7 +2,7 @@
 
 # SDC-dat
 
-- [[SDC-dat]] - [[SDC3322-dat]] - [[ACDC-dat]] - [[power-switch-dat]]
+- [[SDC-dat]] - [[SDC3322-dat]] - [[ACDC-dat]] - [[switch-power-dat]]
 
 - [[SDC-dat]] - [[SDC606-dat]] == SDC606 12V 1A 12W DIP8
 

@@ -47,7 +47,7 @@ Morse Micro Wi-Fi HaLow == https://www.morsemicro.com/products/
 - [[STM32-clone-dat]]
 
 
-- [[power-switch-dat]]
+- [[switch-power-dat]]
 
 
 - [[ST-ACDC-dat]] - [[ACDC-dat]]

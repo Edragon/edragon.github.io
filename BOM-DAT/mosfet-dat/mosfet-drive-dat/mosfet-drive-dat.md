@@ -12,7 +12,7 @@
 - [[PCB-design-power-dat]]
 
 
-- [[power-switch-dat]] - [[mosfet-drive-dat]] - [[mos-n-drive-dat]] - [[mos-n-dat]]
+- [[switch-power-dat]] - [[mosfet-drive-dat]] - [[mos-n-drive-dat]] - [[mos-n-dat]]
 
 
 

@@ -228,7 +228,7 @@ TOP254EN == Enhanced EcoSmart, Integrated Off-Line Switcher with Advanced Featur
 
 - [[CR6842-dat]] - [[chip-rail-dat]]
 
-- [[SI6021-dat]] - [[SiFirst-dat]] - [[SI6051-dat]] - [[power-adapter-dat]] - [[acdc-dat]] - [[SI5928-dat]] - [[power-switch-dat]] 
+- [[SI6021-dat]] - [[SiFirst-dat]] - [[SI6051-dat]] - [[power-adapter-dat]] - [[acdc-dat]] - [[SI5928-dat]] - [[switch-power-dat]] 
 
 
 - [[depuw-dat]]
@@ -255,7 +255,7 @@ Chip Solutions
 
 - [[silan-dat]] - [[SD6834-dat]] - [[acdc-dat]]
 
-- [[SDC-dat]] - [[SDC3322-dat]] - [[ACDC-dat]] - [[power-switch-dat]]
+- [[SDC-dat]] - [[SDC3322-dat]] - [[ACDC-dat]] - [[switch-power-dat]]
 
 - [[SI6021-dat]] - [[SiFirst-dat]] - [[SI6051-dat]]
 

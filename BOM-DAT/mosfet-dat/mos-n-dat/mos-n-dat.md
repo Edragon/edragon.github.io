@@ -9,7 +9,7 @@
 - [[vishay-dat]]
 
 
-- [[power-switch-dat]] - [[mosfet-drive-dat]] - [[mos-n-drive-dat]] - [[mos-n-dat]]
+- [[switch-power-dat]] - [[mosfet-drive-dat]] - [[mos-n-drive-dat]] - [[mos-n-dat]]
 
 
 - [[AOD4184-dat]] - [[D4184-dat]]

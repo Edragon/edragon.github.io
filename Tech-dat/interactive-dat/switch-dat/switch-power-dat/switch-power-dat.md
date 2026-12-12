@@ -1,10 +1,10 @@
 
 
 
-# power-switch-dat
+# switch-power-dat
 
 
-- [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[power-switch-dat]] - [[BTS723GW-dat]]
+- [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[switch-power-dat]] - [[BTS723GW-dat]]
 
 ![](2026-12-11-17-30-48.png)
 
@@ -26,7 +26,7 @@ AP22652/AP22653/AP22652A/AP22653A - PRECISION ADJUSTABLE CURRENT-LIMITED POWER S
 
 ## ti 
 
-- [[TI-power-dat]]- [[power-switch-dat]]
+- [[TI-power-dat]]- [[switch-power-dat]]
 
 TPS22929D == TPS22929D Ultra-Small, Low on Resistance Load Switch With Controlled Turn-on
 
