@@ -8,6 +8,10 @@
 
 
 
+## screen CN 
+
+![](2026-12-12-18-26-27.png)
+
 
 ## setup 
 
@@ -43,6 +47,32 @@
 ⭐️ 成功 = 零地面站硬件看图传
 ⭐️ 失败（供电/驱动）→ 加带供电 Hub 再试
              → 或改用"地面站 SBC + USB 线连手机"
+
+
+## troubleshooting 
+
+
+### recording 
+
+PixelPilot 录屏：升级方向是对的，有明确的 bug 依据
+
+官方 commit 里有这一条：
+
+Fix: DVR recording leaks one heap buffer per frame (#115)
+
+每帧泄漏一个堆缓冲，录一段时间内存耗尽就失败。你说的就是这个症状，升级到含此修复的版本大概率解决。
+
+升级后一起查这几项：
+
+- DVR 存到 Files/Internal Storage/Movies/
+- PixelPilot 的存储权限（Android 11 以后要单独给）
+- 手机剩余空间（DVR 很吃空间）
+- 天空端码率别超过手机解码能力
+- 音频流是官方已知不支持，不算故障
+
+验证顺序建议：先录 10 秒确认文件出现 → 再录 1 分钟 → 最后录 5 分钟以上（这才是触发原 bug 的条件）。
+
+
 
 
 

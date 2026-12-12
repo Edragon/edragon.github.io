@@ -19,7 +19,14 @@ https://github.com/OpenIPC/firmware
 
 - [[camera-IP-dat]] - [[sensor-camera-dat]]
 
-- [[VTX-openIPC-chip-dat]] - [[VTX-openIPC-dat]]
+- [[VTX-chip-dat]] - [[VTX-openIPC-dat]]
+
+
+
+## VRX 
+
+- [[openIPC-dat]] - [[VRX-openIPC-dat]] - [[openIPC-config-dat]]
+
 
 
 
@@ -216,6 +223,8 @@ OpenIPC 摄像机方案（主流黄金组合）
 ## build
 
 ![](2026-10-02-17-22-49.webp)
+
+
 
 - [[VTX-openIPC-dat]] == build 1
 
