@@ -1,18 +1,32 @@
 
 
-# hose-clamp-dat
+# clamp-hose-dat
 
 
-- [[shaft-limit-ring-dat]] - [[hose-clamp-dat]]
+- [[Shackle-dat]] - [[clamp-hose-dat]]
 
 
-- [[hose-clamp-dat]] - [[fitting-dat]]
+- [[shaft-limit-ring-dat]] - [[clamp-dat]] - [[clamp-hose-dat]] - [[fitting-dat]]
 
-- [[camera-installation-dat]] - [[sensor-camera-dat]] - [[Hose-Clamp-dat]]
+- [[camera-mount-dat]] - [[sensor-camera-dat]] - [[Clamp-Hose-dat]]
+
+- [[installation-dat]] - [[camera-dat]]
+
 
 ![](2026-04-02-18-27-49.webp)
 
 
+
+
+抱箍带螺杆 
+
+抱箍带螺母
+
+抱箍带吊环
+
+![](2026-12-16-01-42-49.png)
+
+- [[clamp]] - [[clamp-hose]] - [[mechanical-parts]]
 
 
 ## specs 

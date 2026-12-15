@@ -5,15 +5,21 @@
 
 - [[lock-dat]] - [[hook-dat]]
 
-- [[hook-dat]] - [[Shackle-dat]] - [[Jaw-Swivel-dat]] - [[Swivel-dat]] - [[hook-tow-dat]]
+- [[hook-dat]] - [[Shackle-dat]] - [[Jaw-Swivel-dat]] - [[Swivel-dat]] - [[hook-tow-dat]] - [[Turnbuckle-dat]] - [[lug-lifting-dat]]
 
 - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
+
+- [[nut-dat]] - [[nut-eye-dat]]
+
+- [[screw-dat]]
+
+- [[bolt-dat]] - [[bolt-eye-dat]] - [[bolt-swing-dat]]
 
 - [[mechanical-parts-dat]] - [[wheel-dat]] - [[pin-dat]] - [[damper-dat]]
 
 - [[post-dat]] - [[mechanical-parts-dat]]
 
-- [[mechanical-structure-dat]] - [[mechanical-parts-dat]] - [[thread-dat]] - [[nut-dat]] - [[washer-dat]] - [[washer-toothed-dat]]
+- [[mechanical-structure-dat]] - [[mechanical-parts-dat]] - [[thread-dat]] - [[washer-dat]] - [[washer-toothed-dat]]
 
 
 
@@ -21,13 +27,12 @@
 
 - [[mechanical-structure-dat]] - [[alu-extrusion-dat]] 
 
-- [[mechanical-parts-dat]] - [[Carabiner-dat]] - [[bolt-eye-dat]] - [[bolt-dat]] - [[profile-angle-dat]] - [[profile-bracket-dat]]
+- [[mechanical-parts-dat]] - [[Carabiner-dat]] - [[profile-angle-dat]] - [[profile-bracket-dat]]
 
 
 
 - [[mechanical-parts-dat]] - [[mechanical-Fastener-dat]] - [[mechanical-drive-dat]]
 
-- [[screw-dat]]
 
 - [[gear-dat]] - [[bearing-dat]] - [[bracket-dat]] - [[bushing-dat]]
 

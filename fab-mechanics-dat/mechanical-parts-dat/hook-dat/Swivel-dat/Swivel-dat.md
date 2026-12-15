@@ -4,6 +4,7 @@
 
 - [[Swivel-dat]] - [[alu-extrusion-dat]] - [[Carabiner-dat]]
 
+双头旋转卸扣
 
 ## overview 
 

@@ -30,7 +30,7 @@
 
 - [[camera-depth-dat]]
 
-- [[camera-installation-dat]] - [[sensor-camera-dat]] - [[camera-wireless-dat]]
+- [[camera-installation-dat]] - [[sensor-camera-dat]] - [[camera-wireless-dat]] - [[camera-mount-dat]]
 
 - [[camera-wireless-dat]] - [[camera-FPV-dat]]
 

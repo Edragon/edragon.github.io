@@ -3,6 +3,8 @@
 # bolt-dat
 
 
+- [[spacer-dat]] - [[bolt-dat]] - [[nut-dat]] - [[Spacer-Male-Female-Threaded-dat]]
+
 
 
 - [[bolt-sex-dat]] - [[bolt-dat]]
