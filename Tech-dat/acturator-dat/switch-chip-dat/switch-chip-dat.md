@@ -5,7 +5,7 @@
 # switch-chip-dat
 
 
-- [[switch-dat]] - [[switch-chip-dat]] - [[power-switch-dat]]
+- [[switch-dat]] - [[switch-chip-dat]] - [[switch-power-dat]]
 
 
 [[ACDC-dat]] + [[speed-controller-dat]] + [[dc-gear-motor-dat]]

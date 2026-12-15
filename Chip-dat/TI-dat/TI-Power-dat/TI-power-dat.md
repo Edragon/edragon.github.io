@@ -26,7 +26,7 @@
 - [[TI-power-dcdc-boost-down-dat]] - [[TI-power-dat]] - [[TI-dat]] - [[TPS63900-dat]]
 
 
-- [[TI-power-dat]]- [[power-switch-dat]]
+- [[TI-power-dat]]- [[switch-power-dat]]
 
 
 

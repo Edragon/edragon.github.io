@@ -6,7 +6,7 @@
 - [[analog-device-dat]] - [[AD-switch-dat]] - [[ADG719-dat]]
 
 
-- [[switch-chip-dat]] - [[power-switch-dat]] - [[AD-switch-dat]]
+- [[switch-chip-dat]] - [[switch-power-dat]] - [[AD-switch-dat]]
 
 
 

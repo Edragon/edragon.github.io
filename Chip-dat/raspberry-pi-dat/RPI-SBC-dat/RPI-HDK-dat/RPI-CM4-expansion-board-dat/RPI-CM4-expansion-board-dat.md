@@ -43,7 +43,7 @@ boot mode
 
 - [[microsd-card-holder-dat]] - [[RJ45-dat]] - [[USB-hub-dat]] - [[FSUSB42-dat]] - [[mos-n-dat]]
 
-- [[power-switch-dat]]
+- [[switch-power-dat]]
 
 
 

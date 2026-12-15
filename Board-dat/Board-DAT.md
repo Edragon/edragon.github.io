@@ -111,7 +111,7 @@ CH32V003 - SOP8
 
 - [[DPR1060-dat]] - [[DPR1057-dat]]
 
-- [[DPR1009-dat]] - [[DPR1041-DAT]] - [[DPR1084-DAT]] - [[DPR1097-DAT]] - [[DPR1116-dat]] - [[DPR1150-DAT]] - [[DPR1120-dat]]
+- [[DPR1009-dat]] - [[DPR1041-DAT]] - [[DPR1084-DAT]] - [[DPR1093-dat]] - [[DPR1097-DAT]] - [[DPR1116-dat]] - [[DPR1150-DAT]] - [[DPR1120-dat]]
 
 - [[DPR1126-dat]] - [[DPR1150-dat]]
 
@@ -390,6 +390,9 @@ classic - [[NBL1012-dat]] - [[NBL1022-dat]] - [[NBL1018-dat]]
 - [[NRF51822-dat]]  - [[NBL1072-dat]] == mini size // - [[NBL1073-dat]] == full size
 
 - [[node-dat]] - [[NBL1064-dat]]
+
+- [[NBL1067-dat]]
+
 
 ### NID
 - [[NID1003-DAT]] - [[NID1005-DAT]] - [[NID1024-DAT]] - [[NID1026-DAT]]
@@ -717,3 +720,4 @@ DC current voltage - [[sensor-voltage-dat]]
 
 
 - [[source]] - [[board]]
+- 

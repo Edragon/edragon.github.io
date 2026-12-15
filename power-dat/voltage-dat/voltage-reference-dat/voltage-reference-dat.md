@@ -1,7 +1,7 @@
 
 # voltage-reference-dat
 
-- [[supervisory-dat]] - [[power-switch-dat]] - [[voltage-reference-dat]] - [[voltage-interverter-dat]] - [[power-detector-dat]] - [[power-amplifier-dat]]
+- [[supervisory-dat]] - [[switch-power-dat]] - [[voltage-reference-dat]] - [[voltage-interverter-dat]] - [[power-detector-dat]] - [[power-amplifier-dat]]
 
 - [[voltage-dat]]
 

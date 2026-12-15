@@ -52,6 +52,12 @@
 
 
 
+
+## tourbleshooting 
+
+- [[FPV-fix-dat]] - [[FPV-fix-screech-dat]]
+
+
 ## build 5in
 
 | part                      | build 1                          |

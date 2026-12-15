@@ -82,7 +82,7 @@ sub == - [[analog-device-dat]] - [[linear-technology-dat]] - [[maxim-dat]]
 - [[analog-device-dat]] - [[ADV453-dat]] - CMOS 66 MHz Monolithic 256324 Color Palette RAM-DAC - [[DAC-dat]]
 
 
-- [[switch-chip-dat]] - [[power-switch-dat]] - [[AD-switch-dat]]
+- [[switch-chip-dat]] - [[switch-power-dat]] - [[AD-switch-dat]]
 
 
 - [[AD-digital-isolator-dat]] - [[isolator-dat]]

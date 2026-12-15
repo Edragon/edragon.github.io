@@ -5,7 +5,12 @@
 # Infineon-switch-power-dat
 
 
-- [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[power-switch-dat]] - [[BTS723GW-dat]]
+
+- [[BTS740-dat]] - [[BTS723-dat]] - [[Infineon-switch-power-dat]] 
+
+
+
+- [[Infineon-switch-power-dat]] - [[infineon-dat]] - [[switch-power-dat]] - [[BTS723GW-dat]]
 
 
 BTS723GW

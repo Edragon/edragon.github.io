@@ -172,7 +172,7 @@
 
 - [[touch-panel-dat]] - [[touch-dat]] - [[touch-pad-dat]]
 
-- [[button-dat]] - [[switch-chip-dat]] - [[switch-dat]] - [[rf-switch-dat]]
+- [[button-dat]] - [[switch-chip-dat]] - [[switch-dat]] - [[rf-switch-dat]] - [[switch-power-dat]]
 
 - [[keyboard-dat]] - [[keypad-dat]] - [[mouse-dat]]
 

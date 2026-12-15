@@ -18,8 +18,12 @@
 
 - [[frequency-dat]] - [[5.8Ghz-dat]] - [[2.4ghz-dat]]
 
+
+
+
 ## tech stack 
 
+- [[openIPC-dat]] - [[VRX-openIPC-dat]] - [[openIPC-config-dat]]
 
 
 - [[VRX-openIPC-bonnet-dat]] 
@@ -100,6 +104,9 @@ WFB-ng client (Video Decoder) for Rockchip platform powered by the Rockchip MPP 
 
 
 - [[pixelpilot-dat]] - [[openIPC-dat]]
+
+
+
 
 
 ## USB tether 

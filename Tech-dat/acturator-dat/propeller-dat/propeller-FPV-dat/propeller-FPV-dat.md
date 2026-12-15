@@ -260,6 +260,12 @@ EX1103 KV11000【CW黑线带红点】
 - [[quadcopter-dat]] - [[FPV-dat]] - [[motor-FPV-dat]]
 
 
+main == **quad X**
+
+- [[betaflight-motors-dat]] check motor firmware at - [[ESC-SDK-dat]] - [[propeller-FPV-dat]]
+
+
+
 ### option normal - prop in 
 
 see [[mobula8-dat]] 

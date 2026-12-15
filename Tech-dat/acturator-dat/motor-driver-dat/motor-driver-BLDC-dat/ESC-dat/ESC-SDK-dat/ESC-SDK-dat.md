@@ -16,7 +16,46 @@ https://esc-configurator.com/
 
 ![](2026-09-07-01-33-43.webp)
 
-- [[betaflight-motors-dat]]
+- [[betaflight-motors-dat]] - [[ESC-SDK-dat]] - [[propeller-FPV-dat]]
+
+
+
+
+## configurator 
+
+read 
+
+- ESC 1: Z-H-30 - Bluejay, 0.19
+- Normal
+- ESC 2: Z-H-30 - Bluejay, 0.19
+- Reversed
+- ESC 3: Z-H-30 - Bluejay, 0.19
+- Reversed
+- ESC 4: Z-H-30 - Bluejay, 0.19
+- Normal
+
+Common Parameters
+- 1125 Minimum Startup Power (Boost)
+- 1320 Maximum Startup Power (Protection)
+- 22.5° (MediumHigh) Motor Timing
+- Low Demag Compensation
+- 11x RPM Power Protection (Rampup) 
+
+Beacon Settings
+- 40 Beep Strength 
+- 80 Beacon Strength 
+- 10 minutes Beacon Delay
+
+Safety Settings
+- 1S ESC Power Rating
+- 140 C Temperature Protection
+
+Brake Settings
+Brake on stop  not checked 
+255 Maximum Braking Strength
+Experimental Settings
+PWM Dithering not checked
+
 
 
 

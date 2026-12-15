@@ -6,7 +6,12 @@
 
 ## info 
 
-- [[button-dat]] - [[switch-chip-dat]] - [[switch-dat]] - [[rf-switch-dat]] - [[rf-dat]]
+- [[button-dat]] - [[switch-chip-dat]] - [[switch-dat]] - [[switch-rf-dat]] - [[rf-dat]]
+
+
+- [[switch-power-dat]] - [[driver-dat]] - [[switch-power-dat]]
+
+
 
 
 - [[switch-chip-dat]]

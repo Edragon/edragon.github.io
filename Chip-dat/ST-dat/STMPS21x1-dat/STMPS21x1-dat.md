@@ -31,4 +31,4 @@ STMPS 2171 STR == 1A
 
 ## ref 
 
-- [[power-switch-dat]]
+- [[switch-power-dat]]
