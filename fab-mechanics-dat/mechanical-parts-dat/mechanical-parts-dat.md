@@ -3,9 +3,13 @@
 
 # mechanical-parts-dat
 
+- [[lock-dat]] - [[hook-dat]]
 
+- [[hook-dat]] - [[Shackle-dat]] - [[Jaw-Swivel-dat]] - [[Swivel-dat]] - [[hook-tow-dat]]
 
-- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]] - [[pin-dat]] - [[damper-dat]] - [[hook-dat]]
+- [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
+
+- [[mechanical-parts-dat]] - [[wheel-dat]] - [[pin-dat]] - [[damper-dat]]
 
 - [[post-dat]] - [[mechanical-parts-dat]]
 
@@ -17,9 +21,7 @@
 
 - [[mechanical-structure-dat]] - [[alu-extrusion-dat]] 
 
-- [[mechanical-parts-dat]] - [[Swivel-dat]] - [[Carabiner-dat]] - [[bolt-eye-dat]] - [[bolt-dat]] - [[profile-angle-dat]] - [[profile-bracket-dat]]
-
-
+- [[mechanical-parts-dat]] - [[Carabiner-dat]] - [[bolt-eye-dat]] - [[bolt-dat]] - [[profile-angle-dat]] - [[profile-bracket-dat]]
 
 
 
@@ -33,7 +35,7 @@
 
 - [[shaft-coupler]]
 
-- [[belt]]
+- [[belt-dat]]
 
 
 
