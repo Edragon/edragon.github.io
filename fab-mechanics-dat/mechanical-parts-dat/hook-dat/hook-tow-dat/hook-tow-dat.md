@@ -37,7 +37,7 @@
 
 - [[End-rod-dat]]
 
-
+connect to a M12 internal-threaded rod.
 
 ![](2026-12-15-23-17-44.png)
 
@@ -56,14 +56,29 @@
 
 ![](2026-12-16-01-04-52.png)
 
+
+## horizontal tube install 
+
 ![](2026-12-16-01-05-09.png)
 
+double install 
+
+![](2026-12-16-02-01-26.png)
 
 
+## plate install 
 
+![](2026-12-16-02-02-29.png)
+
+## axis install 
+
+![](2026-12-16-02-03-23.png)
+
+![](2026-12-16-02-03-53.png)
 
 
 ## ref 
 
 
-- [[mechanical-parts]] - [[hook]]
+- [[mechanical-parts]] - [[hook]] - [[hook-tow]]
+
