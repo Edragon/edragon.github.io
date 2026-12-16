@@ -23,5 +23,11 @@
 
 
 
+## beam clamp 
+
+- [[clamp-beam-dat]]
+
+![](2026-12-16-02-22-38.png)
+
 
 ## ref 
