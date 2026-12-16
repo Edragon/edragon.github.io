@@ -38,5 +38,13 @@ Thermal vias simply act as "elevators" moving heat from the top layer to the bot
 If you just want a safe, go-to default for a TO-252 carrying moderate current: put **6 vias (2×3) of 0.3 mm drill** under the tab (bottom-tented) plus **4 to 6 vias** in the copper pour immediately surrounding the tab, connected directly (no thermal relief) to a generous bottom-side copper pour.
 
 
+thermal vias 
+
+![](2026-12-17-03-03-12.png)
+
+soldermask open 
+
+![](2026-12-17-03-03-45.png)
+
 
 ## ref 
