@@ -3,6 +3,28 @@
 # PCB-vias-dat
 
 
+- [[pcb-vias-dat]] - [[Heat-Dissipation-dat]]
+
+- [[pcb-vias-dat]] - [[pcb-solder-mask-dat]]
+
+
+## types 
+
+
+In PCB design, **thermal vias** and **thermal relief** (spokes) serve opposite purposes:
+
+* **Thermal vias (no thermal relief / direct connect):** Used to move heat away from a hot component (such as an exposed pad under a QFN/DFN package or a power stage) into internal or opposite-side copper planes. You want **direct/solid copper connection** with no thermal relief spokes so thermal resistance stays as low as possible.
+* **Thermal relief (spokes):** Used on standard pads or general-purpose vias connecting to a large copper pour so heat does not immediately sink away during soldering, which helps avoid cold joints, insufficient wetting, or tombstoning.
+
+### Key Practical Caveats for Thermal Vias
+
+* **Solder wicking / solder balls:** If thermal vias sit directly under a component's exposed pad, molten solder paste can wick through open vias to the opposite side, starving the joint or leaving solder balls on the back.
+* **Common mitigations:** Use **resin-plugged and plated-over vias (VIPPO / POFV)** where budget allows, or keep via diameters small (around **0.2 mm–0.3 mm**) with **solder mask tenting** on the back and a **windowpane / segmented stencil aperture** on the exposed pad to control solder volume.
+
+
+
+
+## info 
 
 default minimal vias == 0.3 mm
 

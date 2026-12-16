@@ -1,6 +1,7 @@
 
 # ADC-dat
 
+- [[ADC-dat]] - [[voltage-divider-dat]]
 
 - [[DAC-dat]]
 

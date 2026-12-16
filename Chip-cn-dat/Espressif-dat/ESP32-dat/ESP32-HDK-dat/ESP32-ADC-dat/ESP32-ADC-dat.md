@@ -2,7 +2,9 @@
 # ESP32-ADC-dat
 
 
+- [[ADC-dat]] - [[voltage-divider-dat]]
 
+- [[ACS712-dat]] - [[ESP32-dat]] - [[ESP32-ADC-dat]]
 
 ## 1. ADC Channels on ESP32
 

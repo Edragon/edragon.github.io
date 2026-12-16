@@ -29,6 +29,10 @@ control by [[arduino-dat]] - [[MCU-dat]]
 
 
 
+## design
+
+- [[pcb-footprint-dat]] - [[Heat-Dissipation-dat]] - [[mosfet-dat]] - [[TO-252-dat]]
+
 
 ## tech 
 

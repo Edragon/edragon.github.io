@@ -2,6 +2,31 @@
 # voltage-divider-dat
 
 
+
+
+
+## chip 
+
+- [[resistor-divider-dat]] - [[voltage-divider-dat]] - [[analog-device-dat]] - [[MAX5491-dat]] 
+
+
+
+## 5V-3.3V ADC
+
+- [[ADC-dat]] - [[voltage-divider-dat]]
+
+- [[ACS712-dat]] - [[ESP32-dat]] - [[ESP32-ADC-dat]]
+
+map 
+
+    ACS712 pin7 ── 10k ──┬── 1k ── IO34
+                        │
+                        20k
+                        │
+                        GND          （20k 下面再并 100nF 到 GND）
+
+
+
 ## applications 
 
 - [[button-dat]] - [[ADC-bat-monitor-dat]]
@@ -11,7 +36,7 @@
 
 == voltage ladder 
 
-![](../../Voltage-dat/voltage-divider-dat/2024-02-01-18-36-27.webp)
+![](2024-02-01-18-36-27.webp)
 
 Vout = Vin * (R2 / (R1 + R2))
 
@@ -31,7 +56,7 @@ Vin == Vout * (R1 + R2) / R2
 
 A voltage divider circuit is a very common circuit that takes a higher voltage and converts it to a lower one by using a pair of resistors. The formula for calculating the output voltage is based on Ohms Law and is shown below.
 
-![](../../Voltage-dat/voltage-divider-dat/2025-04-24-13-05-56.webp)
+![](2025-04-24-13-05-56.webp)
 
 where:
 
@@ -44,7 +69,7 @@ where:
 
 cut off SJ3 first to use the ADC ladder. 
 
-![](../../Voltage-dat/voltage-divider-dat/2025-05-14-18-12-31.webp)
+![](2025-05-14-18-12-31.webp)
 
 - [[ESP8266-dat]]
 

@@ -3,6 +3,7 @@
 
 
 
+- [[resistor-divider-dat]] - [[voltage-divider-dat]] - [[analog-device-dat]] - [[MAX5491-dat]] 
 
 
 - [[sensor-dat]] - [[sensor-current-dat]] - [[AD-sensor-dat]]

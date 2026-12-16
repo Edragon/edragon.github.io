@@ -13,6 +13,27 @@
 
 
 
+## design 
+
+- [[pcb-footprint-dat]] - [[Heat-Dissipation-dat]] - [[mosfet-dat]] - [[TO-252-dat]]
+
+- [[pcb-vias-dat]] - [[Heat-Dissipation-dat]]
+
+
+TO-252 的主要散热路径是背面金属片
+
+你档案里这颗 MOSFET 是 TO-252（DPAK）：金属背板（drain）焊在 PCB 铜箔上，热量主要通过这条背面路径传导。顶部是塑料封装，导热差很多；粘散热片到塑料顶面有用，但收益有限。
+
+想真正降温，按收益：
+- 加大 PCB 铺铜面积（背面连一大块铜）
+- 打热过孔到另一面
+- 粘散热片到封装顶部（你现在在做）
+- 加风扇 / 贴盒壁
+
+
+
+
+
 ## Solutions
 
 ### 1. Basic formula (this is the only one you really need)

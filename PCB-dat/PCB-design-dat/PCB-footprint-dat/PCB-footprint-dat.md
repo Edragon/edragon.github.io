@@ -56,6 +56,11 @@
 
 
 
+## design 
+
+- [[pcb-footprint-dat]] - [[Heat-Dissipation-dat]] - [[mosfet-dat]] - [[TO-252-dat]]
+
+
 
 
 
