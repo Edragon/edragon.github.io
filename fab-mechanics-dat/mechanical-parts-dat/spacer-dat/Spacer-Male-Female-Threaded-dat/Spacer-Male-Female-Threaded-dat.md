@@ -4,6 +4,9 @@
 # Spacer-Male-Female-Threaded-dat
 
 
+
+- [[thread-dat]] - [[thread-adapter-dat]] - [[Spacer-Male-Female-Threaded-dat]]
+
 - [[spacer-dat]] - [[bolt-dat]] - [[nut-dat]] - [[Spacer-Male-Female-Threaded-dat]]
 
 
