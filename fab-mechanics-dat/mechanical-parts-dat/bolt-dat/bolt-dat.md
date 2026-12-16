@@ -3,6 +3,9 @@
 # bolt-dat
 
 
+
+- [[bolt-dat]] - [[thread-dat]] - [[thread-adapter-dat]]
+
 - [[spacer-dat]] - [[bolt-dat]] - [[nut-dat]] - [[Spacer-Male-Female-Threaded-dat]]
 
 

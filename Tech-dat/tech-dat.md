@@ -331,7 +331,15 @@
 
 - [[mechanical-structure-dat]] - [[tube-dat]] - [[tube-bend-dat]] - [[structure-dat]] - [[structure-t-dat]] - [[frame-profile-dat]]
 
-- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]] - [[damper-dat]] - [[screw-dat]] - [[bolt-dat]] - [[pin-dat]] - [[hook-dat]]
+- [[mechanical-parts-dat]] - [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[wheel-dat]] - [[damper-dat]] - [[screw-dat]] - [[bolt-dat]] - [[pin-dat]] 
+
+- [[hook-dat]] - [[hook-tow-dat]]
+
+
+- [[thread-dat]] - [[thread-adapter-dat]]
+
+
+## fab 
 
 - [[fab-mechanics-dat]] - [[fab-materials-dat]] - [[alu-extrusion-dat]]
 

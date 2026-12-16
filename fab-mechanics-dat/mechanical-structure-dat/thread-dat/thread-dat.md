@@ -2,7 +2,7 @@
 # thread-dat
 
 
-
+- [[thread-dat]] - [[thread-adapter-dat]] - [[Spacer-Male-Female-Threaded-dat]]
 
 - [[nut-dat]] - [[nut-stripped-dat]] - [[thread-dat]] - [[stripped-thread-dat]]
 
