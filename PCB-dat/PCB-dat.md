@@ -16,12 +16,18 @@
 - [[PCB-dat]] - [[fab-PCB-dat]] - [[PCB-design-dat]] - [[EDA-dat]]
 
 
+
+
+
+
 ## PCB design and EDA 
 
 - [[PCB-design-dat]] - [[PCB-test-dat]] - [[]]
 
 
 - [[EDA-dat]] - [[kicad-dat]] - [[eaglecad-dat]] - [[EDA-simulation-dat]]
+
+- [[kicad-pcb-dat]]
 
 
 ## fab PCB 
@@ -43,6 +49,11 @@
 - [[PCB-dat]] - [[PCB-design-dat]]
  
 - [[PCB-dat]] - [[LED-board-dat]] - [[PCB-aluminium-dat]]
+
+
+## PCB elements 
+
+- [[PCB-zone-dat]] - [[PCB-zone-filled-dat]] - [[PCB-dat]]
 
 - [[PCB-trace-dat]] - [[PCB-solder-mask-dat]] - [[PCB-vias-dat]]
 

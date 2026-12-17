@@ -4,6 +4,9 @@
 
 - [[pcb-vias-dat]] - [[pcb-solder-mask-dat]]
 
+- [[PCB-zone-dat]] - [[PCB-zone-filled-dat]] - [[PCB-dat]] - [[PCB-solder-mask-dat]]
+
+
 
 
 ## stop mask for vias 
