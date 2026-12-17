@@ -18,6 +18,16 @@
 
 - [[Kelvin-Clamp-dat]]
 
+
+- [[battery-dat]] - [[battery-tools-dat]] - [[battery-tester-dat]] - [[battery-capacity-dat]] - [[battery-drainer-dat]]
+
+
+
+
+## make 
+
+- [[toolkitRC-dat]]
+
 ### charger 
 
 - [[battery-charger-dat]] 

@@ -12,7 +12,10 @@
 - [[power-dat]] - [[battery-dat]] - [[battery-pack-dat]]
 
 
-- [[battery-dat]] - [[battery-tools-dat]] - [[battery-tester-dat]] - [[battery-capacity-dat]]
+- [[battery-dat]] - [[battery-tools-dat]] - [[battery-tester-dat]] - [[battery-capacity-dat]] - [[battery-drainer-dat]]
+
+
+
 
 - [[battery-dat]] - [[battery-system-dat]]
 
@@ -79,6 +82,13 @@
 
 
 - [[super-cap-dat]]
+
+
+
+## specs 
+
+- [[resistor-dat]] - [[internal-resistance-dat]] - [[battery-dat]] 
+
 
 
 
