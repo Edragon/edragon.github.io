@@ -327,7 +327,7 @@
 - [[heatbed-dat]]
 
 
-## Mechnicals and fab
+## Mechnicals 
 
 - [[mechanical-structure-dat]] - [[tube-dat]] - [[tube-bend-dat]] - [[structure-dat]] - [[structure-t-dat]] - [[frame-profile-dat]]
 
@@ -335,6 +335,7 @@
 
 - [[hook-dat]] - [[hook-tow-dat]]
 
+- [[nut-dat]] - [[nut-eye-dat]]
 
 - [[thread-dat]] - [[thread-adapter-dat]]
 

@@ -27,6 +27,8 @@ suitable boards - [[ESP32-S3-board-VCC-dat]] - [[ESP32-S3-board-WV-dat]] - [[ESP
 
 ![](2026-03-12-15-40-24.png)
 
+![](2026-12-16-21-10-05.png)
+
 
 E_BUFF(mid two pins) to SEL1_BUFF or SEL1 
 
@@ -147,6 +149,10 @@ wiring, image the second board is the matrix panel - [[led-rgb-panel-dat]]
 ![](2026-09-13-15-35-06.webp)
 
 ![](2026-09-13-15-36-04.webp)
+
+
+
+
 
 
 ## ref 
