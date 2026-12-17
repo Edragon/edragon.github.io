@@ -6,6 +6,8 @@
 - [[toolkitRC-dat]] - [[toolkitrc-M7-dat]] - [[toolkitrc-C3-dat]]
 
 
+- [[battery-charger-dat]] - [[battery-rechargeable-dat]] - [[battery-dat]]
+
 
 ## functions 
 
