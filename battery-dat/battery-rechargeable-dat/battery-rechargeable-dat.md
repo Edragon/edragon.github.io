@@ -4,6 +4,9 @@
 # battery-rechargeable-dat
 
 
+
+- [[battery-rechargeable-dat]] - [[battery-rechargeable-app-dat]] - [[battery-rechargeable-storage-dat]] - [[battery-rechargeable-healthy-dat]] 
+
 - [[battery-li-dat]] - [[battery-LFP-dat]]
 
 - [[battery-li-hv]]
@@ -14,7 +17,7 @@
 
 - [[battery-charger-dat]] - [[battery-rechargeable-dat]] - [[battery-dat]]
 
-
+- [[battery-rechargeable-storage-dat]]
 
 
 

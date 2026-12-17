@@ -63,7 +63,9 @@
 
 - [[dcdc-boost-down-dat]]
 
-- [[battery-dat]] - [[battery-rechargeable-dat]] - [[battery-li-dat]] - [[battery-li-LFP-dat]] - [[Battery-li-Ternary-dat]] - [[battery-lead-acid-dat]] - [[battery-li-pouch-dat]]
+- [[battery-dat]] - [[battery-li-dat]] - [[battery-li-LFP-dat]] - [[Battery-li-Ternary-dat]] - [[battery-lead-acid-dat]] - [[battery-li-pouch-dat]]
+
+- [[battery-rechargeable-dat]] - [[battery-rechargeable-app-dat]] - [[battery-rechargeable-storage-dat]] - [[battery-rechargeable-healthy-dat]] 
 
 - [[battery-BMS-dat]] - [[BMS-active-dat]] - [[BMS-passive-dat]] - [[battery-protector-dat]]
 
@@ -116,7 +118,7 @@
 == Proprietary
 
 
-- [[network-dat]] - [[location-dat]] - [[radio-FM-dat]] - [[infrared-dat]] - [[radio-dat]] - [[wifi-dat]]
+- [[network-dat]] - [[location-dat]] - [[infrared-dat]] - [[wifi-dat]]
 
 - [[network-system-dat]]
 
@@ -143,6 +145,12 @@
 - [[SFP-dat]] - [[fiber-optic-dat]] - [[toslink-dat]]
 
 - [[frequency-dat]] - [[bands-dat]] - [[EMI-dat]] - [[LNA-dat]] - [[5.8ghz-dat]] - [[2.4ghz-dat]]
+
+- [[radio-dat]] - [[telemetry-dat]] - [[failsafe-dat]] - [[RSSI-dat]]
+
+- [[radio-FM-dat]] 
+
+
 
 ### MCU / CTRL / Processing 
 
