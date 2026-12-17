@@ -6,11 +6,16 @@
 
 - [[battery-li-dat]] - [[battery-LFP-dat]]
 
+- [[battery-li-hv]]
+
 - [[battery-size-dat]] - [[18650-dat]]
 
 - [[battery-protector-dat]] - [[battery-BMS-dat]] - [[battery-charger-dat]]
 
 - [[battery-charger-dat]] - [[battery-rechargeable-dat]] - [[battery-dat]]
+
+
+
 
 
 ## common rechargeable battery V2 
