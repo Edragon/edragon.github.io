@@ -604,7 +604,7 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 
 [[TEC12706-dat]] - [[SCU1033-DAT]] - [[SCU1034-dat]]
 
-- [[SCU1063-dat]]
+- [[SCU1063-dat]] - [[SCU1073-dat]]
 
 
 
