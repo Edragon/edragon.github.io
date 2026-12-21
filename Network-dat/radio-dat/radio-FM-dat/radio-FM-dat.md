@@ -8,7 +8,14 @@
 
 
 
+## tech 
+
+450-470mhz - [[UHF-dat]] - [[walkie-talkie-dat]] - [[radio-fm-dat]]
+
+
 ## chip 
+
+- [[toshiba-radio-dat]] - [[toshiba-dat]] - [[radio-fm-dat]] - [[TA31136-dat]]
 
 - [[SI4703-dat]]
 

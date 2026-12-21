@@ -51,9 +51,12 @@
 
 ## apps 
 
-- [[SDR-dat]]
+- [[SDR-dat]] - [[walkie-talkie-dat]] - [[radio-dat]]
 
 - [[radio-app-dat]]
+
+
+
 
 ## chip 
 

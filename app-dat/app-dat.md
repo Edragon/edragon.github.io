@@ -141,7 +141,7 @@
 
 ## radio network
 
-- [[SDR-dat]]
+- [[SDR-dat]] - [[walkie-talkie-dat]]
 
 
 ## motorlized
