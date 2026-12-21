@@ -1,6 +1,11 @@
 
 ## SCU1056-dat
 
+
+- [[pump-dat]] - [[SCU1053-dat]] - [[SCU1056-dat]] - [[acturator-dat]]
+
+
+
 ![](2024-01-17-15-57-56.webp)
 
 https://www.electrodragon.com/product/12vdc-medium-size-water-pump-6w-tube/

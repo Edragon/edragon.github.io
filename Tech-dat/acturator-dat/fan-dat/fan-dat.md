@@ -3,6 +3,8 @@
 
 
 
+
+
 - [[heatsink-dat]] - [[heat-dissipation-dat]] - [[fan-dat]] - [[thermal-dat]]
 
 - [[motor-fan-ducted-dat]] - [[motor-dat]] - [[fan-dat]] - [[FPV-whoop-cine-dat]]
@@ -11,13 +13,48 @@
 
 
 
+## board 
+
+- [[PMP1003-dat]] - [[PMP1005-dat]] - [[fan-dat]] 
+
+
+## specs 
+
+| 风扇尺寸 | 风扇边长 | 对角孔距 | 平行孔距 |
+| -------- | -------- | -------- | -------- |
+| 14cm     | 14cm     | 17.7cm   | 12.5cm   |
+| 12cm     | 12cm     | 15cm     | 10.5cm   |
+| 9cm      | 9cm      | 11.7cm   | 8.2cm    |
+| 8cm      | 8cm      | 10.1cm   | 7.2cm    |
+| 7cm      | 7cm      | 8.6cm    | 6.1cm    |
+| 6cm      | 6cm      | 7.1cm    | 5.1cm    |
+| 5cm      | 5cm      | 5.7cm    | 4.1cm    |
+| 4cm      | 4cm      | 4.5cm    | 3.2cm    |
+
+选用风扇要先用尺子里一下孔距（孔距就是两个螺丝孔的距离）
+
+注意：孔距的测量是以俩螺丝孔的中心点为准
+
+- 静音版12V-（功率/安数）0.10A--0.20A；1000转--2200转
+- 大风版12V-（功率/安数）0.21A--0.50A；2300转--3500转
+- 静音版24V-（功率/安数）0.10--0.20A；1000转--2000转
+- 大风版24V-（功率/安数）0.21A--0.40A；2500转--3800转
+
 ## tech 
 
 - [[PWM-dat]] - [[LM393-dat]] - [[fan-dat]]
 
 
+- [[fan-1212-dat]]
+
 
 ## apps 
+
+
+- [[atomizer-dat]] - [[fan-dat]] - [[pump-dat]] - [[HVAC-dat]]
+
+
+
 
 - [[hot-air-station-dat]]
 

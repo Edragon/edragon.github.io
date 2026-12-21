@@ -43,7 +43,13 @@ A deep-dive transition guide, technical note TN1426, is available on www.st.com,
 ## Application:
 
 
-HVAC, humidifier, dehumidifier, communication, atmospheric environmental monitoring, industrial process control, agriculture, measuring instruments and other applications.
+- [[HVAC-dat]], humidifier, dehumidifier, communication, atmospheric environmental monitoring, industrial process control, agriculture, measuring instruments and other applications.
+
+
+
+## tech 
+
+- [[physics-dat]] - [[evaporation-dat]] - [[HVAC-dat]] - [[humidity-dat]] - [[atomizer-dat]] - [[sensor-humidity-dat]] - [[sensor-temp-hum-dat]]
 
 ## ref 
 
