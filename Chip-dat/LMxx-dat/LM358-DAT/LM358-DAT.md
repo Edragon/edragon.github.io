@@ -25,6 +25,13 @@
 
 - [[STH1074-dat]]
 
+- [[LM567-dat]] - [[LMxx-dat]] - [[TI-dat]] - [[LM358-dat]] - [[SSL1027-dat]]
+
+
+
+
+
+
 ## datasheet 
 
 Single Supply Dual Operational Amplifiers - LM258, LM358, LM358A, LM358E, LM2904, LM2904A, LM2904E, LM2904V, NCV2904
