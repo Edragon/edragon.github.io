@@ -40,6 +40,9 @@ CLI
 
 TELEMETRY - Telemetry output
 
+![](2026-12-17-20-26-30.png)
+
+
 ### RSSI 
 
 Analog RSSI input == on or off

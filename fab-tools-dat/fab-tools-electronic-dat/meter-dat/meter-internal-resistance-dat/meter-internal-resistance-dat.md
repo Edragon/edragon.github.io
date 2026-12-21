@@ -1,6 +1,8 @@
 # meter-internal-resistance-dat
 
 
+- [[resistor-dat]] - [[internal-resistance-dat]] - [[battery-dat]] - [[meter-internal-resistance-dat]] 
+
 - [[meter-internal-resistance-dat]] - [[meter-resistance-dat]] - [[meter-dat]] 
 
 

@@ -4,14 +4,60 @@
 # battery-rechargeable-dat
 
 
+
+- [[battery-rechargeable-dat]] - [[battery-rechargeable-app-dat]] - [[battery-rechargeable-storage-dat]] - [[battery-rechargeable-healthy-dat]] 
+
 - [[battery-li-dat]] - [[battery-LFP-dat]]
+
+- [[battery-li-hv]]
 
 - [[battery-size-dat]] - [[18650-dat]]
 
 - [[battery-protector-dat]] - [[battery-BMS-dat]] - [[battery-charger-dat]]
 
+- [[battery-charger-dat]] - [[battery-rechargeable-dat]] - [[battery-dat]]
 
-## common rechareable battery 
+- [[battery-rechargeable-storage-dat]]
+
+
+
+## common rechargeable battery V2 
+
+
+Here is the comparison organized by single-cell **nominal voltage, full charge voltage, cutoff voltage, and primary use case**:
+
+| Abbreviation / Type | Full Name | Nominal Voltage | Full Charge Voltage | Recommended Cutoff / Min Voltage | Key Characteristics & Typical Uses |
+| --- | --- | --- | --- | --- | --- |
+| **LiPo** | Lithium Polymer | **3.7V** | **4.20V** | 3.5V (unloaded) / 3.3V (under load) | **High discharge rate, lightweight.** Mainstay for RC and FPV drones; strong punch, but sensitive to over-discharging and punctures. |
+| **LiHV** | High Voltage LiPo | **3.8V** | **4.35V** | 3.5V (unloaded) / 3.3V (under load) | **Higher energy density and punch than LiPo.** Common in micro FPV whoops (1S/2S); requires HV mode to charge and must not be mixed up with standard LiPo. |
+| **LiFe** | Lithium Iron Phosphate (LiFePO4) | **3.2V** | **3.65V** | 2.5V – 2.8V | **Very safe, ultra-long cycle life** (2,000–3,000+ cycles). Lower voltage and heavier; used in energy storage, EVs, and RC receiver/transmitter packs. |
+| **Li-Ion** | Lithium-Ion (e.g., 18650 / 21700) | **3.6V / 3.7V** | **4.20V** | 2.8V – 3.0V | **Highest energy density (long runtime).** Steel-cased cells that tolerate lower discharge better than LiPo; common in long-range drones, power tools, and laptops. |
+| **LTO** | Lithium Titanate (Li4Ti5O12) | **2.4V** | **2.80V** | 1.5V – 1.8V | **Ultra-fast charging, cold-weather tolerant, extreme lifespan** (10,000+ cycles). Large, heavy, and expensive; used in industrial storage and jump starters. |
+| **NiMH** | Nickel-Metal Hydride | **1.2V** | **1.40V–1.50V**<br>
+
+<br>(terminated via `-ΔV`) | 0.9V – 1.0V | **Safe, no memory effect, good in cold temps.** Found in AA/AAA rechargeables, older RC car packs, and receiver batteries. |
+| **Pb** | Lead-Acid (chemical symbol Pb) | **2.0V** | **2.40V–2.45V** | 1.75V – 1.8V | **Inexpensive, high surge current, very heavy.** Used in car starter batteries (12V = 6S), e-bikes, and UPS backup systems. |
+| **Smart Battery** | Smart Battery<br>
+
+<br>(e.g., DJI / Spektrum / BattGO) | Varies by internal cells<br>
+
+<br>(usually LiPo/LiHV) | Varies by internal cells | Managed by built-in BMS | **Built-in BMS chip.** Automatically communicates voltage, current, and chemistry with the charger; supports auto-storage discharge, cycle counting, and safety protection (plug and charge). |
+
+---
+
+### Charger Setup & Safety Tips
+
+1. **Never mix up battery modes:**
+* Lithium chemistries (LiPo / LiHV / LiFe / Li-Ion / LTO) rely on **exact peak voltage cutoffs** (CC/CV charging). Selecting the wrong mode (e.g., charging a standard LiPo in LiHV mode) will cause overcharging, puffing, or fire.
+* **NiMH** does not terminate at a fixed peak voltage; it detects a slight voltage drop (`-ΔV` negative delta V) when fully charged.
+
+
+2. **Pb (Lead-Acid):** A standard **12V car battery** corresponds to **6S Pb** (6 × 2.0V) on a hobby charger, with a full charge voltage of roughly 14.4V–14.7V.
+3. **Smart Batteries:** Usually listed as a standalone option in the charger menu (or labeled **BattGO / Smart**). Once connected via the communication pin, the charger locks in the parameters automatically and bypasses manual setup.
+
+
+
+## common rechargeable battery 
 
 - [[battery-rechargeable-dat]] - [[battery-li-dat]] - [[battery-liHV-dat]] - [[battery-li-LFP-dat]] - [[battery-NiMH-dat]] - [[battery-lead-acid-dat]]
 

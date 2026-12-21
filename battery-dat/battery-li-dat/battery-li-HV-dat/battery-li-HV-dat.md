@@ -1,8 +1,19 @@
 
 
-# battery-liHV-dat
+# battery-li-HV-dat
 
 
+
+# battery-li-hv-dat
+
+- [[battery-li-hv-dat]] - [[battery-li-dat]] 
+
+4.35V 
+
+
+
+
+## ref 
 
 - [[battery-rechargeable-dat]] - [[battery-li-dat]] - [[battery-liHV-dat]] - [[battery-li-LFP-dat]] - [[battery-NiMH-dat]] - [[battery-lead-acid-dat]]
 

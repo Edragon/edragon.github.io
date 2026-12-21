@@ -13,7 +13,7 @@
 - [[part-studio-dat]] - [[part-sketch-dat]] - [[intersection-curve-dat]]
 
 
-
+- [[thread-dat]] - [[onshape-dat]]
 
 ## Direct Editing Tools (Modifying Imported STEP Geometry)
 

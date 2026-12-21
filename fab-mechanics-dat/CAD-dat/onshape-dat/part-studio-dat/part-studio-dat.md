@@ -31,6 +31,18 @@ If you need the actual geometry copied into your current Part Studio (so you can
 
 > A linked copy of that part will appear in your Part Studio's feature list and workspace.
 
+
+
+
+## features 
+
+### plastic thread 
+
+- [[thread-dat]] - [[onshape-dat]]
+
+![](2026-12-21-19-26-41.png)
+
+
 ## References
 
 

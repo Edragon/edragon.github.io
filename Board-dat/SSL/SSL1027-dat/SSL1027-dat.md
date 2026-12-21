@@ -69,7 +69,7 @@ https://w.electrodragon.com/w/LM567
 https://twitter.com/electro_phoenix/status/1001750412347650048
 
 
-- [[LM567-dat]] - [[LMxx-dat]] - [[TI-dat]] 
+- [[LM567-dat]] - [[LMxx-dat]] - [[TI-dat]] - [[LM358-dat]] - [[SSL1027-dat]]
 
 - [[sensor-microphone-dat]]
 

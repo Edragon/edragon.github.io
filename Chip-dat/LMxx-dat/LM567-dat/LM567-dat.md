@@ -39,10 +39,12 @@ Component values (typ)
 - R1 6.8 to 15k
 - R2 4.7k
 - R3 20k
-- C1 0.10 mfd
-- C2 1.0 mfd 6V
+- C1 0.10 mfd == pin 6 == Timing capacitor connection pin.
+- C2 1.0 mfd 6V == pin 2 == Loop filter capacitor pin (LPF of the PLL).
 - C3 2.2 mfd 6V
 - C4 250 mfd 6V
+
+
 
 STD2 
 
@@ -51,6 +53,8 @@ STD2
 AC Test Circuit
 
 ![](2026-11-24-19-19-54.webp)
+
+
 
 ## ref 
 

@@ -1,7 +1,31 @@
 
 # internal-resistance-dat
 
-- [[meter-internal-resistance-dat]] - [[tools-dat]]
+- [[meter-internal-resistance-dat]] - [[fab-tools-dat]]
+
+- [[resistor-dat]] - [[internal-resistance-dat]] - [[battery-dat]] - [[meter-internal-resistance-dat]] 
+
+
+
+## measurement by resistor
+
+「放电 1A 法」：IR = (V1 − V2) / 1A
+
+M7 放电 1A 法（若放电也报平衡口断开，就直接用电表）：
+静置电压 V1
+接一个 2Ω 5W 电阻，1 秒内量 V2
+I = V2 / 2Ω → IR = (V1 − V2) / I
+例：V1 = 4.20，V2 = 3.80 → I = 1.9A → IR = 0.4 / 1.9 = 210 mΩ
+（这是你已经有万用表就能做的事，不需要买任何东西）
+
+
+
+水泥电阻有 ±5% 的误差，先用万用表量一下实际阻值 R，再用：
+- IR =（V1 − V2）× R ÷ V2
+- V1 = 空载电压（静置）
+- V2 = 带载 1 秒时的电池端电压
+- R = 你实测的电阻值
+例：V1=4.20，R=1.98，V2=3.80 → IR = 0.40 × 1.98 ÷ 3.80 = 208 mΩ
 
 
 ## New 12V Lead-Acid Scooter Battery - Internal Resistance

@@ -41,7 +41,9 @@
 
 ### CKI
 
-- [[CKI1047-dat]] - [[CKI1028-dat]]
+- [[CKI1047-dat]] - [[CKI1028-dat]] - [[CKI1005-dat]]
+
+
   
 ### CIC 
 
@@ -226,6 +228,9 @@ LED control - [[ILC1063-dat]]
 1W/3W/5W high power LED - [[ILE1036-dat]] - [[ILE1037-dat]] - [[ILE1038-dat]]
 
 [[light-guide-dat]] - [[ILE1065-dat]]
+
+- [[ILE1050-dat]] - 
+
 
 ### IKE 
 
@@ -568,6 +573,8 @@ other
 
 - [[PPB1077-dat]]
 
+- [[PPBS051-dat]]
+
 
 
 ### PTO
@@ -579,7 +586,7 @@ other
 
 ### PSO
 
-- [[PSO1030-dat]]
+- [[PSO1030-dat]] - [[PSOS033-dat]]
 
 
 
@@ -604,7 +611,7 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 
 [[TEC12706-dat]] - [[SCU1033-DAT]] - [[SCU1034-dat]]
 
-- [[SCU1063-dat]]
+- [[SCU1063-dat]] - [[SCU1073-dat]]
 
 
 
@@ -720,4 +727,4 @@ DC current voltage - [[sensor-voltage-dat]]
 
 
 - [[source]] - [[board]] - [[2]]
-- 
+  

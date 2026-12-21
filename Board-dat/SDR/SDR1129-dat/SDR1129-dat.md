@@ -7,6 +7,10 @@
 
 - [[SDR1129-dat]] main control board - [[SDR1136-dat]] drive board - [[SDR1132-dat]] addon board 
 
+
+
+
+
 ## pins 
 
 - [[ESP32-HDK-dat]]
@@ -31,8 +35,15 @@
 | 15b   | GND       |        | 24b   | 2    |              |
 | 16b   | 13        |        | 23b   | 15   |              |
 
+J1
 
+programming 
 
+![](2026-12-16-19-48-10.png)
+
+J3 J4 J7 J8 J6 
+
+![](2026-12-16-19-58-47.png)
 
 
 ## build 

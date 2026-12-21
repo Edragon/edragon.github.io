@@ -8,6 +8,7 @@
 
 
 
+
 ## info 
 
 - [[BL-5C-dat]]
@@ -34,6 +35,11 @@
 
 
 ## battery li types 
+
+
+- [[battery-li-hv-dat]] - [[battery-li-dat]] - [[battery-li-po-dat]] - [[battery-li-ion-dat]] 
+
+
 
 All three of these options belong to the broader **lithium battery** family. However, differences in their **internal chemistry (cathode materials or electrolyte states)** result in distinct characteristics regarding safety, lifespan, energy density (runtime), and physical form factors.
 
