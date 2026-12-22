@@ -85,6 +85,8 @@
 AVR
 - [[DAR1047-dat]]
 
+- [[edarduino-dat]] - [[DAR1022-dat]] - [[DAR1043-dat]]
+
 ### DOD
 
 - [[RPI-MCU-dat]] - [[RP2350-dat]] - [[DOD1123-dat]]
@@ -164,6 +166,8 @@ see more ESP32 apps at NWI section
 - [[IDO1007-dat]]
 
 - [[IDD1020-dat]]
+
+- [[WS2812-dat]] - [[IDD1011-dat]]
 
 
 ### IMS 
@@ -582,6 +586,8 @@ other
 - [[PTOS031-DAT]] - [[PTOS032-DAT]] - [[PTOS033-DAT]]
 
 - [[PTOS009-dat]]
+
+- [[PTO1015-dat]] - [[PTO1021-dat]]
 
 
 ### PSO
