@@ -7,6 +7,12 @@
 
 ## Board map 
 
+
+- [[TP4056-dat]] - [[battery-charger-1s-dat]]
+
+- [[8205-dat]] - [[DW01-dat]] - [[OPM1156-dat]]
+
+
 ![](2024-05-17-15-27-48.png)
 
 - Battery with    protection on pins B+ and B-/PT
@@ -24,7 +30,7 @@ on board power jack connector == 2P1.25 (2P), note not soldered
 
 ## ref 
 
-- [[TP4056-dat]] - [[battery-charger-1s-dat]]
+- [[OPM1156]]
 
 - [[battery-charger-dat]] - [[battery-protector-1s-dat]] - [[protection-power-dat]]
 

@@ -85,6 +85,8 @@
 AVR
 - [[DAR1047-dat]]
 
+- [[edarduino-dat]] - [[DAR1022-dat]] - [[DAR1043-dat]]
+
 ### DOD
 
 - [[RPI-MCU-dat]] - [[RP2350-dat]] - [[DOD1123-dat]]
@@ -164,6 +166,8 @@ see more ESP32 apps at NWI section
 - [[IDO1007-dat]]
 
 - [[IDD1020-dat]]
+
+- [[WS2812-dat]] - [[IDD1011-dat]]
 
 
 ### IMS 
@@ -306,6 +310,8 @@ USB
 
 - [[OPM1197-dat]]
 
+
+[[battery-rechargeable-dat]] - [[OPM1156-dat]]
 
 
 ### OPS 
@@ -575,13 +581,15 @@ other
 
 - [[PPBS051-dat]]
 
-
+- [[PPB0038-dat]]
 
 ### PTO
 
 - [[PTOS031-DAT]] - [[PTOS032-DAT]] - [[PTOS033-DAT]]
 
 - [[PTOS009-dat]]
+
+- [[PTO1015-dat]] - [[PTO1021-dat]]
 
 
 ### PSO
@@ -652,8 +660,7 @@ Darlinton driver - [[SCU1024-dat]] == [[stepper-dat]]
 PIR Sensors
 - [[SMO1088-dat]] - [[SMO1060-dat]] 
 
-Motion sensor - [[sensor-motion-dat]]
-- [[SMO1020-dat]]
+Motion sensor - [[sensor-motion-dat]] - [[SMO1020-dat]] - [[SMO1040-dat]]
 
 - [[SMO1073-dat]] - [[SMO1075-dat]]
 

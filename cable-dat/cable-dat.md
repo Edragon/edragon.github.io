@@ -42,6 +42,15 @@
 wire - [[wire-lashing-dat]] - [[MSW-dat]] - [[cable-dat]]
 
 
+
+## offer 
+
+- [[fab-tools-dat]] - [[cable-AWG-dat]] - [[cable-dat]] - [[PTO1015-dat]]
+
+
+
+
+
 ## data cable 
 
 
