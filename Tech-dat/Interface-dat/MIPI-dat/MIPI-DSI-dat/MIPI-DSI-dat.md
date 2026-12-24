@@ -1,5 +1,30 @@
 
-# DSI-dat 
+# MIPI-DSI-dat 
+
+
+
+
+- [[DSI-dat]] - [[CSI-dat]] - [[MIPI-dat]] - [[MIPI-DSI-dat]] - [[camera-CSI-dat]] - [[DVP-display-dat]]
+
+
+- [[DSI-dat]] - [[DSI-display-dat]]
+
+- [[touchscreen-dat]] - [[touch-panel-dat]]
+
+
+## counter party 
+
+- [[LVDS-dat]] - [[RGB-LCD-dat]] - [[DPI-dat]] - [[MIPI-DSI-dat]] - [[display-protocols-dat]] - [[display-dat]]
+
+## build SCH 
+
+![](2026-09-05-15-03-41.webp)
+
+
+## ref 
+
+- [[display-dat]]
+
 
 MIPI serial display
 

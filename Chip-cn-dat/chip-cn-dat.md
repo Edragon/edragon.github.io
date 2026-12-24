@@ -40,7 +40,7 @@
 - [[developer-dat]]
 
 
-
+- [[everanalog-dat]] - [[ea3036-dat]]
 
 - [[Espressif-dat]] - [[ESP32-dat]] - [[ESP32-S3-dat]] - [[ESP32-C3-dat]] - [[ESP32-P4-dat]] - [[esp32-modules-dat]] - [[ESP32-C61-dat]]
 
@@ -123,7 +123,7 @@
 - [[quectel-dat]]
 
 
-- [[rockchip-dat]] - [[RV1106-dat]]
+- [[rockchip-dat]] - [[RV1106-dat]] - [[RK3506-dat]]
 
 - [[RDA-dat]]
 

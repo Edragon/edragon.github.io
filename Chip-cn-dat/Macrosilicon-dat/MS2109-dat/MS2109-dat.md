@@ -19,6 +19,13 @@ Key Specs
 
 
 
+## sch 
+
+- [[TVS-dat]] - [[semtech-dat]] - [[RClamp0524PA-dat]]
+
+![](2026-12-25-02-37-11.png)
+
+- [[led-dat]] - [[optical-coupler-dat]]
 
 ## ref 
 

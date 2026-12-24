@@ -20,11 +20,13 @@
 [[LED-dat]] - [[diode-dat]]
 
 
+## tech 
+
+- [[led-dat]] - [[optical-coupler-dat]]
 
 
 
-
-# 3mm transparent LED
+## 3mm transparent LED
 
 - Yellow （黄）- [[ILE1016-dat]]
 - Red （红）- [[ILE1017-dat]]
@@ -185,6 +187,11 @@ LED Panel Indicator Red, Green, Blue (RGB) Diffused 6V 15mA Red, 15mA Green, 15m
 
 
 ## build 
+
+system status indicator - ATX control 
+
+![](2026-12-25-02-40-23.png)
+
 
 socket in LED 
 

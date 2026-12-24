@@ -9,7 +9,10 @@
 
 - [[PHY-dat]] - [[YT8512-dat]] - [[motorcomm-dat]]
 
-- [[HDMI-dat]]
+- [[HDMI-dat]] - [[HDMI-USB-dat]]
+
+- [[DSI-dat]] - [[MIPI-dat]]
+
 
 ## info 
 

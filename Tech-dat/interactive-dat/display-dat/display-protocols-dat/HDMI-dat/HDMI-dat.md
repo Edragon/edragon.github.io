@@ -52,6 +52,10 @@ HDMI to CSI bridge - [[HDMI-CSI-bridge-dat]]
 ## SCH 
 
 
+HDMI socket - HC-HDMI0019T-4
+
+![](2026-12-25-02-36-26.png)
+
 HDMI micro 
 
 ![](2026-11-12-15-46-00.webp)
