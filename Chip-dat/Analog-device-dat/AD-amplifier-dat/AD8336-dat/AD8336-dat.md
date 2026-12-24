@@ -4,7 +4,7 @@
 
 # AD8336-dat
 
-- [[AD8336-dat]] - [[AD-amplifier-dat]] - [[analog-device-dat]]
+- [[AD8336-dat]] - [[AD-amplifier-dat]] - [[analog-device-dat]] - [[amp-VGA-dat]]
 
 
 https://www.analog.com/media/en/technical-documentation/data-sheets/ad8336.pdf

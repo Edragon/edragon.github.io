@@ -22,6 +22,12 @@ module - [[NBL1012-dat]] - [[NBL1022-dat]] == [[beken-dat]]
 - [[RF-dat]] - [[radio-dat]] - [[BK1080-dat]]
 
 
+
+## chip 
+
+- [[BK7258-dat]]
+
+
 - [[BK3513-dat]] - [[beken-dat]] - [[BK3515-dat]] - [[BK3511-dat]]
 
 - [[BK3296-dat]] - [[BK3266-dat]]
@@ -40,6 +46,7 @@ BK3437,上海博通ble5.2
 
 
 - [[beken-dat]] - [[BK7231-dat]] - [[camera-digital-dat]] - [[2.4ghz-dat]] - [[FPV-toy-dat]]
+
 
 
 

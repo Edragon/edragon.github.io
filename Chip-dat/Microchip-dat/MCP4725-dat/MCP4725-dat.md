@@ -10,6 +10,8 @@ Its on-board precision output amplifier allows it to achieve rail-to-rail analog
 
 ## SCH 
 
+- [[AD9833-dat]] - [[AD603-dat]] - [[MCP4725-dat]] 
+
 ![](2026-01-23-03-31-46.png)
 
 SCH2 

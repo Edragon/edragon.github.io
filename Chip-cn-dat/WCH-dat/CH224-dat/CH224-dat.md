@@ -1,7 +1,7 @@
 
 # CH224-dat
 
-- [[USB-FC-trigger-dat/USB-sniffer-dat]]
+- [[USB-sniffer-dat]] - [[CH224-dat]]
 
 - datasheet == [[ch224ds1.pdf]]
 

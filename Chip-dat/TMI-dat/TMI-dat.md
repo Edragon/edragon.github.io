@@ -13,6 +13,10 @@
 - [[TMI-dat]] - [[TMI3411-dat]]
 
 
+## TMI3252
+
+600kHz 18V 2A Synchronous COT Step-Down Converter
+
 
 ## STI3470
 

@@ -2,7 +2,7 @@
 
 # AD9850-dat
 
-- [[AD9850-dat]] - [[DDS-dat]] - [[AD-digital-dat]] - [[digital-dat]]
+- [[AD9850-dat]] - [[DDS-dat]] - [[AD-DDS-dat]] - [[AD-digital-dat]] - [[digital-dat]]
 
 
 ## board 

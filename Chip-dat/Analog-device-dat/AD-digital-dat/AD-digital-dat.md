@@ -5,6 +5,7 @@
 - [[analog-device-dat]] - [[AD-digital-dat]] - [[Digital-Synthesizer-dat]] - [[AD-DDS-dat]] - [[AD-DAC-dat]]
 
 
+- [[ADF4351-dat]] - Wideband Synthesizer with Integrated VCO - [[frequency-dat]] - [[PPL-dat]]
 
 
 ## ADF4156
