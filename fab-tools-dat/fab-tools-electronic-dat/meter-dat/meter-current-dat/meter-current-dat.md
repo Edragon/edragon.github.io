@@ -93,6 +93,18 @@ While the ACS712 wins on isolation and simplicity, a standard ADC+Shunt setup is
 ## SCH 
 
 
+### build 2 
+
+- [[usb-type-c-dat]]
+
+![](2026-12-25-02-12-14.png)
+
+
+
+
+
+### build 1
+
 - [[meter-current-dat]] - [[LM358-dat]]
 
 - [[amp-op-dat]]

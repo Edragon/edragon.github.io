@@ -24,7 +24,7 @@ from a to z
 
 - [[qualcomm-dat]] - [[CSR-dat]]
 
-- [[FTDI-dat]]
+- [[FTDI-dat]] - [[FT4232-dat]]
 
 - [[holtek-dat]]
 
@@ -76,6 +76,8 @@ from a to z
 - [[raspberry-pi-dat]] - [[RPI-MCU-dat]] - [[RPI-SBC-dat]]
 
 - [[Renesas-dat]] - [[dialog-dat]] - [[DA14585-dat]]
+
+- [[rockchip-dat]] - [[rK3506-dat]]
 
 - [[ST-dat]] - [[STM32-dat]] - [[STM32-HDK-dat]] - [[STM32-SDK-dat]]
 

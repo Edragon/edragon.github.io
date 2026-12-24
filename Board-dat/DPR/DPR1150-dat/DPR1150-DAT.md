@@ -1,5 +1,8 @@
 # DPR1150 DAT
 
+
+- [[DPR1150-dat]] - [[wireless-debugger-dat]]
+
 https://www.electrodragon.com/product/wireless-debugger-usb-ttl-cmsis-dap/
 
 ## guide

@@ -62,6 +62,10 @@
 - [[magsafe-dat]] - [[magnetic-dat]] - [[magnet-dat]]
 
 
+- [[meter-dat]] - [[meter-current-dat]]
+
+- [[wireless-debugger-dat]]
+
 
 ## digital consumer product 
 
@@ -240,6 +244,9 @@ tech based - [[sensor-Camera-dat]] - [[audio-dat]]
 
 
 - [[display-app-dat]] - [[app-dat]] - [[mosfet-app-dat]] - [[radio-app-dat]]
+
+
+
 
 
 ## repo 

@@ -15,10 +15,13 @@
 
 ## usage 
 
-- [[HDMI-dat]] - [[USB-type-c-dat]] - need [[displayport-dat]]
+- [[HDMI-dat]] - [[HDMI-type-c-dat]] - [[USB-type-c-dat]] - need [[displayport-dat]]
 
 - [[USB-dat]]
 
+- [[HDMI-dat]] - [[HDMI-UVC-UAC-dat]] - [[Macrosilicon-dat]] - [[MS2109-dat]]
+
+- [[HDMI-CSI-bridge-dat]]
 
 
 ## tech 

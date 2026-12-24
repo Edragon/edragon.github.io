@@ -26,7 +26,10 @@
 
 ## tech 
 
-- [[type-c-sniffer-dat]] 
+
+- [[USB-ESD-dat]] - [[USB-protection-dat]] - [[USB-type-c-dat]] - [[protection-dat]]
+
+- [[type-c-sniffer-dat]] - [[usb-sniffer-dat]]
 
 - [[fast-charge-protocols-dat]] - [[USB-PD-dat]]
 
@@ -262,6 +265,14 @@ Since manufacturers use different colors, use a Multimeter in "Continuity Mode":
 
 ## build 
 
+
+### build 3 
+
+- [[USB-protection-dat]] - [[USB-type-c-dat]]
+
+![](2026-12-25-02-21-51.png)
+
+
 ### build 2 
 
 ![](2026-06-16-20-34-12.webp)
@@ -271,9 +282,6 @@ Since manufacturers use different colors, use a Multimeter in "Continuity Mode":
 - [[LDO-dat]] - [[belling-dat]] - [[BL8062-dat]] - [[USB-SDK-type-C-dat]]
 
 - [[CONN-USB-type-c-female-dat]] - [[CONN-USB-type-c-male-dat]] - [[USB-SDK-type-c-dat]] - [[CONN-USB-type-c-dat]]
-
-
-
 
 
 ### gadget 1 ? 

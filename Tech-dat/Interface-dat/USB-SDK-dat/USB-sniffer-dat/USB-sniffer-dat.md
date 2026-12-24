@@ -2,7 +2,7 @@
 # USB-sniffer-dat
 
 
-
+- [[type-c-sniffer-dat]] - [[usb-sniffer-dat]]
 
 - [[fast-charge-protocols-dat]]
 

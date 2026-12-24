@@ -69,6 +69,12 @@ Adding **74HC245** to the lineup completes a two-axis matrix across **speed/proc
 
 
 
+## build 
+
+- [[74hct245-dat]] - [[FT4232-dat]]
+
+![](2026-12-25-02-24-23.png)
+
 
 ## ref 
 

@@ -1,6 +1,18 @@
 
 # RK3506-dat
 
+
+- [[rockchip-dat]] - [[rK3506-dat]]
+
+
+## integration 
+
+- [[PHY-dat]] - [[YT8512-dat]] - [[motorcomm-dat]]
+
+- [[HDMI-dat]]
+
+## info 
+
 ![](2024-12-26-16-56-18.webp)
 
 RK3506 is a system-on-chip (SoC) that integrates A7 and M0 cores for smart IoT devices. It has multiple functions and rich interfaces, supports Linux operating system, and is suitable for a variety of application scenarios, such as smart home, building intercom, PLC and other AIoT solutions. The following is a chip introduction of RK3506, which is convenient for customers to select and define products.
@@ -48,3 +60,7 @@ Other Features
 - ASRC: 4-channel audio sampling rate converter.
 - DMAC: Two direct memory access controllers.
 - External storage interface: Supports storage interfaces such as eMMC, SD/MMC, and QSPI.
+
+
+
+## ref 

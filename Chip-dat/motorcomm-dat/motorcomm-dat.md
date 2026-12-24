@@ -6,6 +6,8 @@
 
 - [[motorcomm-dat]] - [[YT8512C-dat]] - [[bobcat-dat]] - [[ethernet-dat]]
 
+- [[PHY-dat]] - [[YT8512-dat]] - [[motorcomm-dat]]
+
 
 
 FAST ETHERNET TRANSCEIVER
