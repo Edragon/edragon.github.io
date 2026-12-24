@@ -1,11 +1,21 @@
 
-# resistor-trim-pot-digital-dat
+# potentiometer-digital-dat
 
-- [[resistor-trim-pot-digital-dat]] - [[resistor-trim-pot-dat]] - [[resistor-dat]]
+- [[potentiometer-digital-dat]] - [[potentiometer-dat]] - [[resistor-dat]]
 
-DS3502 I2C 数字电位器
+## DS3502 I2C 数字电位器
 
-MCP4017/18/19
+
+## MCP4164 - Single-channel, 8-bit, non-volatile digital potentiometer with EPPROM and SPI interface.
+
+![](2026-12-25-00-53-43.png)
+
+SCH 
+
+![](2026-12-25-00-54-28.png)
+
+
+## MCP4017/18/19
 
 7-Bit Single I2C™ Digital POT with Volatile Memory in
 SC70

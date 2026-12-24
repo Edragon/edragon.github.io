@@ -1,12 +1,12 @@
 
-# resistor-trim-pot-dat 
+# potentiometer-dat 
 
 
-- [[resistor-dat]] - [[resistor-trim-pot-dat]]
+- [[resistor-dat]] - [[potentiometer-dat]]
 
 - [[peripherals-dat]]
 
-- [[SCU1007-dat]] - [[resistor-trim-pot-dat]] - [[potentiometer-digital-dat]] - [[encoder-dat]]
+- [[SCU1007-dat]] - [[potentiometer-dat]] - [[potentiometer-digital-dat]] - [[encoder-dat]]
 
 
 
@@ -14,7 +14,7 @@
 
 WXD3-13-2W 220R470欧 1K 2.2K 4.7K 5.6K 10K 47K
 
-- [[CKI1080-dat]] - [[CKI1081-dat]] - [[CKI1082-dat]] - [[CKI1083-dat]] - [[resistor-trim-pot-dat]]
+- [[CKI1080-dat]] - [[CKI1081-dat]] - [[CKI1082-dat]] - [[CKI1083-dat]] - [[potentiometer-dat]]
 
 
 ## SCH 
