@@ -311,6 +311,8 @@ USB
 - [[OPM1197-dat]]
 
 
+[[battery-rechargeable-dat]] - [[OPM1156-dat]]
+
 
 ### OPS 
 
@@ -579,7 +581,7 @@ other
 
 - [[PPBS051-dat]]
 
-
+- [[PPB0038-dat]]
 
 ### PTO
 
