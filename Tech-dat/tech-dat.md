@@ -326,7 +326,7 @@
 
 - [[fab-PCBA-dat]] - [[fab-PCB-soldering-dat]] - [[fab-PCB-desoldering-dat]] - [[fab-pnp-dat]]
 
-- [[PCB-dat]] - [[PCB-design-dat]] - [[PCB-footprint-dat]] - [[PCB-fix-dat]] - [[PCB-stack-dat]]
+- [[PCB-dat]] - [[PCB-design-dat]] - [[PCB-footprint-dat]] - [[PCB-fix-dat]] - [[PCB-stack-dat]] 
 
 - [[PCB-form-dat]] - [[PCB-stack-dat]]
 
@@ -376,13 +376,19 @@
 
 - [[fab-tools-dat]] - [[fab-instrument-dat]] - [[fab-workspace-dat]]
 
-- [[fab-dat]] - [[fab-PCBA-dat]] - [[fab-stencil-dat]] - [[fab-3d-print-dat]] - [[fab-qc-dat]]
+- [[fab-dat]] - [[fab-stencil-dat]] - [[fab-3d-print-dat]] - [[fab-qc-dat]]
 
 - [[fab-workspace-dat]] 
 
 - [[fab-PCB-dat]] - [[fab-PCB-soldering-dat]] - [[fab-PCB-soldering-tools-dat]] - [[fab-PCB-desoldering-dat]] - [[fab-soldering-materials-dat]]
 
 - [[fab-tools-dat]] - [[fab-production-dat]] - [[fab-dat]]
+
+- [[fab-PCBA-dat]] - [[PCBA-clean-dat]]
+
+- [[fab-PCB-dat]]
+
+
 
 
 ## Circuits / Logic 
