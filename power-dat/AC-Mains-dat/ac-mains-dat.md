@@ -157,6 +157,27 @@ electrical appliances.
 
 
 
+## input protection 
+
+- [[ac-mains-dat]] - [[capacitor-X1-dat]] - [[capacitor-Y-dat]] - [[fuse-dat]]
+
+![](2026-12-25-01-25-37.png)
+
+
+CT81-250VAC-09d-2E4-222M-YB == 2.2NF 
+
+跨接在 **PE（保护地/地线）与 L（火线）** 以及 **PE 与 N（零线）** 之间的安规电容，属于 **Y 电容（Y-Capacitor / Class Y Safety Capacitor）**。
+
+具体细分和选型要点如下：
+
+### 1. 为什么是 Y 电容？（与 X 电容的区别）
+
+* **Y 电容（Line-to-Ground / Line-to-Bypass）**：跨接在火线/零线与地线（PE）之间（即共模路径）。
+* **核心安全要求**：一旦 Y 电容发生失效，**绝对不能发生短路**。如果短路，会导致火线（L）直接连通金属外壳或地线（PE），造成严重的人身触电危险。因此 Y 电容的绝缘等级和耐压要求极高，且其容值通常受限（一般为几百 pF 到几 nF），以限制流向地线的漏电流（Leakage Current）。
+
+* **X 电容（Line-to-Line）**：跨接在火线（L）与零线（N）之间（即差模路径），用于滤除差模干扰。失效时允许短路（促使前级保险丝熔断），容值通常较大（uF 级别）。
+
+
 
 ## ref 
 

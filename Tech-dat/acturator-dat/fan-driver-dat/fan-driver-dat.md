@@ -23,6 +23,10 @@ https://www.microchip.com/en-us/product/emc2301
 
 ## build 
 
+build 3 
+
+![](2026-12-25-01-22-21.png)
+
 
 build 2 
 

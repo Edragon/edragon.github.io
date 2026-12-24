@@ -9,7 +9,7 @@
 - [[magnetic-sensor-dat]] - [[encoder-dat]] - [[sensor-hall-dat]]
 
 
-- common used encoder - [[SCU1007-dat]]
+- common used encoder - [[SCU1007-dat]] - [[EC11-dat]]
 
 
 
@@ -108,6 +108,9 @@ ESP32
 ## APP SCH 
 
 ![](2026-07-23-19-52-43.webp)
+
+
+![](2026-12-25-01-19-32.png)
 
 
 ## ref 

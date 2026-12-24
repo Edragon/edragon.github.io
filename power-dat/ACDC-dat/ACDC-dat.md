@@ -1,6 +1,7 @@
 
 # ACDC-dat 
 
+- [[AC-mains-dat]]
 
 - [[ACDC-dat]] - [[ACDC-RC-Buck-dat]]
 
@@ -272,6 +273,11 @@ Chip Solutions
 
 
 ## build 
+
+
+build 13 
+
+![](2026-12-25-01-22-53.png)
 
 
 - [[dongke-dat]] - [[DK112-dat]] - [[ACDC-dat]] - [[DK124-dat]]

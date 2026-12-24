@@ -1,6 +1,9 @@
 
 # MAX6675-dat 
 
+
+- [[MAX6675-dat]] - [[thermocouple-dat]] - [[sensor-RTD-dat]]
+
 Cold-Junction-Compensated K-Thermocoupleto-Digital Converter (0°C to +1024°C)
 
 https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6675.pdf

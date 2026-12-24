@@ -152,6 +152,25 @@ Key Specifications & Features
 
 
 
+## build 
+
+triac_MT1 to the - [[PCB-preheating-station-dat]]
+
+![](2026-12-25-01-20-04.png)
+
+
+- [[triac-dat]]
+
+
+
+## apps 
+
+- [[hair-dryer-dat]]
+
+- [[PCB-preheating-station-dat]]
+
+
+
 ## ref 
 
 - [[acturator-dat]]

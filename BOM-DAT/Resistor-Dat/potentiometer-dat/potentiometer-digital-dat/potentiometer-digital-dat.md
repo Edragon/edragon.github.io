@@ -3,6 +3,7 @@
 
 - [[potentiometer-digital-dat]] - [[potentiometer-dat]] - [[resistor-dat]]
 
+
 ## DS3502 I2C 数字电位器
 
 
@@ -37,6 +38,16 @@ FEATURES
 - Low power, IDD = 8 μA
 - Wide operating temperature: –40°C to +125°C
 - Evaluation board available 
+
+
+
+
+## app 
+
+- [[power-supply-dat]] - [[power-supply-dcdc-dat]] - [[power-dat]]
+
+
+
 
 
 ## ref 

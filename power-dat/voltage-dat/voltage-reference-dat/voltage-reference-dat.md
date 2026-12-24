@@ -1,6 +1,8 @@
 
 # voltage-reference-dat
 
+- [[voltage-reference-dat]] - [[power-dat]] - [[TL431-dat]]
+
 - [[supervisory-dat]] - [[switch-power-dat]] - [[voltage-reference-dat]] - [[voltage-interverter-dat]] - [[power-detector-dat]] - [[power-amplifier-dat]]
 
 - [[voltage-dat]]

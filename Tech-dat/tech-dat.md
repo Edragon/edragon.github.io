@@ -210,7 +210,7 @@
 
 - [[camera-dat]] - [[vision-dat]]
 
-- [[triac-dat]] - [[thyristor-dat]]
+
 
 - [[switch-dat]] - [[switching-dat]]
 
@@ -220,6 +220,10 @@
 
 ## acturator
 
+
+- [[triac-dat]] - [[thyristor-dat]]
+
+- [[thermocouple-dat]]
 
 - [[driver-dat]] - [[driver-gate-dat]] - [[driver-hardware-dat]] - [[fan-driver-dat]] - [[LED-driver-dat]] - [[motor-driver-stepper-dat]] - [[driver-half-bridge-dat]]
 

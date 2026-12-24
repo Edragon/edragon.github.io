@@ -9,11 +9,24 @@
 
 - [legacy wiki page](https://w.electrodragon.com/w/Category:RTD_Sensor) - https://w.electrodragon.com/w/Category:RTD_Sensor
 
+
+
+
 ## boards 
 
 - [[STH1031-dat]]
 
 - [[MOT1013-dat]] - [[MOT1017-dat]]
+
+
+## chips 
+
+- [[MAX6675-dat]] - [[thermocouple-dat]] - [[sensor-RTD-dat]]
+
+
+## apps 
+
+- [[PCB-preheating-station-dat]]
 
 ## common types of thermocouple
 

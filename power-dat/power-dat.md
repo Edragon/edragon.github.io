@@ -2,7 +2,7 @@
 # power-dat.md
 
 
-
+- [[power-supply-dat]] - [[power-supply-dcdc-dat]] - [[power-dat]]
 
 - [[USB-PD-dat]] - [[USB-hub-dat]] - [[USB-SDK-dat]]
 
