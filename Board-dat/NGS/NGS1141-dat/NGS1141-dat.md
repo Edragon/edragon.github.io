@@ -49,6 +49,8 @@ Power supply == 18V 2A in [[dcdc-down-dat]] section Option 8201
 
 ![](2026-03-20-22-15-08.webp)
 
+
+
 ## jumper list 
 
 - GCT == GPIO4 -> GNSS_PWR_CTRL
@@ -67,6 +69,26 @@ Power supply == 18V 2A in [[dcdc-down-dat]] section Option 8201
 ![](2025-09-10-13-48-17.webp)
 
 - RX0 / TX0 / VBUS / GND 
+
+
+scenario 1 - [[NGS1142-dat]] - connect to a [[serial-dat]] usb cable and VBUS
+
+jumper set to 5V
+
+![](2026-12-26-19-36-34.png)
+
+scenario 2 - [[NGS1142-dat]] - connect to a [[serial-dat]] usb cable and VIN 
+
+jumper set to 3.3V 
+
+![](2026-12-26-19-38-03.png)
+
+scenario 3 - [[NGS1142-dat]] - connect to a [[serial-dat]] usb cable and [[battery-1s-dat]]
+
+jumper set to 3.3V = fine 
+
+![](2026-12-26-19-39-21.png)
+
 
 ## ref 
 
