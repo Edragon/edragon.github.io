@@ -95,8 +95,11 @@ jumper set to 3.3V = fine
 - `PEN` is power enable pin to dcdc regulator (VIN), active on LOW
 - `VIN` == 4.2-18V Input Voltage Range
 
-- `DTR` / `DI` pin directly to the module pins 
+- `DTR` / `DI` pin directly to the module pins, logic level is the same to **VDD_DET** == 1.8V 
 
+sleep mode
+
+- diconnect the jumper between `VIN` and `VBUS` to avoid VBUS being detect 
 
 ## ref 
 
