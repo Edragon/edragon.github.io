@@ -27,6 +27,8 @@
 
 - [[antenna-dat]] - [[antenna-active-dat]] - [[antenna-passive-dat]] - [[antenna-wifi-dat]] - [[antenna-polarization-dat]] - [[installation-antenna-dat]] - [[antenna-tech-dat]] - [[antenna-linear-dat]] - [[antenna-RHCP-dat]] - [[antenna-directional-dat]] - [[antenna-app-dat]]
 
+- [[antenna-type-dat]]
+
 - [[clock-dat]]
 
 - [[conn-dat]] - [[conn-power-dat]] - [[conn-data-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
@@ -417,7 +419,7 @@
 
 - [[control-system-dat]]
 
-- [[opensource-dat]] - [[flipper-zero-dat]] - [[openpnp-dat]] - [[ardupilot-dat]] - [[meshtastic-dat]] - [[home-assistant-dat]] - [[openIPC-dat]]
+- [[opensource-dat]] - [[flipper-zero-dat]] - [[openpnp-dat]] - [[ardupilot-dat]] - [[meshtastic-dat]] - [[home-assistant-dat]] - [[openIPC-dat]] - [[VTX-openIPC-dat]]
 
 - [[solutions-dat]]
 

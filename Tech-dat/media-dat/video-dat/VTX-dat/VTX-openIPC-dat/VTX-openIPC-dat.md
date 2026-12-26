@@ -7,7 +7,7 @@
 
 
 
-- [[VTX-openIPC-build-dat]]
+- [[VTX-openIPC-build-dat]] - [[VTX-openIPC-long-range-dat]]
 
 
 - [[openIPC-chip-dat]] - [[VTX-openIPC-dat]]
