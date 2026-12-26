@@ -29,6 +29,18 @@ by - [[antenna-polarization-dat]] - [[antenna-type-dat]]
 - Directional Antenna 定向 天线 // Omnidirectional Antenna 全向 天线
 
 
+## analog vs digital 
+
+对，但那是模拟 FPV 图传的常规做法，不适用于你这个 OpenIPC（WiFi、wfb-ng）系统。
+
+- 模拟 5.8G FPV：确实普遍用圆极化（RHCP 为主，三叶草 cloverleaf、佩奇 pagoda 加地面定向平板）。原因是多旋翼图传在天上整天翻滚，人根本没法一直保持线极化的对齐；而且圆极化能抗多径（反射会反旋，被对端天线滤掉）（Oscar Liang (https://oscarliang.com/best-fpv-antenna)、FPV 极化指南 (https://blog.uavmodel.com/fpv-drone-antennas-explained-rhcp-vs-lhcp-and-dipole-vs-circular)）。
+- 数字 FPV：DJI O3、Walksnail、HDZero 的原厂天线反而是线极化偶极（DJI 眼镜 V2、Goggles 2 的四根都是线性天线；DJI 只是初代 V1 用过 LHCP）（评测 (https://www.youtube.com/watch?v=Un7lSzIBfpE)、UAVmodel 指南 (https://blog.uavmodel.com/fpv-drone-antenna-placement-polarization-diversity-and-signal-optimization-2026-guide)）。
+- WiFi（OpenIPC wfb-ng，8812au）：802.11 射频本身就是双路线性 MIMO，原厂就是线极化偶极（你看到的那两根小圆管）。wfb-ng 也没有圆极化支持。
+- 混用代价：线极化与圆极化混用约损失 3 dB（约 30% 距离）；RHCP 和 LHCP 混用损失 20–30 dB。（Oscar Liang (https://oscarliang.com/best-fpv-antenna)）
+- 所以：船或车这种姿态基本固定的平台，用线极化偶极完全合理；圆极化主要是为“翻滚的穿越机”买保险。真想用圆极化，就必须两端一起换，且不要再和线极化混搭。
+
+一句话：模拟 FPV = 圆极化是 FPV 圈的惯例；OpenIPC 走 WiFi = 线极化是对的，别换成圆极化（除非两端都换）。
+
 
 
 ## Directional Antenna vs. Omnidirectional Antenna Comparison
@@ -47,6 +59,8 @@ by - [[antenna-polarization-dat]] - [[antenna-type-dat]]
 
 
 ## polarization mismatch 
+
+![](2026-12-27-02-10-33.png)
 
 🔬 Basic principle
 

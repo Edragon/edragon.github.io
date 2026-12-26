@@ -17,6 +17,10 @@ https://openipc.org/cameras/vendors/hisilicon/socs/hi3516ev200
 
 - [[CONN-FPC-dat]] - [[PCB-stack-dat]]
 
+
+
+- [[antenna-dipole-dat]]
+
 ## build 2 
 
 ![](2026-10-31-18-39-25.webp)

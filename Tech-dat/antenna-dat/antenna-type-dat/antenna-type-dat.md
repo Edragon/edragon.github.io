@@ -14,6 +14,11 @@
 
 by - [[antenna-polarization-dat]] - [[antenna-radiation-dat]] - [[antenna-type-dat]]
 
+全向线极 == [[digital-wireless-dat]] - [[VTX-openipc-dat]]
+全向圆极 == [[fpv-air-dat]] / [[fpv-ground-dat]]
+
+定向线极 == [[digital-wireless-dat]] - [[VRX-openipc-dat]]
+定向圆极 == [[fpv-ground-dat]]
 
 
 Here is the summary of the relationship between omnidirectional, directional, linear polarization, and circular polarization:
