@@ -90,6 +90,14 @@ jumper set to 3.3V = fine
 ![](2026-12-26-19-39-21.png)
 
 
+## QA 
+
+- `PEN` is power enable pin to dcdc regulator (VIN), active on LOW
+- `VIN` == 4.2-18V Input Voltage Range
+
+- `DTR` / `DI` pin directly to the module pins 
+
+
 ## ref 
 
 - [[A7670-dat]]
