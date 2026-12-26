@@ -30,14 +30,14 @@ curl -s http://localhost/api/v1/config.json | grep -A3 -i fpv
 
 增益拆解（每一项都是相对你改前的值）
 
-| 改动                        | 增益                    | 依据                                                |
-| --------------------------- | ----------------------- | --------------------------------------------------- |
-| mcs_index 1→0               | +2–3 dB                 | 802.11ac 灵敏度 −79 → −82 dBm                       |
-| ldpc 0→1                    | +1–2 dB                 | LDPC 编码增益                                       |
-| fec_n 12→14                 | ≈ +0.5 dB（边缘可用性） | 冗余 33%→43%，更耐丢包（不改灵敏度）                |
-| dis_cca 0→1                 | 0 ~ 看环境              | 只在信道拥挤时有效，海边大概率没差                  |
-| region 00→BO                | 0                       | 功率由 driver_txpower_override=45 定，override 优先 |
-| fps 30→20 / gopSize 1.5→1.0 | 0（不改距离）           | 只改丢包后恢复速度（黑屏更短）与画质                |
+| 改动          |                  | 增益                    | 依据                                                |
+| ------------- | ---------------- | ----------------------- | --------------------------------------------------- |
+| mcs_index     | 1→0              | +2–3 dB                 | 802.11ac 灵敏度 −79 → −82 dBm                       |
+| ldpc          | 0→1              | +1–2 dB                 | LDPC 编码增益                                       |
+| fec_n         | 12→14            | ≈ +0.5 dB（边缘可用性） | 冗余 33%→43%，更耐丢包（不改灵敏度）                |
+| dis_cca       | 0→1              | 0 ~ 看环境              | 只在信道拥挤时有效，海边大概率没差                  |
+| region        | 00→BO            | 0                       | 功率由 driver_txpower_override=45 定，override 优先 |
+| fps / gopSize | 30→20  / 1.5→1.0 | 0（不改距离）           | 只改丢包后恢复速度（黑屏更短）与画质                |
 
 
 | 键        | 现  | 改                    | 收益                 |
@@ -54,13 +54,26 @@ curl -s http://localhost/api/v1/config.json | grep -A3 -i fpv
 
 ## 一、majestic.yaml 需要修改的 4 行
 
-| 键 | 现状 | 改为 | 理由 |
-| --- | --- | --- | --- |
-| video0.gopSize | 1.5 | 1.0 | 配合 refPred 抗丢包（官方 wiki） |
-| video0.fps | 30 | 20 | CBR 下同样码率每帧分到更多比特 |
-| video0.bitrate | 2048 | 1600 | 给 MCS0/10MHz（≈2.2 Mbps 有效）留余量 |
-| （若固件支持，新增） | — | refEnhance: 0 + refPred: false | 每帧都是类 I 帧，丢一包只坏一帧 |
-| system.logLevel | debug | info | debug 会持续写日志，耗 CPU 和闪存 |
+| 键                   | 现状  | 改为                           | 理由                                  |
+| -------------------- | ----- | ------------------------------ | ------------------------------------- |
+| video0.gopSize       | 1.5   | 1.0                            | 配合 refPred 抗丢包（官方 wiki）      |
+| video0.fps           | 30    | 20                             | CBR 下同样码率每帧分到更多比特        |
+| video0.bitrate       | 2048  | 1600                           | 给 MCS0/10MHz（≈2.2 Mbps 有效）留余量 |
+| （若固件支持，新增） | —     | refEnhance: 0 + refPred: false | 每帧都是类 I 帧，丢一包只坏一帧       |
+| system.logLevel      | debug | info                           | debug 会持续写日志，耗 CPU 和闪存     |
+
+
+## 三、自适应链路（若已开 alink）
+
+/etc/txprofiles.conf 最低一档建议改成：999 - 999 long 0 8 14 1500 10 30 0,0,0,0 10 -12（MCS0 · BW10 · 1.5 Mbps），到最后还能出图；/etc/alink.conf 用 hysteresis_percent=15 防抖。
+
+
+
+同时看一眼当前固件版本
+
+sysupgrade --help
+
+第一屏就会打印 Kernel ... 日期 和 RootFS master+<commit>, <日期>。如果日期早于 2026-08，就是老版本（fpv.* 写法大概率可用）。
 
 
 ## ref 
