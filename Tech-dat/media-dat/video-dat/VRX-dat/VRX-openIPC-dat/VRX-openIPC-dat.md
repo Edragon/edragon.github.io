@@ -28,6 +28,7 @@
 
 - [[VRX-openIPC-bonnet-dat]] 
 
+- [[RTL8812AU-dat]] - [[VRX-openIPC-dat]] - [[usb-TYPE-c-dat]]
 
 地面端需要：
 - SBC（树莓派 / NanoPi / Radxa）+ ⭐️ RTL8812AU 网卡

@@ -8,6 +8,9 @@
 - [[RTL8812AU-dat]] - [[WIN10-dat]] - [[USB-SDK-dat]] - [[wifi-adapter-dat]]
 
 
+
+- [[RTL8812AU-dat]] - [[VRX-openIPC-dat]] - [[usb-TYPE-c-dat]]
+
 ## driver installation on WIN 10 
 
 
