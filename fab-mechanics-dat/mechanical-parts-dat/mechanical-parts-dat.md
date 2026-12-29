@@ -7,7 +7,7 @@
 
 - [[hook-dat]] - [[Shackle-dat]] - [[Jaw-Swivel-dat]] - [[Swivel-dat]] - [[hook-tow-dat]] - [[Turnbuckle-dat]] - [[lug-lifting-dat]]
 
-- [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[zip-tie-dat]]
+- [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[zip-tie-dat]] - [[velcro-dat]]
 
 - [[clamp-dat]] - [[clamp-hose-dat]]
 
