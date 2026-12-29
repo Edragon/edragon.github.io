@@ -4,7 +4,12 @@
 # pin-dat
 
 
+- [[pogo-pin-dat]] - [[pin-dat]] - [[mechanical-parts-dat]]
 
+
+## D pin 
+
+![](2026-12-30-01-35-33.png)
 
 ## R-clip 
 

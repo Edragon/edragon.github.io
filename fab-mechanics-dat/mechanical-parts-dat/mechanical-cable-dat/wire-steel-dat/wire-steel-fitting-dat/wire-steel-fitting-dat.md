@@ -8,6 +8,13 @@
 
 钢丝绳索铝套钳8字型圆型海钓接头铝卡夹压钳 0.5-2.2mm
 
+
+
+## screw locker 
+
+![](2026-12-30-01-37-13.png)
+
+
 ## fittings 
 
 Steel wire ropes have various fittings (end terminals, hooks, connectors, etc.). Common types are categorized below:

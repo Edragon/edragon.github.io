@@ -17,9 +17,18 @@
 
 
 
+## tube clamp 
+
+- [[tube-dat]] - [[clamp-dat]] - [[clamp-tube-dat]] 
+
+
+
+
 ## quick clamp 
 
 ![](2026-12-04-17-10-42.png)
+
+
 
 
 

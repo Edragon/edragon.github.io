@@ -32,6 +32,13 @@
 
 
 
+## sheetmetal installation 
+
+- [[sheet-metal-dat]] - [[nut-dat]] 
+
+![](2026-12-30-01-44-31.png)
+
+
 ## info
 
 - [[bolt-dat]] - [[nut-dat]] - [[bolt-rounded-off-dat]]

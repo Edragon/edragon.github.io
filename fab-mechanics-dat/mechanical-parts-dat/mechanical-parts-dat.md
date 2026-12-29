@@ -7,11 +7,13 @@
 
 - [[hook-dat]] - [[Shackle-dat]] - [[Jaw-Swivel-dat]] - [[Swivel-dat]] - [[hook-tow-dat]] - [[Turnbuckle-dat]] - [[lug-lifting-dat]]
 
-- [[lock-dat]] - [[clamp-dat]] - [[clip-dat]]
+- [[lock-dat]] - [[clamp-dat]] - [[clip-dat]] - [[zip-tie-dat]]
+
+- [[clamp-dat]] - [[clamp-hose-dat]]
 
 - [[nut-dat]] - [[nut-eye-dat]]
 
-- [[screw-dat]]
+- [[screw-dat]] - [[nail-dat]]
 
 - [[bolt-dat]] - [[bolt-eye-dat]] - [[bolt-swing-dat]]
 
@@ -42,7 +44,7 @@
 
 - [[belt-dat]]
 
-
+- [[wire-steel-dat]]
 
 Common standard mechanical parts are roughly divided into:
 

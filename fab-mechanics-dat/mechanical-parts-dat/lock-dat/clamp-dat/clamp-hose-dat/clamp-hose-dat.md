@@ -16,6 +16,10 @@
 ![](2026-04-02-18-27-49.webp)
 
 
+
+
+
+
 ## types 
 
 弹性卡箍
@@ -35,7 +39,9 @@
 
 - [[clamp]] - [[clamp-hose]] - [[mechanical-parts]]
 
+### rectangular hose clamp 
 
+![](2026-12-30-01-47-58.png)
 
 
 ## specs 
