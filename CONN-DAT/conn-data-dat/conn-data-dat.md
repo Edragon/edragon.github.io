@@ -4,8 +4,15 @@
 # conn-data-dat
 
 
+best 
 
-- [[conn-jst-dat]]
+- [[conn-data-dat]] - [[conn-jst-dat]] - [[JST-1.25-dat]] 
+
+
+
+![](2026-12-29-17-37-47.png)
+
+- [[JST-SH1.0-dat]] 
 
 - [[conn-FPC-dat]] - [[cable-dat]]
 
@@ -17,6 +24,10 @@
 
 
 - [[harting-dat]] - [[har-bus-dat]] - [[conn-data-dat]] - [[conn-dat]]
+
+
+
+
 
 
 ## ref 
