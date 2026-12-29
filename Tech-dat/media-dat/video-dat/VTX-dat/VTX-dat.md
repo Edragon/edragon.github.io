@@ -38,10 +38,23 @@ The Video Transmitter (VTX) is a crucial component of the FPV system, wirelessly
 
 
 
+## wiring 
+
+正确的接线
+
+| VTX（棕熊 007）  焊盘 | 应接到                               |
+| --------------------- | ------------------------------------ |
+| VIN（视频输入）       | 飞控 VOUT（你原来接的位置，改回去）  |
+| SA（SmartAudio）      | 飞控 TX1（UART1 = 2048，现在已配好） |
+| 5V/VCC、GND           | 电源（已接好，LED 亮）               |
+
 
 
 
 ## maker
+
+
+
 
 - [[TX800-dat]]
 

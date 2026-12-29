@@ -32,6 +32,10 @@
 - [[resistor-dat]] - [[internal-resistance-dat]] - [[battery-dat]] 
 
 
+- [[resistor-burden-dat]] - [[resistor-load-dat]]
+
+
+
 ## resistor selection for safety 
 
 - [[resistor-fusible-dat]] - [[resistor-dat]] - resistor safety - [[resistor-snubber-dat]] - [[rc-snubber-dat]]

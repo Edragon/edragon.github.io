@@ -132,16 +132,20 @@ TPS82084/5是经优化的2A/3A降压转换器MicroSiP模块，兼具小型解决
 
 
 
-## design deselection 
+## design selection 
 
+### high HV input 
 
-compact and high HV input 
+- [[OPM1149-dat]]
+
+### compact and high HV input 
 
 integrated [[mosfet-dat]] - [[dcdc-down-dat]] - [[JW5017-dat]] - [[joulwatt-dat]] - [[caddx-ant-dat]]
 
 - [[dcdc-down-dat]] - [[EG-micro-dat]] - [[EG1198-dat]] == 120V 1.5A 
 
-high current 
+
+### high current 
 
 - [[MPS-dat]] - [[MP9447-dat]] == 36V 5A 
 

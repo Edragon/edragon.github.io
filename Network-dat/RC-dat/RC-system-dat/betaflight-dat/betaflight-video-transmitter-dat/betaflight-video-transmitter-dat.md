@@ -6,7 +6,9 @@
 
 - [[betaflight-OSD-dat]] - [[betaflight-video-transmitter-dat]] - [[betaflight-dat]]
 
+- [[FUS-X111-dat]]
 
+- [[VTX-dat]]
 
 
 ## find VTX channel 
@@ -76,6 +78,26 @@ vtxtable
     vtxtable powerlevels 4
     vtxtable powervalues 25 200 500 800
     vtxtable powerlabels 25 200 500 800
+
+
+
+## issue 
+
+Video Transmitter
+
+    Attentlon: Your VTX is not configured or not supported. So you can't modify the VTX values from here. This will only be possible if the flight controller is attached to the VTX using some protocol like Tramp or SmartAudio and is correctly configured in the Ports tab if needed.
+
+
+这条提示不是故障，只是说飞控目前没有一条能控制 VTX 的通道，所以 VTX 页直接不让你改。
+
+提示原因（两种可能，二选一）
+
+
+1. Ports 页里，那个 UART 的 Peripherals 还没选 VTX (TBS SmartAudio)（软串口不行，Betaflight Configurator 的已知限制）
+2. 图传的 SA 焊盘 那根线没接到飞控的 RX 脚，或者飞控没上电池（VTX 要有电才会应答）
+
+
+
 
 
 

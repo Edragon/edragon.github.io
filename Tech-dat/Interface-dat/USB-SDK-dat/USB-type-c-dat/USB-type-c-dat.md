@@ -4,9 +4,9 @@
 
 
 
-- [[CONN-USB-type-c-dat]] - [[USB-type-C-dat]] 
+- [[CONN-USB-type-c-dat]] - [[USB-type-C-dat]] - [[USB-OTG-dat]] 
 
-- [[CONN-USB-A-dat]] - [[CONN-USB-type-C-dat]] - [[USB-OTG-dat]] - [[USB-type-c-dat]]
+- [[CONN-USB-A-dat]] 
 
 
 - [[CONN-USB-type-c-dat]] - [[USB-type-c-dat]] - [[cable-USB-type-c-dat]]
@@ -260,6 +260,80 @@ Since manufacturers use different colors, use a Multimeter in "Continuity Mode":
 2. Touch the other probe to the stripped wires until you hear a "Beep."
 3. **Label them immediately** with tape to avoid mixing them up with VCC/GND.
 
+
+
+
+
+## CC and setup mode 
+
+Here's how the USB Type-C mode is set by the resistors on the CC (Configuration Channel) pins. There are only three actors: Rp (pull-up, on the source side), Rd (pull-down, 5.1 kΩ, on the sink side), and Ra (1 kΩ, inside an active cable or e-marker).
+The three terminations
+- Rd = 5.1 kΩ (CC → GND) — placed by a sink / UFP (a device). This is what signals "a device is attached here".
+- Rp (CC → VBUS, inside the source) — placed by a source / DFP. Its value advertises the current capability: 56 kΩ = default USB (500 mA), 22 kΩ = 1.5 A, 10 kΩ = 3.0 A.
+- Ra = 1 kΩ — active cables (e-marker, VCONN), not relevant to your 4-wire setup.
+When a source and a sink meet, the source sees its Rp divided down by the sink's Rd; voltage on CC tells the source: a sink is attached, and how much current is allowed — the source then turns on VBUS.
+Port roles ↔ which resistor
+
+Table
+
+| Port behaviour                           | Terminations on CC                      | What it does                                                        |
+| ---------------------------------------- | --------------------------------------- | ------------------------------------------------------------------- |
+| DFP / source (host, charger, PC)         | Rp only                                 | supplies VBUS, acts as USB host                                     |
+| UFP / sink (device, phone as peripheral) | Rd only                                 | accepts VBUS, acts as USB device                                    |
+| DRP (phone/laptop port)                  | Rp and Rd, alternates (Try.SNK/Try.SRC) | role is negotiated on plug-in: whoever presents Rd becomes the sink |
+| No resistor / open CC                    | neither                                 | nothing happens — no attach, no VBUS, no enumeration                |
+
+
+Cable / adapter special cases (the part that bit your OpenIPC board)
+- Legacy USB-A → Type-C cable: the C plug contains a 56 kΩ Rp to VBUS. The C-port sees a source → becomes a sink → the phone just charges, even if it's a DRP.
+- Type-C OTG adapter (C male → A female) or a "5.1k OTG cable": the plug contains Rd 5.1 kΩ to GND → the phone (DRP) detects a sink → becomes DFP host, turns on 5 V, and enumerates over D+/D−. That's exactly why one of your cables worked and the other didn't: they are 4-wire cables with identical output wires, the only difference is the resistor inside the moulded C plug.
+- Charge-only cable: no D+/D− at all → attach and charging may work, but USB 2 enumeration never happens.
+
+
+Why the phone "jumps to host mode"
+1. Phone's port (DRP) starts as sink-ish, probing CC with its Rp.
+2. Sees Rd on CC → role swap to source/DFP.
+3. VBUS 5 V on, USB host controller starts, pulls down D+/D− (15 kΩ), device's SoC raises D+ (1.5 kΩ) → enumeration.
+4. If it only sees Rp (56 k/22 k/10 k) → stays sink, charges only.
+5. If CC is open → nothing at all.
+
+### UFP mode == OTG mode to phone  
+
+
+- [[RTL8812AU-dat]] - [[VRX-openIPC-dat]] - [[usb-TYPE-c-dat]]
+
+![](2026-12-29-18-59-11.png)
+
+
+
+### only CC1 or CC2 
+
+可以，但只有在 Type-C 插头的一个插入方向下才会被识别。Type-C 是正反可插的：插头里只有一个 CC 触点（对应 A5），插头翻面后，它会接到手机母座另一根 CC 线脚上。如果你只在一个 CC 引脚上接了 5.1k 下拉电阻，就会出现两种情况：插对方向时，手机的那个 CC 脚会看到 Rd，于是切换成 host、打开 5V 并枚举设备；反着插时，手机的两根 CC 脚都看不到 Rd，于是既不供电也不识别，就像什么都没插一样。
+
+所以：
+
+- 能识别吗：能，但成功率是一半，也就是只有两个方向中的一插才行（插错时连电都没有）。使用时要在插头上做个记号，固定住那个方向。
+- 标准做法：CC1 和 CC2 各自接一个 5.1kΩ 到 GND（两个都要接，接同一个 GND 即可），这样正反插都认（StackExchange：只接一个也能用，但只支持一个方向 (https://electronics.stackexchange.com/questions/682476/usb-c-to-usb-a-female)、Infineon Rd 说明 (https://community.infineon.com/t5/Knowledge-Base-Articles/USB-Type-C-connector-Rp-Rd-and-Ra-termination-resistors/ta-p/253544)）。
+- ⚠️ 接法注意：电阻要放在插头的 CC 脚到 GND 之间。你现在的排线只有 GND、D+、D−、5V 四根，以及 CC1 这一根，所以要给 CC2 额外补一根线（可以从插头的 B5 引出到 GND，串 5.1kΩ）；D+、D− 的正反两面也要并起来（插头 A6 与 B6、A7 与 B7 各自短接），否则翻面后数据线也会断开。
+- 也可以省事：直接买现成的 Type-C OTG 转接头，里面一般两个 CC 都带 5.1kΩ，正反都能用。
+
+
+
+
+
+
+
+## build 
+
+build 2 
+
+![](2026-12-29-18-24-31.png)
+
+build 1 
+
+![](2026-12-29-18-23-59.png)
+
+![](2026-12-29-18-24-12.png)
 
 
 

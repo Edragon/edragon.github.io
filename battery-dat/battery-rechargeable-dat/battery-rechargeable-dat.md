@@ -157,6 +157,19 @@ A common question is: "Since we already have Lithium Iron Phosphate (LFP) and Te
 ### Disadvantages
 - **Lower Energy Density**: The energy density of CATL's 1st/2nd generation sodium-ion batteries is around 160 Wh/kg. While this matches some low-end LFP batteries, it is still far behind ternary lithium batteries. Consequently, they are not suitable for high-end EVs requiring long range (e.g., over 700km).
 
+
+
+## build 
+
+
+discharge by [[resistor-load-dat]] first 
+
+![](2026-12-29-18-26-54.png)
+
+![](2026-12-29-18-27-15.png)
+
+![](2026-12-29-18-27-03.png)
+
 ## ref 
 
 - [[battery-dat]]

@@ -44,7 +44,15 @@ These resistors consist of a resistive wire (often Nichrome) wound around a cera
     * Dummy loads for testing power supplies.
 
 
-## demo test 
+## build 
+
+
+build 2 
+
+![](2026-12-29-18-26-24.png)
+
+
+demo test 
 
 - load 0.33R*3 = 1R // output 5V 2.77A // test board [[OPM1192-dat]]
 

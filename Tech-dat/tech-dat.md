@@ -31,9 +31,11 @@
 
 - [[clock-dat]]
 
-- [[conn-dat]] - [[conn-power-dat]] - [[conn-data-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
+- [[conn-dat]] - [[conn-power-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
 
-- [[conn-dat]] - [[conn-jst-dat]] - [[conn-pin-header-dat]] - [[pitch-dat]] - [[conn-power-dat]] - [[conn-battery-dat]] - [[conn-cable-terminal-dat]] - [[conn-data-dat]] - [[conn-BTB-dat]] - [[conn-waterproof-dat]]
+- [[conn-dat]] - [[conn-jst-dat]] - [[conn-pin-header-dat]] - [[pitch-dat]] - [[conn-power-dat]] - [[conn-battery-dat]] - [[conn-cable-terminal-dat]] - [[conn-BTB-dat]] - [[conn-waterproof-dat]]
+
+- [[conn-data-dat]] 
 
 - [[conn-fpc-dat]] - [[conn-fpc-vertical-dat]]
 
@@ -264,7 +266,7 @@
 
 - [[ADC-dat]] - [[DAC-dat]] - [[converter-dat]] - [[LDC-dat]] - [[AD-DAC-dat]]
 
-- [[USB-SDK-dat]] - [[USB-sys-dat]] - [[USB-SDK-type-c-dat]] - [[CONN-USB-type-c-dat]] - [[USB-2.0-dat]] - [[USB-3.0-dat]] - [[USB-HID-dat]]
+- [[USB-SDK-dat]] - [[USB-sys-dat]] - [[USB-type-c-dat]] - [[CONN-USB-type-c-dat]] - [[USB-2.0-dat]] - [[USB-3.0-dat]] - [[USB-HID-dat]]
 
 
 - [[I2S-dat]] - [[speaker-I2S-dat]] - [[sensor-microphone-I2S-dat]] - [[sensor-microphone-dat]] - [[I2S-speaker-microphone-dat]] - [[PDM-dat]] - [[speaker-dat]]
