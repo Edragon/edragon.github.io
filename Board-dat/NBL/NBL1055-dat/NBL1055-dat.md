@@ -6,7 +6,7 @@
 - [[qualcomm-dat]]
 
 
-- [[audio-output-dat]]
+- [[audio-output-dat]] - [[headphone-dat]]
 
 ## Info
 
@@ -28,6 +28,9 @@ version v2
 ![](2026-12-30-19-51-59.png)
 
 ![](2026-12-30-19-52-21.png)
+
+
+wiring see at - [[audio-output-dat]]
 
 
 

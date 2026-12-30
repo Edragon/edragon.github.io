@@ -11,6 +11,9 @@
 
 - [[audio-output-dat]] - [[audio-dat]] - [[audio-differential-dat]] - [[audio-single-end-dat]] - [[differential-to-single-end-dat]]
 
+- [[audio-output-dat]] - [[headphone-dat]]
+
+
 
 ## board 
 
