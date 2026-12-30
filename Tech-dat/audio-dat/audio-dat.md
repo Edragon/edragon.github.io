@@ -5,6 +5,9 @@
 
 - [[codec-audio-dat]] - [[codec-dat]] - [[audio-dat]]
 
+
+- [[audio-dat]] - [[audio-output-dat]]
+
 ## info 
 
 3. "Audio in at line level, not mic"

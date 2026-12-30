@@ -1,6 +1,9 @@
 
 # NBL1115-dat
 
+
+- [[NBL1111-dat]] - [[NBL1115-dat]]
+
 - Core board [[NBL1111-dat]] with [[PAM-dat]] amplifier [[PAM8908-dat]]
 - board dimension 2.9x2.9 CM
 
@@ -35,6 +38,13 @@ https://www.electrodragon.com/product/bluetooth-audio-breakout-board-w-amp-car-r
 ## Wiring 
 
 - Please see on this page [[audio-output-dat]]
+
+
+
+## tech 
+
+- [[audio-dat]] - [[audio-output-dat]]
+
 
 ## ref 
 

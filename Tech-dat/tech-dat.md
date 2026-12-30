@@ -271,6 +271,8 @@
 
 - [[I2S-dat]] - [[speaker-I2S-dat]] - [[sensor-microphone-I2S-dat]] - [[sensor-microphone-dat]] - [[I2S-speaker-microphone-dat]] - [[PDM-dat]] - [[speaker-dat]]
 
+- [[headphone-dat]] - [[sensor-microphone-dat]]
+
 - [[filter-dat]] - [[filter-EMI-dat]]
 
 
