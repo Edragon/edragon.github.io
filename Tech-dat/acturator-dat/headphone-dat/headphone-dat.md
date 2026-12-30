@@ -3,6 +3,15 @@
 
 # headphone-dat
 
+
+
+
+- [[headphone-dat]] - [[ti-audio-dat]] - [[audio-output-dat]] - [[audio-dat]] - [[TPA6132-dat]]
+
+
+
+
+
 - [[headphone-dat]] - [[sensor-microphone-dat]]
 
 

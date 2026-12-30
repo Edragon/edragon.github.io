@@ -2,9 +2,24 @@
 ## audio-output-dat
 
 
-- [[PPB1077-dat]] - [[audio-output-dat]] - [[audio-dat]]
+- [[audio-output-dat]] - [[audio-dat]]
 
 - [[signal-differential-dat]] - [[signal-dat]]
+
+
+
+
+
+
+## board 
+
+- [[AMP1009-dat]]
+
+- [[PPB1077-dat]] 
+
+
+
+## info 
 
 
 

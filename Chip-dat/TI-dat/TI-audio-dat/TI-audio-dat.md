@@ -17,7 +17,7 @@ TPA6205A1 1.25-W Mono Fully Differential Audio Power Amplifier With 1.8-V Input 
 - [[TI-AMP-dat]] - [[TI-audio-dat]]
 
 
-
+- [[TPA6132-dat]] - [[TI-dat]] - [[TI-audio-dat]]
 
 
 - [[TPA3116-dat]]
