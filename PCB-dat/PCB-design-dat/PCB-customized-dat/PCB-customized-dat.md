@@ -4,7 +4,12 @@
 
 - [[PCB-customized-dat]] - [[PCB-design-dat]] - [[PCB-dat]]
 
-consider following options 
+
+## lead time 
+
+- starting from 2 weeks to slow down production and make sure all things going good 
+
+## consider following options 
 
 - add your own logo / watermark / artwork ? 
 - PCB color ?

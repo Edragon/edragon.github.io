@@ -25,6 +25,28 @@ H.265AI - [[H.265-dat]] - [[H.265-AI-dat]] - [[sensor-camera-dat]]
 
 - [[xiongmai-dat]] - [[IVG-G2S-dat]] - [[IVG-G4H-dat]]
 
+- [[sensor-camera-dat]] - [[sensor-camera-SOC-dat]] - [[sensor-camera-sensor-dat]]
+
+- [[xiongmai]]
+
+- [[SC8239-dat]] - [[smartsens-dat]]
+
+- [[NT98566-dat]] - [[novatek-dat]] - [[DSP-dat]]
+
+
+
+| model            | soc                | sensor          |
+| ---------------- | ------------------ | --------------- |
+| [[IVG-N8F-dat]]  | [[NT98566-dat]]    | [[SC8239-dat]]  |
+| [[MC-800S-dat]]  | [[SSC338Q-dat]]    | [[IMX415-dat]]  |
+| [[IVG-G5SF-dat]] | [[GK7205V500-dat]] | [[SC500AI-dat]] |
+| [[IVG-G4SF-dat]] | [[GK7205V500-dat]] | [[SC401AI-dat]] |
+| [[IVG-G4H-dat]]  | [[GK7205V210-dat]] | [[SC5239S-dat]] |
+| [[IVG-G2S-dat]]  | [[hi3516-dat]]     | [[IMX307-dat]]  |
+| [[IVG-G3H-dat]]  | [[GK7201-dat]]     |                 |
+
+
+
 
 ## SDK 
 
