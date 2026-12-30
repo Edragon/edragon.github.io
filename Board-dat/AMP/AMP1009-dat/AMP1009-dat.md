@@ -17,6 +17,13 @@
 - [[TPA6132-dat]] - [[TI-dat]] - [[TI-audio-dat]]
 
 
+gain control == [[TPA6132-dat]] - 7.4.1 Gain Control == 0 db
+
+dimension 
+
+![](2026-12-30-19-24-11.png)
+
+
 
 ## Applications, category, tags, etc. 
 
