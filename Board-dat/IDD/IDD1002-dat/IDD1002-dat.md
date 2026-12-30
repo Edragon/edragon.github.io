@@ -6,6 +6,8 @@
 ## Board Layout 
 ![](2024-04-08-16-54-17.png)
 
+
+
 ## CC Current calculation 
 
 | output       | R1   | R2   | R3    | R4  | output current |
@@ -13,6 +15,9 @@
 | 0.142241 ohm | 0.5R | 0.5R | 0.33R | nc  | 700 mA         |
 
 - [[resistor-dat]]
+
+you must add, remove or replace these 0805 resistors by yourself to modify the current 
+
 
 
 ## Breakout board support up to
