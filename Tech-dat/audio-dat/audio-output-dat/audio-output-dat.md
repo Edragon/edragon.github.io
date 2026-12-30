@@ -2,13 +2,14 @@
 ## audio-output-dat
 
 
-- [[audio-output-dat]] - [[audio-dat]]
+- [[audio-output-dat]] - [[audio-dat]] 
 
 - [[signal-differential-dat]] - [[signal-dat]]
 
+- [[bt-audio-dat]]
 
 
-
+- [[audio-output-dat]] - [[audio-dat]] - [[audio-differential-dat]] - [[audio-single-end-dat]] - [[differential-to-single-end-dat]]
 
 
 ## board 
@@ -17,20 +18,52 @@
 
 - [[PPB1077-dat]] 
 
+- [[NBL1050-dat]] - [[NBL1051-dat]] - [[NBL1054-dat]] - [[NBL1055-dat]]
 
 
-## info 
+## wiring 
+
+- [[audio-differential-dat]] - [[audio-single-end-dat]]
+
+
+### NBL1050
+
+- [[NBL1050-dat]] - [[NBL1051-dat]] - [[NBL1054-dat]] - [[NBL1055-dat]]
+
+耳机/耳麦改装蓝牙连线图：
+
+![](2026-12-30-19-55-46.png)
+
+差分转单端输出连线图：
+
+![](2026-12-30-19-56-12.png)
+
+运放版差分转平衡参考原理图： == [[audio-differential-dat]] to [[audio-single-end-dat]]
+
+![](2026-12-30-19-56-35.png)
+
+
+[[differential-to-single-end-dat]]
 
 
 
+### NBL1037 
 
-### Single End Output 
+- [[NBL1037-dat]]
+
+#### Single End Output 
 
 ![](2025-01-20-18-14-13.webp)
 
-### Single End Output with / power isolation 
+#### Single End Output with / power isolation 
 
 ![](2025-01-20-18-15-57.webp)
+
+
+
+
+
+## info 
 
 
 ## Differential Output vs Single-Ended Output
