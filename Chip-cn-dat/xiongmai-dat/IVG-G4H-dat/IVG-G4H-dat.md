@@ -171,6 +171,12 @@ pin V2
 
 ![](2026-11-26-16-29-52.webp)
 
+J1 8P utility cable: 
+
+== x/STA/TX+/TX-/RX+/RX-/GND/12V 
+
+![](2026-12-30-20-58-19.png)
+
 ![](2026-11-26-16-30-02.webp)
 
 pin V1 
@@ -180,7 +186,7 @@ pin V1
 ![](2026-11-25-20-38-37.webp)
 
 
-- [[cable-ethernet-dat]]
+- [[cable-ethernet-dat]] == TX+/TX-/RX+/RX-
 
 J1 main conn : 
 

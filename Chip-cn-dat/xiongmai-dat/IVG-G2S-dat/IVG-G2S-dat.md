@@ -71,6 +71,10 @@ BFBAD - [[bfsemi-dat]] - [[dcdc-dat]]
 
 ## interface 
 
+
+
+![](2026-12-30-20-56-39.png)
+
 J1
 1. DC12V (5V-13.6V) 电源
 2. Gnd信号地

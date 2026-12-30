@@ -22,6 +22,13 @@
 
 
 
+## basic wiring and target 
+
+- [[cable-ethernet-dat]] == TX+/TX-/RX+/RX-
+
+- [[xiongmai-dat]] - [[IVG-G2S-dat]] - [[IVG-G4H-dat]]
+
+
 
 ## build 
 
