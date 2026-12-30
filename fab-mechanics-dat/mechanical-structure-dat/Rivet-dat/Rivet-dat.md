@@ -7,6 +7,13 @@
 
 - [[mechanical-structure-dat]]
 
+
+
+## apps 
+
+- [[rivet-dat]] - [[lockpicking-dat]] 
+
+
 ## Connecting Round Tubes Perpendicularly Using Rivets
 
 **Yes, it is absolutely possible!** However, because round tubes have curved surfaces, trying to rivet them directly face-to-face will result in an unstable joint that wobbles, and the rivets will easily loosen over time. 

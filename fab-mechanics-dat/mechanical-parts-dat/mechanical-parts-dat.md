@@ -13,7 +13,7 @@
 
 - [[nut-dat]] - [[nut-eye-dat]]
 
-- [[screw-dat]] - [[nail-dat]]
+- [[screw-dat]] - [[screw-self-tapping-dat]] - [[nail-dat]]
 
 - [[bolt-dat]] - [[bolt-eye-dat]] - [[bolt-swing-dat]]
 

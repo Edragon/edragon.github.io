@@ -1,6 +1,9 @@
 
 # screw-Self-tapping-dat
 
+
+- [[screw-dat]] - [[screw-self-tapping-dat]] - [[nail-dat]]
+
 - easy for two layer assembly 
 
 - works for [[plastic-dat]] [[wood-dat]]
@@ -16,6 +19,11 @@ Thread pitch: 螺距。
 Course thread: 粗牙螺纹（塑料件常用）。
 
 
+
+
+## through-hole to self-tapping 
+
+![](2026-12-30-17-56-20.png)
 
 
 ## screw into 3d printed parts 
