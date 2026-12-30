@@ -20,7 +20,6 @@
 
 - [[mosfet-dat]] [[mos-n-dat]] - [[pump-dat]] - [[triac-dat]] - [[mosfet-array-dat]] - [[mos-p-dat]] - [[mosfet-drive-dat]]
 
-- [[interface-dat]] - [[rs232-dat]] - [[I2C-dat]] - [[PCIE-dat]] - [[usb-sniffer-dat]] - [[differential-line-receiver-dat]] - [[RS485-dat]] - [[RS422-dat]] - [[HUB75-dat]]
 
 
 - [[robot-dat]] - [[robotic-dat]]
@@ -31,7 +30,6 @@
 
 - [[clock-dat]]
 
-- [[conn-dat]] - [[conn-power-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
 
 - [[conn-dat]] - [[conn-jst-dat]] - [[conn-pin-header-dat]] - [[pitch-dat]] - [[conn-power-dat]] - [[conn-battery-dat]] - [[conn-cable-terminal-dat]] - [[conn-BTB-dat]] - [[conn-waterproof-dat]]
 
@@ -40,6 +38,13 @@
 - [[conn-fpc-dat]] - [[conn-fpc-vertical-dat]]
 
 - [[cable-dat]] - [[cable-to-cable-dat]] - [[cable-power-dat]] - [[cable-battery-dat]] - [[cable-data-dat]]
+
+
+
+## BOM 
+
+- [[conn-dat]] - [[conn-power-dat]] - [[CONN-USB-dat]] - [[USB-SDK-dat]] - [[CONN-USB-HDK-dat]]
+
 
 
 
@@ -140,8 +145,6 @@
 - [[RFID-dat]] - [[NFC-dat]]
 
 - [[ethernet-dat]] - [[cable-ethernet-dat]] - [[cable-ethernet-waterproof-dat]]
-
-- [[USB-SDK-dat]] - [[USB-type-C-dat]] - [[USB-PD-dat]] - [[USB-3.0-dat]] - [[USB-hub-dat]] - [[USB-OTG-dat]]
 
 - [[bluetooth-dat]] - [[ble-dat]] - [[bt-audio-dat]]
 
@@ -266,7 +269,7 @@
 
 - [[ADC-dat]] - [[DAC-dat]] - [[converter-dat]] - [[LDC-dat]] - [[AD-DAC-dat]]
 
-- [[USB-SDK-dat]] - [[USB-sys-dat]] - [[USB-type-c-dat]] - [[CONN-USB-type-c-dat]] - [[USB-2.0-dat]] - [[USB-3.0-dat]] - [[USB-HID-dat]]
+- [[USB-SDK-dat]] - [[USB-sys-dat]] - [[USB-2.0-dat]] - [[USB-3.0-dat]] - [[USB-HID-dat]]
 
 
 - [[I2S-dat]] - [[speaker-I2S-dat]] - [[sensor-microphone-I2S-dat]] - [[sensor-microphone-dat]] - [[I2S-speaker-microphone-dat]] - [[PDM-dat]] - [[speaker-dat]]
@@ -275,11 +278,18 @@
 
 - [[filter-dat]] - [[filter-EMI-dat]]
 
-
-
 - [[transmitter-current-dat]]
 
 - [[industrial-dat]] - [[RTU-dat]] - [[MODBUS-dat]] - [[ADC-dat]]
+
+
+- [[USB-SDK-dat]] - [[USB-PD-dat]] - [[USB-3.0-dat]] - [[USB-hub-dat]] - [[USB-OTG-dat]]
+
+- [[USB-type-c-dat]] - [[CONN-USB-type-c-dat]] 
+
+- [[interface-dat]] - [[rs232-dat]] - [[I2C-dat]] - [[PCIE-dat]] - [[usb-sniffer-dat]] - [[differential-line-receiver-dat]] - [[RS485-dat]] - [[RS422-dat]] - [[HUB75-dat]]
+
+
 
 ## media 
 

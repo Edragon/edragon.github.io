@@ -25,6 +25,73 @@
 
 
 
+## debug board 
+
+![](2026-12-30-18-01-50.png)
+
+
+## pin definitions 
+
+### completed pins == 26 
+
+A standard full-featured USB Type-C connector has **24 electrical signal pins** (arranged symmetrically in two rows: `A1–A12` and `B1–B12`).
+
+When a datasheet, footprint, or supplier listing (such as on LCSC/JLC) refers to a **"26-pin" USB Type-C connector**, the **extra 2 pins are the mechanical metallic shielding/mounting shell tabs (SHIELD / GND)** rather than additional USB protocol signals.
+
+---
+
+#### 1. Full 24-Pin Electrical Definition (Receptacle)
+
+| Pin | Signal | Function | Pin | Signal | Function |
+| --- | --- | --- | --- | --- | --- |
+| **A1** | **GND** | Ground return | **B12** | **GND** | Ground return |
+| **A2** | **SSTXp1** (`TX1+`) | SuperSpeed TX Pair 1 (+) | **B11** | **SSRXp1** (`RX1+`) | SuperSpeed RX Pair 1 (+) |
+| **A3** | **SSTXn1** (`TX1-`) | SuperSpeed TX Pair 1 (-) | **B10** | **SSRXn1** (`RX1-`) | SuperSpeed RX Pair 1 (-) |
+| **A4** | **VBUS** | Bus Power (5V–48V PD) | **B9** | **VBUS** | Bus Power (5V–48V PD) |
+| **A5** | **CC1** | Configuration Channel 1 | **B8** | **SBU2** | Sideband Use 2 (DP AUX / Audio) |
+| **A6** | **Dp1** (`D+`) | USB 2.0 Differential (+) | **B7** | **Dn2** (`D-`) | USB 2.0 Differential (-) |
+| **A7** | **Dn1** (`D-`) | USB 2.0 Differential (-) | **B6** | **Dp2** (`D+`) | USB 2.0 Differential (+) |
+| **A8** | **SBU1** | Sideband Use 1 (DP AUX / Audio) | **B5** | **CC2** | Configuration Channel 2 (`VCONN` on plug) |
+| **A9** | **VBUS** | Bus Power (5V–48V PD) | **B4** | **VBUS** | Bus Power (5V–48V PD) |
+| **A10** | **SSRXn2** (`RX2-`) | SuperSpeed RX Pair 2 (-) | **B3** | **SSTXn2** (`TX2-`) | SuperSpeed TX Pair 2 (-) |
+| **A11** | **SSRXp2** (`RX2+`) | SuperSpeed RX Pair 2 (+) | **B2** | **SSTXp2** (`TX2+`) | SuperSpeed TX Pair 2 (+) |
+| **A12** | **GND** | Ground return | **B1** | **GND** | Ground return |
+
+---
+
+#### 2. What Are the Extra 2 Pins (25 & 26)?
+
+* **Pins 25 & 26 (or `S1`/`S2`, `MH1`/`MH2`, `SHIELD`)**: Metallic shell ground/mounting legs. In footprints with 4 shell mounting tabs, two opposite pairs are often tied together or numbered as pins 25 and 26 in the schematic symbol so you can connect the connector housing to chassis ground / PCB `GND` (often via an RC isolation network or directly to `GND` depending on EMI design).
+
+---
+
+#### 3. Key PCB Design Notes
+
+* **Rotational Symmetry**: The rows are inverted (`A1` sits directly opposite `B12`), allowing reversible plug insertion.
+* **CC1 & CC2 (`A5`, `B5`)**: Never tie `CC1` and `CC2` together. For a **Sink (UFP)** device, place an independent **5.1 kΩ pull-down resistor (`Rd`)** from each CC pin to `GND` so e-marked cables work properly.
+* **USB 2.0 (`D+`/`D-`)**: On a receptacle, short `A6` to `B6` (`D+`) and `A7` to `B7` (`D-`) with minimal stub length so USB 2.0 works in both orientations.
+* **SuperSpeed (`TX`/`RX`) & `SBU`**: Keep differential pairs impedance-controlled (85 Ω–90 Ω differential); if your design is USB 2.0 only, leave `TX1/2`, `RX1/2`, and `SBU1/2` unconnected (`NC`).
+
+
+### common 16 pins == 8 + 8 
+
+- A1 GND
+- A4 VBUS
+- A5 CC1
+- A6 DP1
+- A7 DN1
+- A8 SBU1
+- A9 VBUS
+- A12 GND
+
+- B12 GND
+- B9 VBUS
+- B8 SBU2
+- B7 DN2
+- B6 DP2
+- B5 CC2
+- B4 VBUS
+- B1 GND
 
 
 ## common connectors 
