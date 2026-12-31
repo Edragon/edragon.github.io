@@ -29,6 +29,17 @@
 
 - [[Haixin-Weishi-dat]] - [[Ruision-dat]] - [[xiongmai-dat]] - [[camera-IP-dat]]
 
+HSELL
+
+Anjoy Vision
+
+SMTSEC
+
+Huishi
+
+zenotech
+
+
 
 ## chip 
 
