@@ -14,16 +14,6 @@
 - [[realtek-dat]] - [[ralink-dat]] - [[wifi-adapter-dat]]
 
 
-- [[RTL8187-dat]]
-
-
-- [[realtek-dat]] - [[RTL8188-dat]]
-
-- [[RTL8814-dat]] - [[RTL8814AU-dat]] - [[realtek-dat]] 
-
-
-- [[RTL8852-dat]] 无线网卡 双频5G 内置千兆 以太网 蓝牙5.2 RTL8188EE M.2 PCIe接口WIFI模块
-
 
 
 
@@ -32,7 +22,27 @@
 - [[Wifi-SDIO-dat]] - [[wifi-adapter-dat]] - [[openIPC-chip-dat]] - [[realtek-dat]] - [[ralink-dat]]
 
 
+
+
+
+
 ## chip info 
+
+
+- [[RTL8189-dat]]
+
+- [[RTL8187-dat]]
+
+
+- [[realtek-dat]] - [[RTL8188-dat]] 
+
+- [[RTL8814-dat]] - [[RTL8814AU-dat]] - [[realtek-dat]] 
+
+
+- [[RTL8852-dat]] 无线网卡 双频5G 内置千兆 以太网 蓝牙5.2 RTL8188EE M.2 PCIe接口WIFI模块
+
+
+
 
 
 ### RTL8522/8822 
@@ -47,19 +57,6 @@ RTL8522 / RTL8822 系列 (如 RTL8822CS / RTL8822BU)
 特点：性能强劲，5GHz 频段在 FPV 图传和高速数据传输中表现优异，带宽大、延迟低。
 
 缺点：功耗和发热量相对较大，对硬件供电和散热设计有一定要求。
-
-### RTL8189 
-
-RTL8189 (如 RTL8189FTV / RTL8189ES)
-频段：仅支持单频 2.4 GHz (802.11b/g/n)。
-
-接口类型：通常为 SDIO 或 USB。
-
-速率：单天线（1x1 MIMO），最高物理速率通常在 150 Mbps。
-
-特点：属于非常经典、低成本的物联网 Wi-Fi 芯片。功耗低、驱动在 Linux 内核中极其成熟。
-
-缺点：带宽较低，2.4G 频段在现代城市或复杂无线环境下抗干扰能力极差，容易丢包，无法满足高质量的数字图传需求。
 
 
 ### RTL8733 
@@ -78,11 +75,7 @@ RTL8733BU：采用 USB 2.0 接口，常被做成外置 USB 无线网卡或模块
 
 
 
-
-## chips 
-
-
-- [[RTL8812-dat]] - [[RTL8812AU-dat]] - [[realtek-dat]] - [[RTL8812EU-dat]]
+- [[RTL8812-dat]] - [[RTL8812AU-dat]] - [[realtek-dat]] - [[RTL8812EU-dat]] - [[RTL8812EU2-dat]]
 
 
 - [[RTL9210-dat]] - [[disk-driver-dat]]

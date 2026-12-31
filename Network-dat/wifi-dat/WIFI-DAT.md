@@ -33,6 +33,8 @@
 
 ## tech 
 
+- [[wifi-sdio-dat]] - [[wifi-dat]] - [[wifi-module-dat]]
+
 
 - [[amplifier-dat]] - [[amplifier-5ghz-dat]] - [[wifi-dat]]
 

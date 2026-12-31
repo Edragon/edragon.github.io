@@ -1,6 +1,26 @@
 
 # RTL8189-dat
 
+
+
+
+### RTL8189 
+
+RTL8189 (如 RTL8189FTV / RTL8189ES)
+频段：仅支持单频 2.4 GHz (802.11b/g/n)。
+
+接口类型：通常为 SDIO 或 USB。
+
+速率：单天线（1x1 MIMO），最高物理速率通常在 150 Mbps。
+
+特点：属于非常经典、低成本的物联网 Wi-Fi 芯片。功耗低、驱动在 Linux 内核中极其成熟。
+
+缺点：带宽较低，2.4G 频段在现代城市或复杂无线环境下抗干扰能力极差，容易丢包，无法满足高质量的数字图传需求。
+
+
+
+
+
 RTL8189ES
 
 Single-Chip IEEE 802.11b/g/n 1T1R WLAN Controller with SDIO Interface
