@@ -8,6 +8,7 @@
 
 - [[VTX-openIPC-SDK-wfb-dat]] - [[VTX-openIPC-SDK-majestic-dat]] - [[VTX-openIPC-SDK-dat]]
 
+- [[VRX-openIPC-dat]]
 
 - [[OSD-MSP-dat]] - [[mavlink-dat]] - [[openIPC-dat]] - [[wifi-WFB-NG-dat]]
 
@@ -36,6 +37,12 @@ To escape to local shell, press 'Ctrl+Alt+]'.
                 888
                 888
                 888                            local+build, 2025-01-05
+
+
+
+## features 
+
+- [[RTSP-dat]]
 
 
 
@@ -291,7 +298,13 @@ To pair your newly flashed SSC338 air unit with your ground station controller:
 ## troubleshooting 
 
 
+- [[RTSP-dat]]
+
+
+### msposd
+
 - [[OSD-MSP-dat]] 
+
 
 - Q: I see a static map of all characters on the screen but no realtime OSD.
 - A: There are no data being received by the cam.
@@ -300,6 +313,45 @@ To pair your newly flashed SSC338 air unit with your ground station controller:
 
     chmod -x /usr/bin/msposd
 
+
+### RTSP 
+
+sed -i '/^rtsp:/,/^nightMode:/ s/enabled: true/enabled: false/' /etc/majestic.yaml && /etc/init.d/S95majestic restart && sleep 3 && netstat -lntp | grep -E ':554|:80'
+
+该命令的作用是：先只把 rtsp: 到 nightMode: 之间的 enabled: true 改为 enabled: false，然后重启 majestic；3 秒后查看端口监听状态。成功时，输出只剩 :80 majestic，不再有 :554。
+
+需要确认时，可以执行：
+
+grep -n -A2 '^rtsp:' /etc/majestic.yaml        # 应为 enabled: false
+
+
+### screen rotation (better rotate camera physically)
+
+画面是竖的，说明 sensor 装的方向或被旋转了 90°；用 image.rotate 修正：
+
+sed -i '/^image:/,/^video0:/ s/rotate: .*/rotate: 90/' /etc/majestic.yaml
+grep -n -A6 '^image:' /etc/majestic.yaml     # 确认 rotate: 90
+/etc/init.d/S95majestic restart
+
+如果转了 90° 后方向反了（上下倒），就把 rotate 改成 270；另外两个值是 0 和 180：
+
+sed -i '/^image:/,/^video0:/ s/rotate: .*/rotate: 270/' /etc/majestic.yaml && /etc/init.d/S95majestic restart
+
+有两点要留意：
+
+- 旋转会让输出尺寸互换（1280×720 → 720×1280），所以转完如果看到画面变成窄竖框，就把 video0.size 改回 1280x720（majestic 会按需缩放/裁切），或者干脆把摄像头模块物理旋转 90° 装在支架里，这样最省 CPU、也不用动软件
+- 顺便可以检查它是不是被镜像了：image.mirror、image.flip（想要左右镜像就改 mirror）
+
+改完用 curl -s http://127.0.0.1/api/v1/config.json | grep -o '"image"[^}]*}' 回读确认生效。
+
+
+### turn back 
+
+sed -i '/^image:/,/^video0:/ s/rotate: .*/rotate: 0/' /etc/majestic.yaml
+sed -i '/^video0:/,/^video1:/ s/size: .*/size: 1280x720/' /etc/majestic.yaml
+grep -nE 'rotate|size' /etc/majestic.yaml
+/etc/init.d/S95majestic restart
+curl -s http://127.0.0.1/api/v1/config.json | grep -o '"video0"[^}]*}'
 
 
 

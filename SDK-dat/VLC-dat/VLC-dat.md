@@ -24,9 +24,9 @@ ctrl+M open messages
 
 最可能的原因是：majestic 的 RTSP 需要认证，而你没有传用户名和密码（DESCRIBE 返回 401，VLC 就连不上）。
 
-把账号密码加进 URL
+把账号密码加进 URL - [[VTX-openIPC-SDK-dat]]
 
-rtsp://root:12345@192.168.1.101:554/stream=0
+**rtsp://root:12345@192.168.1.101:554/stream=0**
 
 
 main debug: processing request item: rtsp://192.168.1.101:554/stream=0, node: Playlist, skip: 0
