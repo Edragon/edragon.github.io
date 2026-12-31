@@ -22,6 +22,11 @@ https://github.com/OpenIPC/firmware
 - [[VTX-chip-dat]] - [[VTX-openIPC-dat]]
 
 
+## tech 
+
+- [[wifi-WFB-NG-dat]]
+
+
 
 ## VRX == ground // ground station 
 

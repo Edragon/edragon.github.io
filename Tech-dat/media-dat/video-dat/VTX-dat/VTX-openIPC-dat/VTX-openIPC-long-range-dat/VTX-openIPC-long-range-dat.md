@@ -3,7 +3,7 @@
 
 # VTX-openIPC-long-range-dat
 
-- [[snr-dat]]
+- [[snr-dat]] - [[bandwidth-dat]] - [[radio-dat]] - [[5.8ghz-dat]]
 
 
 ## refEnhance and refPred 抗丢包键

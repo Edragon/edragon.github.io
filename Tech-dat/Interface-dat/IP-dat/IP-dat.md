@@ -6,6 +6,14 @@
 - [[IP-dat]]
 
 
+ip addr show | grep inet          # 看板子真实 IP
+
+ip addr show eth0          # 看现在 192.168.1.101/24
+ip route                   # 有没有 default via
+
+ping 192.168.1.101
+Test-NetConnection 192.168.1.101 -Port 554
+ipconfig
 
 ## command to discover active devices 
 

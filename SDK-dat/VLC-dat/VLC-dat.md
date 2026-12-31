@@ -7,11 +7,18 @@
 
 - [[linux-dat]] - [[log-dat]]
 
+- [[VLC-dat]] - [[RTSP-dat]]
+
+- [[VLC-dat]] - [[RTSP-dat]] - [[IP-dat]] - [[camera-ip-dat]]
+
+
 rtsp://192.168.1.101:554/stream=0
 
 rtsp://192.168.1.101:554/
 
+- [[ffprobe-dat]]
 
+ffprobe -rtsp_transport tcp -i "rtsp://root:***@192.168.1.101:554/stream=0"
 
 ## debug 
 

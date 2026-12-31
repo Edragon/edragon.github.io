@@ -29,6 +29,11 @@
 
 ## tech 
 
+- [[snr-dat]] - [[bandwidth-dat]] - [[radio-dat]] - [[5.8ghz-dat]]
+
+- [[SINR-dat]] - [[SNR-dat]] - [[RSSI-dat]] - [[bandwidth-dat]] - [[channel-dat]] - [[radio-dat]]
+
+
 - [[telemetry-dat]] - [[RC-dat]] - [[radio-dat]]
 
 - [[radio-dat]] - [[radio-FSPL-dat]] - [[radio-breakpoint-Two-path-dat]]

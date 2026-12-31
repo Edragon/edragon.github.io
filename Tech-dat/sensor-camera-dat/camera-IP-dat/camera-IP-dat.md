@@ -19,7 +19,7 @@
 - [[video-streaming-dat]] - [[RTSP-dat]] - [[onVIF-dat]] - [[camera-IP-dat]]
 
 
-- [[IP-dat]]
+- [[VLC-dat]] - [[RTSP-dat]] - [[IP-dat]] - [[camera-ip-dat]]
 
 - [[cable-ethernet-dat]] - [[CONN-RJ45-dat]] - [[camera-IP-dat]] 
 

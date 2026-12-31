@@ -3,7 +3,10 @@
 
 # log-dat
 
-- [[linux-dat]] - [[log-dat]] 
+- [[linux-dat]] - [[log-dat]] - [[dmesg-dat]]
+
+
+
 
 ## /var/log
 

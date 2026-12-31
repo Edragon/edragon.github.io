@@ -25,10 +25,13 @@
 
 ## basic command 
 
+
+- [[linux-dat]] - [[log-dat]] - [[dmesg-dat]] - [[linux-device-dat]] - [[curl-dat]]
+
+
+- [[linux-dat]] - [[iw-dat]]
+
 - [[linux-dat]] - [[linux-device-dat]] - [[dmesg-dat]]
-
-- [[linux-dat]] - [[log-dat]] - [[curl-dat]]
-
 
 - [[DNS-dat]] - [[IP-dat]] - [[network-dat]] - [[MAC-dat]] - [[PHY-dat]] 
 

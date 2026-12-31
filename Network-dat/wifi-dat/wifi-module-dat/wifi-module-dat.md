@@ -17,6 +17,10 @@
 - [[bouffalolab-dat]] - [[W616-dat]] - [[W806-dat]] - [[MCU-dat]] - [[wifi-dat]]
 
 
+## linux confirmation 
+
+- [[linux-device-dat]] - [[wifi-module-dat]] 
+
 
 
 ## app 

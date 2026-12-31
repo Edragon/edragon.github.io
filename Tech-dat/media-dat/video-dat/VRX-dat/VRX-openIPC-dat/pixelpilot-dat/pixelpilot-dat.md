@@ -5,8 +5,33 @@
 
 - [[pixelpilot-dat]] - [[openIPC-dat]]
 
+- [[VTX-openIPC-dat]] - [[VRX-openIPC-dat]] - [[pixelpilot-dat]]
 
 
+
+
+## configuration 
+
+
+PixelPilot 没有 link_id 这一项，说明你不需要设置它；我上一条建议改 7669207 是错的，现在撤回：
+
+原因：PixelPilot 安卓版的源码把 link_id 写死为 **7669206** （WfbngLink.hpp 和 initAgg()），这与 OpenIPC 出厂默认值一致。手机端根本无法修改这个值，所以你把 2 号的 wfb.conf 改成 7669207，结果就是一包都收不到。
+
+你要做的
+
+把 2 号板的 link_id 改回 7669206（channel=161、bandwidth=20、guard_interval=long、fec 8/14、region=BO、driver_txpower_override=45、dis_cca=1 这些设置照旧）
+
+⚠️ 两台发射端不能同时通电：1 号和 2 号共用同一个 link_id，如果同时上电，数据会互相串扰；测试时只给一台通电。
+
+
+
+| PixelPilot 设置                | 取值                                                                                                             |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| Channel                        | 161                                                                                                              |
+| Bandwidth                      | 20（PixelPilot 不支持 10 MHz）                                                                                   |
+| WFB-NG key                     | 保持默认内置（也就是 OpenIPC 官方 gs.key）不动 → 板上要配默认那对 /etc/drone.key（1 号能出画面，就说明是同一对） |
+| Adaptive link                  | 关（板上没装 alink_drone 就别开）                                                                                |
+| VR mode、Video、OSD、Recording | 按你的喜好设置，跟链路无关                                                                                       |
 
 ## screen CN 
 

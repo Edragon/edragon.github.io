@@ -4,7 +4,7 @@
 # VTX-openIPC-SDK-dat
 
 
-- [[VTX-openIPC-SDK-dat]] - [[VTX-openIPC-HDK-dat]] - [[VTX-openIPC-dat]]
+- [[VTX-openIPC-dat]] - [[VTX-openIPC-SDK-dat]] - [[VTX-openIPC-HDK-dat]] - [[VTX-openIPC-build-dat]
 
 - [[VTX-openIPC-SDK-wfb-dat]] - [[VTX-openIPC-SDK-majestic-dat]] - [[VTX-openIPC-SDK-dat]]
 
@@ -14,9 +14,36 @@
 
 - [[openIPC-dat]] - [[VRX-openIPC-dat]] - [[openIPC-config-dat]]
 
-- [[linux-dat]] - [[dmesg-dat]] - [[linux-device-dat]]
 
 - [[camera-ip-dat]] - [[VLC-dat]] - [[SDK-dat]]
+
+
+- [[wifi-module-dat]] 
+
+
+## tech 
+
+- [[linux-dat]] - [[log-dat]] - [[dmesg-dat]] - [[linux-device-dat]] - [[curl-dat]]
+
+
+## checklist 
+
+| #   | 问题                    | 结论                                                                                                                      |
+| --- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1   | ipctool curl error 6    | 板子无 DNS → 用 dmesg \| grep -iE 'imx\|sc[0-9]{3}\|sensor' 离线读                                                        |
+| 2   | sensor 不明             | 1 号 SC3235 · 2 号 IMX307（SoC 都是 Hi3516EV200，不是 EV300）                                                             |
+| 3   | 两板 hostname 同名      | openipc-hi3516ev200 是 SoC 默认名 → 改名 tx1/tx2                                                                          |
+| 4   | wfb.conf                | channel 120（DFS）→161 · region 00→BO · override 40→45/60 · fec 8/12→8/14 · 加 dis_cca=1                                  |
+| 5   | link_id                 | 必须保持 7669206（PixelPilot 源码写死）；两机只能一台一台通电                                                             |
+| 6   | majestic                | bitrate 5120→1600（原为链路容量 138% 过载）· fps 30→20 · logLevel debug→info · rtsp 关                                    |
+| 7   | API 404 / image.jpg 500 | 该构建只有 config.json / config.schema.json；jpeg off 时 500 正常                                                         |
+| 8   | 耗电 12V 1A             | txpower 索引非线性：15→7 dBm（0.5A/6W）· 40→12 dBm · 60→约 20 dBm；排查先抬功率，通了再逐级降                             |
+| 9   | 装了 8812EU 无信号      | 驱动 rtl88x2eu 正常、wlan0 ready；tx_packets 475 pps = 确在注入                                                           |
+| 10  | 怀疑密钥                | 两板 /etc/drone.key md5 一致 → 排除                                                                                       |
+| 11  | RTSP 打不开             | ① 必须带 /stream=0 ② netstat 看 554 是否监听 ③ 不同网段 → connection timed out（可用 ssh -N -L 554:127.0.0.1:554 隧道绕） |
+| 12  | 认证                    | ✅ 最终根因，见上                                                                                                          |
+
+
 
 ## intro 
 
@@ -298,7 +325,25 @@ To pair your newly flashed SSC338 air unit with your ground station controller:
 ## troubleshooting 
 
 
-- [[RTSP-dat]]
+
+
+
+### find out wlan0 and wifi module 
+
+先确认板子认到卡了没（最可能卡在这）
+
+dmesg | grep -i -E 'usb|8812|8821|rtl|wlan' | tail -20    # 插拔模块时看有没有枚举日志
+ls /lib/firmware | grep -i -E 'rtl|8812|8821'              # 固件在不在
+lsmod | grep -i -E '88|rtl'                                 # 驱动在不在
+
+USB 模块还可以 ls /sys/bus/usb/devices 看有没有新设备。RLT8812EU 的驱动是 88x2eu/rtl8812eu 系，跟 8812AU 不同；不少 OpenIPC 固件默认只带 8812au 驱动，8812eu 可能要另装模块或换固件；如果 dmesg 里连 USB 枚举都没有，那是硬件或供电，不是软件。
+
+
+
+有没有 wlan0
+
+    ls /etc/wfb.conf
+    ip link            # 或 iw dev
 
 
 ### msposd
@@ -315,6 +360,8 @@ To pair your newly flashed SSC338 air unit with your ground station controller:
 
 
 ### RTSP 
+
+- [[RTSP-dat]]
 
 sed -i '/^rtsp:/,/^nightMode:/ s/enabled: true/enabled: false/' /etc/majestic.yaml && /etc/init.d/S95majestic restart && sleep 3 && netstat -lntp | grep -E ':554|:80'
 

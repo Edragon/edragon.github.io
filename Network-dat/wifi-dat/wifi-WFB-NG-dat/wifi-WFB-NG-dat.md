@@ -3,7 +3,7 @@
 
 # wifi-WFB-NG-dat
 
-
+- [[linux-dat]] - [[iw-dat]]
 
 是什么：开源远距离数据链路协议，基于原生 WiFi 射频
 
@@ -21,6 +21,21 @@
     （传统方案要挂个树莓派/NanoPi 做编码）
             ↓
     ⭐️ 更轻、更省电、更便宜
+
+
+
+## debug 
+
+电脑端抓空口（如果手边有 Linux + RTL8812AU）：
+
+wfb_rx -K gs.key -c 127.0.0.1 -u 5600 -i 7669206 wlan0
+
+
+发射端到底有没有在发包
+
+cat /sys/class/net/wlan0/statistics/tx_packets; sleep 3; cat /sys/class/net/wlan0/statistics/tx_packets
+
+两次读数差值如果很大（每秒成百上千），说明 wfb_tx 正在注入空口；如果差值为 0 或极小，说明注入没有发生，问题就在板子这边，手机端暂时不用考虑。
 
 
 ## solutions 
