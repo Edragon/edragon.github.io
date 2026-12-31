@@ -33,6 +33,14 @@ root@openipc-hi3516ev200:~# curl -s http://127.0.0.1/api/v1/config.json | grep -
     { "system": { "webPort": 80, "httpsPort": 443, "logLevel": "info", "unsafe": false, "buffer": 1024, "plugins": false, "telemetry": true }, "image": { "mirror": false, "flip": false, "contrast": 50, "hue": 50, "saturation": 50, "luminance": 50, "rotate": "0", "tuning": false }, "video0": { "codec": "h265", "fps": 20, "bitrate": 1600, "rcMode": "cbr", "profile": "main", "enabled": true, "size": "1280x720", "gopSize": "0.5", "gopMode": "normal", "sliceUnits": 0, "minQp": 1, "maxQp": 30, "minIp": 1, "maxIp": 2 }, "video1": { "codec": "h264", "fps": 0, "bitrate": 1024, "rcMode": "vbr", "profile": "main", "size": "1280x720", "enabled": false }, "jpeg": { "enabled": false, "qfactor": 50, "fps": 5, "rtsp": false }, "osd": { "enabled": false, "font": "\/usr\/share\/fonts\/truetype\/UbuntuMono-Regular.ttf", "template": "%d.%m.%Y %H:%M:%S", "posX": 16, "posY": 16 }, "audio": { "enabled": false, "volume": 50, "srate": "8000", "codec": "pcm", "outputEnabled": false, "outputVolume": 50, "speakerPinInvert": false, "dual": false }, "rtsp": { "enabled": false, "port": 554 }, "nightMode": { "colorToGray": true, "irCutSingleInvert": false, "lightMonitor": false, "lightSensorInvert": false, "monitorDelay": 0 }, "motionDetect": { "enabled": false, "visualize": false, "debug": false }, "records": { "enabled": false, "path": "\/mnt\/mmcblk0p1\/%F", "split": 20, "maxUsage": 95 }, "outgoing": { "enabled": true, "naluSize": 1200, "server": "udp:\/\/127.0.0.1:5600" }, "watchdog": { "enabled": true, "timeout": 300 }, "hls": { "enabled": false }, "onvif": { "enabled": false }, "ipeye": { "enabled": false }, "netip": { "enabled": false, "snapshots": false, "ignoreSetTime": false }, "isp": { "slowShutter": "disabled", "antiFlicker": "disabled", "lowDelay": true, "blkCnt": 4, "rawMode": "slow", "dis": false, "memMode": "reduction" } }
     root@openipc-hi3516ev200:~# 
 
+项	生效值
+video0	h265 · fps 20 · bitrate 1600 · cbr · 1280×720 · gopSize 0.5 · minQp 1 / maxQp 30
+system	logLevel info ✓ · telemetry true
+rtsp	enabled false ✓
+outgoing	udp://127.0.0.1:5600 ✓
+watchdog	300 ✓
+isp	lowDelay true · antiFlicker disabled · rawMode slow · memMode reduction
+
 
 
 ## webUI 

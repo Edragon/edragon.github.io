@@ -53,5 +53,10 @@ BL-M8812EU2大功率29DB无线wifi模组远距离无人机图传内置PA航拍
 
 ![](2026-12-31-17-49-18.png)
 
+
+## SDK
+
+- [[linux-dat]] - [[linux-device-dat]]
+
 ## ref 
 

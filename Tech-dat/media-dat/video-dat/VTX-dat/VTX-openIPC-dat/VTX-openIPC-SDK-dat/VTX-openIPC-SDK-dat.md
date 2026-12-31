@@ -13,9 +13,9 @@
 
 - [[openIPC-dat]] - [[VRX-openIPC-dat]] - [[openIPC-config-dat]]
 
+- [[linux-dat]] - [[dmesg-dat]] - [[linux-device-dat]]
 
-
-
+- [[camera-ip-dat]] - [[VLC-dat]] - [[SDK-dat]]
 
 ## intro 
 
@@ -36,6 +36,24 @@ To escape to local shell, press 'Ctrl+Alt+]'.
                 888
                 888
                 888                            local+build, 2025-01-05
+
+
+
+## MD5 sum 
+
+root@openipc-hi3516ev200:~# md5sum /etc/drone.key 
+24767056dc165963fe6db7794aee12cd  /etc/drone.key
+
+root@openipc-hi3516ev200:~# md5sum /etc/drone.key
+24767056dc165963fe6db7794aee12cd  /etc/drone.key
+
+
+## power consumptions
+ 
+12V 1.0~1.5A - [[RTL8812EU2-dat]] == `driver_txpower_override=45` in - [[VTX-openIPC-SDK-wfb-dat]]
+
+12V 0.4~0.5A - [[RTL8812EU2-dat]] == `driver_txpower_override=15` in - [[VTX-openIPC-SDK-wfb-dat]]
+
 
 
 

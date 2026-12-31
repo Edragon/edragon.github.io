@@ -25,6 +25,7 @@
 
 ## basic command 
 
+- [[linux-dat]] - [[linux-device-dat]] - [[dmesg-dat]]
 
 - [[linux-dat]] - [[log-dat]] - [[curl-dat]]
 

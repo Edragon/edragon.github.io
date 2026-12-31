@@ -7,7 +7,7 @@
 - [[algorithm-dat]] - [[filter-Kalman-dat]]
 
 
-
+- [[camera-ip-dat]] - [[VLC-dat]] - [[SDK-dat]]
 
 - [[android-dat]] - [[SDK-dat]]
 
