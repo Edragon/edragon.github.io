@@ -26,6 +26,9 @@
 ## basic command 
 
 
+- [[linux-dat]] - [[log-dat]] - [[curl-dat]]
+
+
 - [[DNS-dat]] - [[IP-dat]] - [[network-dat]] - [[MAC-dat]] - [[PHY-dat]] 
 
 

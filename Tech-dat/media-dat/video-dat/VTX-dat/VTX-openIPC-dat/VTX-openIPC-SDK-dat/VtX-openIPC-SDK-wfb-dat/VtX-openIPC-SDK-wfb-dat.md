@@ -7,7 +7,36 @@
 
 
 
+## long distance transmsion 
+
+cp /etc/wfb.conf /etc/wfb.conf.bak.$(date +%F)
+sed -i \
+ -e 's/^channel=.*/channel=161/' \
+ -e 's/^region=.*/region=BO/' \
+ -e 's/^driver_txpower_override=.*/driver_txpower_override=45/' \
+ -e 's/^fec_n=.*/fec_n=14/' \
+ -e 's/^mcs_index=.*/mcs_index=0/' \
+ -e 's/^link_id=.*/link_id=7669207/' \
+ /etc/wfb.conf
+grep -q '^dis_cca=' /etc/wfb.conf || echo 'dis_cca=1' >> /etc/wfb.conf
+grep -nE 'channel|region|override|fec_n|mcs|link_id|dis_cca' /etc/wfb.conf
+
+| 键                      | 2 号现              | 改成         | 为什么                                                                                      |
+| ----------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------- |
+| channel                 | 120                 | 161          | 120 是 DFS 信道（5600 MHz），region=00 时驱动多半不让上；而且必须跟地面站一致（1 号是 161） |
+| region                  | 00                  | BO           | 放开注册域功率限制（1 号也用 BO）                                                           |
+| driver_txpower_override | 40                  | 45           | 原作者说法：最远距离就是 45（再高要散热）                                                   |
+| fec_k/fec_n             | 8/12                | 8/14         | 更多前向纠错冗余（1 号同款）                                                                |
+| dis_cca                 | 缺这一行            | 加 dis_cca=1 | 信道被占时不退避（邻居 WiFi 多时明显）                                                      |
+| link_id                 | 7669206 跟 1 号一样 | 7669207      | ⚠️ 两机同一 link_id，一起上电会互相串流                                                      |
+| mcs_index               | 1                   | 0（拉距）    | 跟 1 号对齐，好做 A/B                                                                       |
+
+
+
+## overview 
+
 输入vi/etc/wfb.conf回车，注意空格
+
 vi /etc/wfb.conf
 
 ![](2026-10-02-17-17-17.webp)
@@ -222,11 +251,11 @@ serial=/dev/ttyAMA0                         # UART wired to the flight controlle
 baud=115200                                 # UART baud rate
 ```
 
-| Key | Meaning |
-| :--- | :--- |
-| `unit` | Tells the service whether this device is the **air unit** (`drone`) or the **ground station** (`gs`). Affects defaults for ports, tunnel addressing and which daemons start. |
-| `serial` | The UART device that talks to the flight controller. **msposd reads telemetry from here.** |
-| `baud` | Baud rate of that UART. 115200 is the standard for MSP DisplayPort. |
+| Key      | Meaning                                                                                                                                                                      |
+| :------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `unit`   | Tells the service whether this device is the **air unit** (`drone`) or the **ground station** (`gs`). Affects defaults for ports, tunnel addressing and which daemons start. |
+| `serial` | The UART device that talks to the flight controller. **msposd reads telemetry from here.**                                                                                   |
+| `baud`   | Baud rate of that UART. 115200 is the standard for MSP DisplayPort.                                                                                                          |
 
 > ⚠️ **Suspicious value**: `/dev/ttyAMA0` is the ARM "legacy" UART name. Most OpenIPC camera boards expose `ttyS0` / `ttyS1` / `ttyS2` instead.
 > Verify what actually exists before wiring a flight controller:
@@ -245,11 +274,11 @@ router=2                                    # 0 = simple mavfwd
                                             # 2 = msposd (MSP DisplayPort OSD)
 ```
 
-| Value | Backend | What it does |
-| ---: | :--- | :--- |
-| **0** | `mavfwd` | Lightweight MAVLink forwarder. Lowest overhead, no OSD. |
+| Value | Backend           | What it does                                                            |
+| ----: | :---------------- | :---------------------------------------------------------------------- |
+| **0** | `mavfwd`          | Lightweight MAVLink forwarder. Lowest overhead, no OSD.                 |
 | **1** | `mavlink-routerd` | Full MAVLink router. Multi-endpoint fan-out (GCS + companion + logger). |
-| **2** | **`msposd`** | MSP DisplayPort OSD. **Draws the OSD overlay onto the video.** |
+| **2** | **`msposd`**      | MSP DisplayPort OSD. **Draws the OSD overlay onto the video.**          |
 
 ##### 🔴 This is the parameter behind the "all icons on screen" problem
 
@@ -277,11 +306,11 @@ guard_interval=long
 
 **`bandwidth=20`** — channel width in MHz.
 
-| Width | Trade-off |
-| ---: | :--- |
+|                Width | Trade-off                                                                 |
+| -------------------: | :------------------------------------------------------------------------ |
 | **20 MHz** ⭐ current | Narrowest — best interference rejection, longest range, lowest throughput |
-| 40 MHz | Compromise |
-| 80 MHz | Highest throughput, shortest range, most fragile |
+|               40 MHz | Compromise                                                                |
+|               80 MHz | Highest throughput, shortest range, most fragile                          |
 
 20 MHz is the correct choice for a long-range boat link.
 
@@ -291,13 +320,13 @@ guard_interval=long
 
 **`mcs_index=1`** — Modulation and Coding Scheme, 0–7. **Higher = more throughput, less range.**
 
-| MCS | Modulation | 20 MHz single-stream rate |
-| ---: | :--- | ---: |
-| 0 | BPSK | 6.5 Mbps |
-| **1** ⭐ current | QPSK | **13 Mbps** |
-| 3 | 16-QAM | 26 Mbps |
-| 5 | 64-QAM | 43.3 Mbps |
-| 7 | 64-QAM | 65 Mbps |
+|             MCS | Modulation | 20 MHz single-stream rate |
+| --------------: | :--------- | ------------------------: |
+|               0 | BPSK       |                  6.5 Mbps |
+| **1** ⭐ current | QPSK       |               **13 Mbps** |
+|               3 | 16-QAM     |                   26 Mbps |
+|               5 | 64-QAM     |                 43.3 Mbps |
+|               7 | 64-QAM     |                   65 Mbps |
 
 MCS 1 is one of the most conservative settings available — optimised for distance, not for image quality headroom.
 
@@ -356,10 +385,10 @@ port_tx=14550
 
 > 🔴 **These two numbers must be crossed with the ground station, not mirrored:**
 
-| | Air unit (this device) | Ground station |
-| :--- | ---: | ---: |
-| Video stream | `stream_tx = 16` | `stream_rx = 16` |
-| Uplink stream | `stream_rx = 144` | `stream_tx = 144` |
+|               | Air unit (this device) |    Ground station |
+| :------------ | ---------------------: | ----------------: |
+| Video stream  |       `stream_tx = 16` |  `stream_rx = 16` |
+| Uplink stream |      `stream_rx = 144` | `stream_tx = 144` |
 
 A mismatch produces either "signal present, no video" or "video present, no RC".
 
@@ -382,12 +411,12 @@ pool_timeout=0
 
 Current setting **1/2 = one parity packet per data packet = 50 % of the link budget spent on redundancy.**
 
-| fec_k | fec_n | Parity overhead | Packet loss a block survives |
-| ---: | ---: | ---: | :--- |
-| **1** | **2** ⭐ current | **50 %** | Any single loss recoverable — extremely robust |
-| 8 | 10 | 20 % | 2 of 10 |
-| 8 | 12 | 33 % | 4 of 12 |
-| 8 | 16 | 50 % | 8 of 16 |
+| fec_k |           fec_n | Parity overhead | Packet loss a block survives                   |
+| ----: | --------------: | --------------: | :--------------------------------------------- |
+| **1** | **2** ⭐ current |        **50 %** | Any single loss recoverable — extremely robust |
+|     8 |              10 |            20 % | 2 of 10                                        |
+|     8 |              12 |            33 % | 4 of 12                                        |
+|     8 |              16 |            50 % | 8 of 16                                        |
 
 **1/2 is an aggressive loss-tolerance profile.** It sacrifices half the throughput for maximum resilience, which is defensible over water where Fresnel zone blockage and multipath are severe.
 
@@ -446,13 +475,13 @@ This pair exists to forward flight-controller MAVLink back to the ground station
 
 Every physical-layer choice here is optimised for **distance at the cost of throughput**:
 
-| Mechanism | Setting | Effect |
-| :--- | :--- | :--- |
-| Channel width | 20 MHz | Best interference rejection, longest reach |
-| MCS | 1 (13 Mbps) | Distance-first modulation |
-| Guard interval | long (800 ns) | Multipath tolerant |
-| STBC + LDPC | both on | Coding gain on weak signals |
-| FEC | **1/2 (50 % parity)** | Maximum packet-loss resilience |
+| Mechanism      | Setting               | Effect                                     |
+| :------------- | :-------------------- | :----------------------------------------- |
+| Channel width  | 20 MHz                | Best interference rejection, longest reach |
+| MCS            | 1 (13 Mbps)           | Distance-first modulation                  |
+| Guard interval | long (800 ns)         | Multipath tolerant                         |
+| STBC + LDPC    | both on               | Coding gain on weak signals                |
+| FEC            | **1/2 (50 % parity)** | Maximum packet-loss resilience             |
 
 **Net cost**: usable video budget ≈ 13 Mbps × 50 % ≈ **6.5 Mbps**.
 
