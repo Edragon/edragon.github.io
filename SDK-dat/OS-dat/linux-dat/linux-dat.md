@@ -10,6 +10,7 @@
 
 
 
+
 ## chip 
 
 
@@ -23,6 +24,10 @@
 
 
 ## basic command 
+
+
+- [[DNS-dat]] - [[IP-dat]] - [[network-dat]] - [[MAC-dat]] - [[PHY-dat]] 
+
 
 root@VM46294:~/srs# `uname -a`
 Linux VM46294 4.19.0-26-amd64 #1 SMP Debian 4.19.304-1 (2024-01-09) x86_64 GNU/Linux

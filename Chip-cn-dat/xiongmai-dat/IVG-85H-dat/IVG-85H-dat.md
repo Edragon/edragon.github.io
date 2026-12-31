@@ -44,4 +44,85 @@ https://openipc.org/board-files/xiongmai-ivg-85hf20py-s-tehno32/IVG-85HF20PY-S-i
 
 
 
+## SDK log ipctool 
+
+- [[ipctool-dat]] - [[VTX-openIPC-SDK-dat]] - [[openIPC-dat]] - [[IVG-85H-dat]]
+
+ipctool info
+
+root@openipc-hi3516ev200:~# ipctool
+
+    The ipctool installed as remote GitHub plugin
+    ---
+    chip:
+    vendor: HiSilicon
+    model: 3516EV200
+    id: 023442077e0038e1a770030a9719b9d42148d01c624f29e3
+    board:
+    vendor: OpenIPC
+    version: 2.5.01.05
+    ethernet:
+    mac: "00:00:23:34:45:66"
+    u-mdio-phyaddr: 1
+    phy-id: 0x20669903
+    d-mdio-phyaddr: 0
+    rom:
+    - type: nor
+    block: 64K
+    partitions:
+        - name: boot
+        size: 0x40000
+        sha1: 2bf13ed4
+        - name: env
+        size: 0x10000
+        sha1: 6bb00ad5
+        contains:
+            - name: uboot-env
+            offset: 0x0
+        - name: kernel
+        size: 0x300000
+        sha1: b76e8649
+        - name: rootfs
+        size: 0xa00000
+        sha1: a7165fb7
+        - name: rootfs_data
+        size: 0x2b0000
+        path: /overlay,jffs2,rw
+    size: 16M
+    address-end: 0x1000000
+    addr-mode: 3-byte
+    ram:
+    total: 64M
+    media: 24M
+    firmware:
+    kernel: "4.9.37 (Sun Jan 5 19:34:43 CST 2025)"
+    toolchain: buildroot-gcc-13.3.0
+    sdk: "Hi3516EV200_MPP_V1.0.1.2 B030 Release (Oct 18 2019, 18:21:00)"
+    sensors:
+    - vendor: Sony
+    model: IMX307
+    control:
+        bus: 0
+        type: i2c
+        addr: 0x34
+    data:
+        type: MIPI
+        input-data-type: DATA_TYPE_RAW_12BIT
+        lane-id:
+        - 0
+        - 1
+        image: 1920x1080
+    clock: 37.125MHz
+    clocks:
+    cpu_pll:
+        freq_mhz: 900
+    ddr:
+        data_rate_mbps: 1200
+    hpm:
+        bin: mid
+
+
+
+
+
 ## ref
