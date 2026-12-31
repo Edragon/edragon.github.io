@@ -16,6 +16,106 @@
 
 
 
+## hardware check 
+
+用下面的命令读取：通过 ssh 连上板子后执行 ipctool，它输出的 Sensor: 那一行就是 sensor 型号。
+
+    ssh root@openipc-hi3516ev200 ipctool
+
+    # 或本地看：cat /etc/majestic.yaml | grep -i -A3 sensor
+
+
+另外，dmesg 和 majestic 日志里也会打印 sensor 探测结果，例如 grep -i sensor /var/log/messages。
+
+从经验上看，Hi3516EV200 板子通常搭载 IMX307 / IMX335 / SC2315 / GC2053 之一；IMX335 这类 sensor 的弱光、WDR 表现更好。你查到后发给我，我会补进 openipc.md §0 的设备表。
+
+
+root@openipc-hi3516ev200:~# dmesg | grep -iE 'imx|sc[0-9]{3}|gc[0-9]{3}|ov[0-9]{4}|sensor|isp' | head -30
+    ==== online_flag=0, cmos_yuv_flag=0, sensor=sc3235, chip=hi3516ev200, board=demo====
+    hi3516ev200_isp: module license 'Proprietary' taints kernel.
+    ISP Mod init!
+    Load sensor_spi.ko OK !
+
+
+## ipctool 
+
+- [[xiongmai-unknown-1-dat]] - [[VTX-openIPC-SDK-dat]]
+
+root@openipc-hi3516ev200:~# ipctool
+
+    The ipctool installed as remote GitHub plugin
+    ---
+    chip:
+    vendor: HiSilicon
+    model: 3516EV200
+    id: 02183b06fe0038c1c170030a846696132520f420706025e3
+    board:
+    vendor: OpenIPC
+    version: 2.5.04.17
+    ethernet:
+    mac: "00:00:23:34:45:66"
+    u-mdio-phyaddr: 1
+    phy-id: 0x20669903
+    d-mdio-phyaddr: 0
+    rom:
+    - type: nor
+    block: 64K
+    partitions:
+        - name: boot
+        size: 0x40000
+        sha1: 2bf13ed4
+        - name: env
+        size: 0x10000
+        sha1: 41795af3
+        contains:
+            - name: uboot-env
+            offset: 0x0
+        - name: kernel
+        size: 0x300000
+        sha1: 70735951
+        - name: rootfs
+        size: 0xa00000
+        sha1: 57b9d88a
+        - name: rootfs_data
+        size: 0x2b0000
+        path: /overlay,jffs2,rw
+    size: 16M
+    address-end: 0x1000000
+    addr-mode: 3-byte
+    ram:
+    total: 64M
+    media: 28M
+    firmware:
+    kernel: "4.9.37 (Thu Apr 17 22:47:47 UTC 2025)"
+    toolchain: buildroot-gcc-13.3.0
+    sdk: "Hi3516EV200_MPP_V1.0.1.2 B030 Release (Oct 18 2019, 18:21:00)"
+    sensors:
+    - vendor: SmartSens
+    model: SC3235
+    control:
+        bus: 0
+        type: i2c
+        addr: 0x60
+    data:
+        type: MIPI
+        input-data-type: DATA_TYPE_RAW_10BIT
+        lane-id:
+        - 0
+        - 1
+        image: 2304x1296
+    clock: 27MHz
+    clocks:
+    cpu_pll:
+        freq_mhz: 900
+    ddr:
+        data_rate_mbps: 1200
+    hpm:
+        bin: high
+
+
+
+
+
 ## wiring 
 
 How to Connect and Use OpenIPC on SSC338 After Flashing

@@ -3,7 +3,7 @@
 
 # IVG-85H-dat
 
-- [[xiongmai-dat]] - [[IVG-G3S-dat]] - [[IVG-85H-dat]]
+- [[xiongmai-dat]] - [[IVG-G3S-dat]] - [[IVG-85H-dat]] - [[IVG-G2S-dat]] 
 
 xiongmai-ivg-85hf20py-s
 

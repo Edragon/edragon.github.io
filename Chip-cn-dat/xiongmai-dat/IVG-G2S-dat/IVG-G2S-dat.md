@@ -37,5 +37,10 @@ https://github.com/OpenIPC/sandbox-fpv/blob/master/notes_start_ivg-g2s.md
 
 
 
+## pin definitions 
+
+![](2026-12-31-16-32-15.png)
+
+
 
 ## ref 
