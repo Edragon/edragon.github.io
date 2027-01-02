@@ -216,6 +216,44 @@ Sonar = 超声波测距传感器支持 —— Betaflight 里的一个"边缘实�
 
 
 
+## values 
+
+diff 
+
+    set osd_vbat_pos = 14720
+    set osd_rssi_pos = 2235
+    set osd_link_quality_pos = 2200
+    set osd_rssi_dbm_pos = 2265
+    set osd_tim_2_pos = 2488
+    set osd_flymode_pos = 2522
+    set osd_throttle_pos = 2368
+    set osd_vtx_channel_pos = 2453
+    set osd_current_pos = 2400
+    set osd_craft_name_pos = 491
+    set osd_display_name_pos = 2510
+    set osd_home_dist_pos = 352
+    set osd_debug_pos = 2113
+    set osd_warnings_pos = 14729
+    set osd_avg_cell_voltage_pos = 14752
+    set osd_disarmed_pos = 2314
+    set osd_flip_arrow_pos = 2498
+    set system_hse_mhz = 8
+    set vtx_band = 3
+    set vtx_channel = 2
+    set vtx_power = 3
+    set vtx_low_power_disarm = ON
+    set vtx_freq = 5685
+    set max7456_spi_bus = 2
+    set dashboard_i2c_bus = 1
+    set gyro_1_bustype = SPI
+    set gyro_1_spibus = 1
+    set gyro_1_sensor_align = CW180
+    set gyro_1_align_yaw = 1800
+    set name = X111 V2
+
+
+
+
 ## ref 
 
 - [[RC-configurator-dat]] - [[betaflight]] - [[RC]]

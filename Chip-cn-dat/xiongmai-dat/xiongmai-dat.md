@@ -39,7 +39,7 @@ H.265AI - [[H.265-dat]] - [[H.265-AI-dat]] - [[sensor-camera-dat]]
 
 - [[xiongmai]]
 
-- [[SC8239-dat]] - [[smartsens-dat]]
+- [[SC8239-dat]] - [[SC5239S-dat]] - [[smartsens-dat]]
 
 - [[NT98566-dat]] - [[novatek-dat]] - [[DSP-dat]]
 
@@ -53,7 +53,7 @@ H.265AI - [[H.265-dat]] - [[H.265-AI-dat]] - [[sensor-camera-dat]]
 | [[IVG-G5SF-dat]]                 | [[GK7205V500-dat]]                  | [[SC500AI-dat]] |
 | [[IVG-G5S-dat]]                  |
 | [[IVG-G4SF-dat]]                 | [[GK7205V500-dat]]                  | [[SC401AI-dat]] |
-| [[IVG-G4H-dat]]                  | [[GK7205V210-dat]]                  | [[SC5239S-dat]] |
+| [[IVG-G4H-dat]]                  | [[GK7205V200-dat]]                  | [[SC5239S-dat]] |
 | [[IVG-G3H-dat]]                  | [[GK7201-dat]]                      | [[MIS2009-dat]] |
 | [[IVG-G3S-dat]]                  | [[GK7205V210-dat]]                  | [[IMX307-dat]]  |
 | [[IVG-G2S-dat]]                  | [[hi3516-dat]]                      | [[IMX307-dat]]  |

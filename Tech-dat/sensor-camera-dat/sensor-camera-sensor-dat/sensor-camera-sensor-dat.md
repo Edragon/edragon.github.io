@@ -21,12 +21,26 @@
 
 
 
+## board 
+
+- [[TPLINK-dat]] - [[xiongmai-dat]] ... [[camera-IP-dat]]
+
+
 
 ## sensor 
 
 
 
-## camera
+## camera sensor
+
+
+- [[SC8239-dat]] - [[SC5239S-dat]] - [[smartsens-dat]]
+
+- [[NT98566-dat]] - [[novatek-dat]] - [[DSP-dat]]
+
+
+
+
 
 - [[OV3660-dat]] - [[OV2640-dat]] - [[OV5640-dat]] - [[OmniVision-dat]] - [[OV9760-dat]]
 
