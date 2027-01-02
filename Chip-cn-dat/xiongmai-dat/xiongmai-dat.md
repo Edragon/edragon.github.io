@@ -22,6 +22,15 @@ H.265AI - [[H.265-dat]] - [[H.265-AI-dat]] - [[sensor-camera-dat]]
 
 - [[camera-IP-dat]] 
 
+
+
+## tech 
+
+- [[onvif-dat]] - [[RTSP-dat]] - [[camera-ip-dat]] - [[xiongmai-dat]] - [[video-streaming]] - [[camera-ip-sdk-dat]]
+
+
+
+
 ## board 
 
 - [[xiongmai-dat]] - [[IVG-G2S-dat]] - [[IVG-G4H-dat]]
@@ -66,10 +75,22 @@ The IVG-G3H is a 3MP (2304×1296) low-illumination IP camera module board from X
 
 
 手机客户端APP：XMEYE监控眼
-修改IP工具https://download.xm030.cn/d/MDAwMDA4Njk=
-VMS电脑客户端：https://download.xm030.cn/d/MDAwMDE2OTA=
 
-obseleted 
+修改IP工具 - 欢迎使用 Devicelanage 2.0.8.1 安装程序 - https://download.xm030.cn/d/MDAwMDA4Njk=
+
+![](2027-01-02-17-08-52.png)
+
+VMS电脑客户端 - General_Win64（2024-04-23）.zip == VMS.exe：https://download.xm030.cn/d/MDAwMDE2OTA=
+
+![](2027-01-02-17-17-19.png)
+
+
+http://192.168.0.6:34567/
+
+
+
+
+### obseleted 
 
 SDK开发包https://docs.jftech.com/docs?menusld=ab0ed73834f54368be3e375075e27fb2&siderid=b2118e97c8574d46bcdbf686a53f416b&lang=zh&directory=true
 电脑客户端CMS软件https://download.xm030.cn/d/MDAwMDA4MTA=

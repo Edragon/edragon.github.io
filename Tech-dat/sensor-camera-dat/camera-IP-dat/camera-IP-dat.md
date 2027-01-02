@@ -9,7 +9,7 @@
 
 - [[sensor-camera-dat]] - [[camera-IP-dat]]
 
-
+- [[camera-IP-SDK-dat]]
 
 
 ## tech 
