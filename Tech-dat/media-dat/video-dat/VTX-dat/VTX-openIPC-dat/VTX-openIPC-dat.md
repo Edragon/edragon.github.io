@@ -9,6 +9,7 @@
 
 - [[VTX-openIPC-dat]] - [[VTX-openIPC-SDK-dat]] - [[VTX-openIPC-HDK-dat]] - [[VTX-openIPC-build-dat]] - [[openIPC-dat]]
 
+- [[VTX-openIPC-dat]] - [[VTX-openIPC-firmware-dat]]
 
 - [[VTX-openIPC-build-dat]] - [[VTX-openIPC-long-range-dat]]
 

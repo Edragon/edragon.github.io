@@ -19,6 +19,12 @@
 - [[VTX-openIPC-dat]] - option 1. == [[IVG-G4H-dat]] ++ [[RTL8812AU-dat]]
 
 
+### openIPC
+
+https://openipc.org/cameras/boards/xiongmai-ivg-g4h
+
+
+- [[VTX-openIPC-dat]] - [[VTX-openIPC-firmware-dat]]
 
 
 ## info 
