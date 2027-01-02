@@ -26,6 +26,8 @@
 - [[linux-dat]] - [[log-dat]] - [[dmesg-dat]] - [[linux-device-dat]] - [[curl-dat]]
 
 
+
+
 ## checklist 
 
 | #   | 问题                    | 结论                                                                                                                      |
@@ -71,7 +73,49 @@ To escape to local shell, press 'Ctrl+Alt+]'.
 
 - [[RTSP-dat]]
 
+- [[webUI-dat]] 
 
+NETWORK & INTEGRATIONS
+- RTSP
+- ONVIF
+- HLS
+- Outgoing
+- NETIP
+- IPEYE
+- Mqtt
+- SIP
+- Local name
+- STUN/TURN
+
+EVENTS
+- Motion detection
+- Audio detection
+- Doorbell
+- Analytics
+- Calibration
+- Meters
+
+USB
+- USB camera
+- Webcam for a PC
+
+VIDEO & AUDIO
+- Main stream
+- Sub stream
+- Audio
+- MJPEG
+- OSD
+- Display
+
+### video.0 
+
+![](2027-01-02-17-46-34.png)
+
+
+
+### webUI 
+
+![](2027-01-02-17-41-58.png)
 
 ## MD5 sum 
 
